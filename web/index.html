@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ausome Learner PH</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Ausome PH">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="theme-calm reduce-motion">
+  <!-- TOP BAR -->
+  <header class="top-header">
+    <div class="header-left">
+      <div id="header-child-badge" class="child-pill">🌟 My Learner</div>
+    </div>
+    <div class="header-actions">
+      <button id="header-timer-pill" class="timer-pill-btn" style="display:none;" title="Active Transition Timer">⏰ 00:00</button>
+      <button id="btn-calm-corner" class="calm-pill-btn" title="Calm-Down Corner">🫧 Calm Break</button>
+      <button id="btn-sound-toggle" class="icon-btn" title="Sound Toggle">🔊</button>
+      <button id="btn-open-parent-hub" class="parent-pill-btn" title="Parent Insights &amp; Settings">👨‍👩‍👧 Parent</button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- VIEW 1: HOME DASHBOARD -->
+    <section id="view-home" class="view active">
+      <div class="welcome-strip">
+        <h1 id="home-welcome-name">Hi, My Learner! 🌟</h1>
+        <p class="subtitle-text">Sensory-Friendly Home Support Companion • English &amp; Tagalog</p>
+      </div>
+
+      <!-- TOKEN BOARD -->
+      <div class="card token-board-card">
+        <div class="tb-top">
+          <span class="tb-title">⭐ My Star Token Board</span>
+          <span id="tb-count-label" class="tb-count">0 / 5 Stars</span>
+        </div>
+        <div id="tb-stars-row" class="tb-stars">○ ○ ○ ○ ○</div>
+        <img id="tb-reward-photo" class="reward-photo" src="" alt="Reward photo" style="display:none;">
+        <div id="tb-reward-label" class="tb-reward">🎁 Working for: 15 mins Favorite Play Time</div>
+        <div id="tb-unlocked-banner" class="reward-unlocked-banner" style="display:none;">🎉 Reward Unlocked! Show Mom or Dad!</div>
+      </div>
+
+      <!-- GENTLE BODY & MOOD CHECK-IN -->
+      <div class="card mood-card">
+        <div class="section-heading">How does my body feel right now?</div>
+        <div class="mood-row">
+          <button class="mood-btn" data-mood="calm" data-label="🟢 Calm &amp; Ready">🟢 Calm</button>
+          <button class="mood-btn" data-mood="wiggly" data-label="🟡 Wiggly">🟡 Wiggly</button>
+          <button class="mood-btn" data-mood="overwhelmed" data-label="🟠 Too Much / Frustrated">🟠 Big Feelings</button>
+          <button class="mood-btn" data-mood="tired" data-label="🔵 Tired / Need Quiet">🔵 Tired</button>
+        </div>
+        <div id="mood-feedback-msg" class="mood-feedback"></div>
+      </div>
+
+      <!-- 5 LEARNING MODULES -->
+      <div class="section-heading" style="margin:14px 4px 8px;">📚 Everyday Independence &amp; Learning</div>
+      <div id="home-modules-grid" class="modules-grid"></div>
+    </section>
+
+    <!-- VIEW 2: MODULE HUB -->
+    <section id="view-module-hub" class="view">
+      <button class="btn-back btn-back-home">⬅️ Back Home</button>
+      <div class="card hub-card">
+        <div id="hub-mod-badge" class="badge-pill">Module</div>
+        <h2 id="hub-mod-title">Module Title</h2>
+        <p id="hub-mod-subtitle" class="subtitle-text"></p>
+        <div id="hub-mod-status" class="status-pill"></div>
+        <div id="hub-session-len-note" class="note-muted"></div>
+
+        <div class="stage-grid">
+          <button id="btn-open-study" class="stage-btn stage-study">
+            <span class="stage-emoji">📖</span>
+            <span><b>1. Visual Study Cards</b><small>Look &amp; listen calmly</small></span>
+          </button>
+          <button id="btn-open-practice" class="stage-btn stage-practice">
+            <span class="stage-emoji">💡</span>
+            <span><b>2. Guided Practice</b><small>With clues &amp; 🔊 tap-to-hear choices</small></span>
+          </button>
+          <button id="btn-open-challenge" class="stage-btn stage-challenge">
+            <span class="stage-emoji">⭐</span>
+            <span><b>3. Star Challenge</b><small>Earn a ⭐ for your Token Board!</small></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: VISUAL STUDY DECK -->
+    <section id="view-study" class="view">
+      <div class="view-top-row">
+        <button class="btn-back btn-back-home">⬅️ Home</button>
+        <span id="study-header" class="view-title-sm">Study Deck</span>
+        <span id="study-counter" class="badge-pill">Card 1 of 4</span>
+      </div>
+      <div class="card study-card">
+        <div class="study-card-top">
+          <span id="study-lesson" class="badge-pill">Lesson 1</span>
+          <button id="btn-study-read" class="btn-read-sm">🔊 Read to Me</button>
+        </div>
+        <h2 id="study-title">Title</h2>
+        <div id="study-body"></div>
+        <div class="study-nav-row">
+          <button id="btn-study-prev" class="btn-secondary">⬅️ Previous</button>
+          <button id="btn-study-next" class="btn-primary">Next Card ➡️</button>
+          <button id="btn-study-start" class="btn-primary" style="display:none;">Start Practice ➡️</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: QUIZ / GUIDED PRACTICE -->
+    <section id="view-quiz" class="view">
+      <div class="view-top-row">
+        <button class="btn-back btn-back-home">⬅️ Home</button>
+        <span id="quiz-header" class="view-title-sm">Practice</span>
+        <span id="quiz-progress-text" class="badge-pill">1 of 5</span>
+      </div>
+
+      <!-- FIRST -> THEN VISUAL SCHEDULE STRIP -->
+      <div id="first-then-strip" class="first-then-strip"></div>
+
+      <div class="progress-track"><div id="quiz-bar" class="progress-fill"></div></div>
+
+      <div class="card quiz-card">
+        <div class="quiz-card-top">
+          <span id="quiz-lesson" class="badge-pill">Topic</span>
+          <div class="quiz-tools">
+            <button id="btn-quiz-read" class="btn-read-sm">🔊 Read</button>
+            <button id="btn-quiz-hint" class="btn-hint-sm">💡 Clue</button>
+          </div>
+        </div>
+
+        <div id="quiz-visual" class="quiz-visual"></div>
+        <h2 id="quiz-prompt" class="quiz-prompt"></h2>
+        <div id="quiz-english-helper" class="english-helper-pill" style="display:none;"></div>
+        <div id="quiz-hint-box" class="hint-box" style="display:none;"></div>
+
+        <div id="quiz-choices" class="choices-col"></div>
+
+        <button id="btn-quiz-next" class="btn-primary" style="display:none; width:100%; margin-top:12px;">Next Question ➡️</button>
+
+        <div id="quiz-explain-box" class="explain-box" style="display:none;">
+          <div id="quiz-explain-text"></div>
+          <button id="btn-quiz-got-it" class="btn-primary" style="margin-top:10px; width:100%;">👍 Got It! Try Again 🔄</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 5: QUICK-SPEAK TALK BOARD (AAC) -->
+    <section id="view-talk" class="view">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">
+        <div class="section-heading" style="margin:0;">🗣️ Quick-Speak Talk Board (English &amp; Tagalog)</div>
+        <button id="btn-open-helper-card" class="btn-secondary" style="padding:10px 16px; font-size:15px; font-weight:800;">🪪 Helper Card</button>
+      </div>
+      <div id="aac-strip-card" class="card aac-strip-card">
+        <div id="aac-strip-items" class="aac-strip-items"></div>
+        <div class="aac-strip-actions">
+          <button id="btn-aac-speak" class="btn-primary" style="padding:10px 16px;">🔊 Speak</button>
+          <button id="btn-aac-undo" class="btn-secondary" style="padding:10px 14px;">⌫ Undo</button>
+          <button id="btn-aac-clear" class="btn-secondary" style="padding:10px 14px;">🗑️ Clear</button>
+        </div>
+      </div>
+
+      <div class="aac-filters">
+        <button class="aac-filter-btn active" data-group="all">All</button>
+        <button class="aac-filter-btn" data-group="needs">🟡 Needs</button>
+        <button class="aac-filter-btn" data-group="actions">🟢 Actions</button>
+        <button class="aac-filter-btn" data-group="feelings">🔵 Feelings</button>
+        <button class="aac-filter-btn" data-group="people">🟧 People</button>
+        <button class="aac-filter-btn" data-group="polite">🩷 Polite PH</button>
+      </div>
+
+      <div id="aac-cards-grid" class="aac-grid"></div>
+    </section>
+
+    <!-- VIEW 6: VISUAL ROUTINES & TRANSITION TIMER -->
+    <section id="view-routines" class="view">
+      <div class="card timer-card">
+        <div class="section-heading">⏰ Calm Transition Timer</div>
+        <div id="transition-timer-display" class="timer-display">00:00</div>
+        <div class="progress-track" style="margin-bottom:10px;"><div id="transition-timer-bar" class="progress-fill" style="width:0%;"></div></div>
+        <div class="timer-btn-row">
+          <button class="timer-preset-btn btn-secondary" data-mins="1">1 min</button>
+          <button class="timer-preset-btn btn-secondary" data-mins="2">2 min</button>
+          <button class="timer-preset-btn btn-secondary" data-mins="5">5 min</button>
+          <button class="timer-preset-btn btn-secondary" data-mins="10">10 min</button>
+          <button id="btn-timer-stop" class="btn-secondary">⏹️ Stop</button>
+        </div>
+      </div>
+
+      <div class="routine-tabs">
+        <button class="routine-tab-btn active" data-routine="morning">☀️ Morning</button>
+        <button class="routine-tab-btn" data-routine="afterschool">🏠 After School</button>
+        <button class="routine-tab-btn" data-routine="bedtime">🌙 Bedtime</button>
+      </div>
+
+      <div id="routine-steps-list" class="routine-list"></div>
+      <button id="btn-routine-claim-star" class="btn-primary" style="display:none; width:100%; margin-top:12px;">⭐ All Done! Claim Token Board Star</button>
+      <div id="routine-claimed-badge" class="explain-box" style="display:none; text-align:center; margin-top:10px;">✅ Star Claimed Today! Great job completing this routine!</div>
+      <div id="routine-celebrate-msg" class="explain-box" style="display:none; text-align:center; margin-top:10px;">⭐ Awesome job finishing your routine! +1 Star added!</div>
+
+      <div id="routines-stories-section" style="display:none; margin-top:16px;">
+        <div class="section-heading">📖 My Social Stories (What Happens Next?)</div>
+        <div id="routines-stories-list"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 7: PARENT INSIGHTS HUB (FIRST-RUN SETUP + GATED HUB) -->
+    <section id="view-parent-hub" class="view">
+      <div class="view-top-row">
+        <button id="btn-parent-back-child" class="btn-primary">✅ Finish Setup &amp; Open Learner Home</button>
+        <span class="view-title-sm">👨‍👩‍👧 Parent Insights Hub</span>
+      </div>
+
+      <div id="parent-setup-banner" class="setup-welcome-banner" style="display:none;">
+        <h2>👋 Welcome, Parent! Let us customize this for your learner first.</h2>
+        <p class="subtitle-text">Set their name, sensory comfort, voice speed, and Token Board reward below. Next time you open the app, it will go straight to their calm homepage!</p>
+      </div>
+
+      <div id="parent-toast" class="toast-banner" style="display:none;"></div>
+
+      <div class="parent-tabs">
+        <button class="parent-tab-btn active" data-ptab="setup">👤 Learner &amp; Sensory</button>
+        <button class="parent-tab-btn" data-ptab="rewards">⭐ Token Board &amp; AAC</button>
+        <button class="parent-tab-btn" data-ptab="insights">📊 Progress &amp; Backup</button>
+      </div>
+
+      <!-- TAB 1: LEARNER & SENSORY -->
+      <div id="parent-panel-setup" class="parent-tab-panel active">
+        <div class="card parent-card">
+          <h3>👧🧒 Child Profiles</h3>
+          <div id="parent-child-list" class="child-chip-row"></div>
+          <div class="inline-form">
+            <input id="p-new-child-name" type="text" placeholder="New child name...">
+            <select id="p-new-child-avatar">
+              <option value="🌟">🌟</option><option value="🦋">🦋</option><option value="🦕">🦕</option>
+              <option value="🚀">🚀</option><option value="🐼">🐼</option><option value="🌈">🌈</option>
+            </select>
+            <button id="btn-p-add-child" class="btn-primary">+ Add Child</button>
+          </div>
+        </div>
+
+        <div class="card parent-card">
+          <h3>🎛️ Sensory, Language &amp; Guardrails</h3>
+          <div class="form-grid">
+            <label>Name <input id="p-edit-name" type="text"></label>
+            <label>Avatar
+              <select id="p-edit-avatar">
+                <option value="🌟">🌟</option><option value="🦋">🦋</option><option value="🦕">🦕</option>
+                <option value="🚀">🚀</option><option value="🐼">🐼</option><option value="🌈">🌈</option>
+              </select>
+            </label>
+            <label>Language Mode
+              <select id="p-edit-lang">
+                <option value="bilingual">Bilingual (Tagalog + English)</option>
+                <option value="english">English Only</option>
+              </select>
+            </label>
+            <label>Questions / Session
+              <select id="p-edit-session-len">
+                <option value="5">5 Questions (Short &amp; Calm)</option>
+                <option value="10">10 Questions (Medium)</option>
+                <option value="15">15 Questions (Full Module)</option>
+              </select>
+            </label>
+            <label>Challenge Star Goal
+              <select id="p-edit-mastery">
+                <option value="80">80% (Gentle Mastery)</option>
+                <option value="100">100% (Full Mastery)</option>
+              </select>
+            </label>
+            <label>Talk Board Mode
+              <select id="p-edit-aac-mode">
+                <option value="builder">Sentence Builder (Combine Cards)</option>
+                <option value="direct">Direct Speak (1-Tap Instant)</option>
+              </select>
+            </label>
+            <label>Visual Palette
+              <select id="p-sens-theme">
+                <option value="calm">Calm Low-Sensory (Default)</option>
+                <option value="bright">Bright Cheerful</option>
+              </select>
+            </label>
+            <label>Voice Speed
+              <select id="p-sens-rate">
+                <option value="0.75">0.75× (Extra Slow)</option>
+                <option value="0.90">0.90× (Calm Default)</option>
+                <option value="1.0">1.0× (Normal)</option>
+              </select>
+            </label>
+            <label>Optional 4-Digit Parent PIN
+              <input id="p-parent-pin" type="password" inputmode="numeric" maxlength="4" placeholder="Blank = math gate">
+            </label>
+          </div>
+          <div class="checkbox-row">
+            <label><input id="p-sens-voice" type="checkbox"> Voice Narration ON</label>
+            <label><input id="p-sens-sfx" type="checkbox"> Sound Effects ON</label>
+            <label><input id="p-sens-motion" type="checkbox"> Reduce Motion</label>
+            <label><input id="p-sens-gentle" type="checkbox"> Gentle Feedback (No Buzzers)</label>
+            <label><input id="p-sens-focus" type="checkbox"> Focus Mode</label>
+            <label><input id="p-sens-large-text" type="checkbox"> Large Text Mode</label>
+            <label><input id="p-edit-manual-next" type="checkbox"> Tap "Next Question" (No Auto-Advance)</label>
+          </div>
+          <hr style="margin:12px 0; border:none; border-top:1px solid #e2e8f0;">
+          <div style="font-size:13px; font-weight:800; margin-bottom:8px;">🪪 Public Helper Card (Read-Only Outing Safety):</div>
+          <div class="form-grid">
+            <label>Caregiver Name <input id="p-helper-name" type="text" placeholder="e.g. Mom / Dad"></label>
+            <label>Caregiver Contact <input id="p-helper-phone" type="text" placeholder="e.g. 0917-xxx-xxxx"></label>
+            <label>Calming Tip <input id="p-helper-tip" type="text" placeholder="Please speak softly..."></label>
+          </div>
+          <hr style="margin:12px 0; border:none; border-top:1px solid #e2e8f0;">
+          <div style="font-size:13px; font-weight:800;">🎯 Today's Focus (Visible on Learner Home):</div>
+          <div id="p-visible-modules" class="visible-mod-grid"></div>
+          <div class="btn-row-wrap" style="margin-top:12px;">
+            <button id="btn-p-save" class="btn-primary">💾 Save Settings</button>
+            <button id="btn-p-delete-child" class="btn-secondary" style="color:#b91c1c;">🗑️ Delete Child</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: TOKEN BOARD & AAC -->
+      <div id="parent-panel-rewards" class="parent-tab-panel">
+        <div class="card parent-card">
+          <h3>⭐ Custom Star Token Board</h3>
+          <div class="form-grid">
+            <label>Token Board Reward <input id="p-tb-reward" type="text"></label>
+            <label>Reward Icon <input id="p-tb-emoji" type="text" maxlength="4"></label>
+            <label>Stars Needed
+              <select id="p-tb-goal"><option value="3">3 Stars</option><option value="5">5 Stars</option><option value="10">10 Stars</option></select>
+            </label>
+          </div>
+          <div id="p-tb-status" class="note-muted" style="margin:8px 0;"></div>
+          <div class="inline-form" style="margin-bottom:10px;">
+            <img id="p-tb-photo-preview" class="mini-thumb" src="" alt="" style="display:none;">
+            <label class="btn-secondary" style="padding:8px 12px; font-size:13px;">📷 Reward Photo <input id="p-tb-photo" type="file" accept="image/*" style="display:none;"></label>
+            <button id="btn-p-clear-tb-photo" class="btn-secondary" style="padding:8px 12px; font-size:13px;">Clear Photo</button>
+          </div>
+          <div class="btn-row-wrap">
+            <button id="btn-p-save-rewards" class="btn-primary">💾 Save Reward</button>
+            <button id="btn-p-bonus-star" class="btn-secondary">⭐ Give +1 Real-Life Star</button>
+            <button id="btn-p-redeem" class="btn-secondary">🎁 Redeem &amp; Reset Board</button>
+          </div>
+        </div>
+
+        <div class="card parent-card">
+          <h3>➕ Add Custom Talk Board Card</h3>
+          <div class="inline-form">
+            <select id="p-aac-group">
+              <option value="needs">🟡 Needs</option>
+              <option value="actions">🟢 Actions</option>
+              <option value="feelings">🔵 Feelings</option>
+              <option value="people">🟧 People</option>
+              <option value="polite">🩷 Polite PH</option>
+            </select>
+            <input id="p-aac-emoji" type="text" placeholder="Emoji (e.g. 🍪)" style="max-width:90px;">
+            <input id="p-aac-en" type="text" placeholder="English phrase (e.g. Cookies please)">
+            <input id="p-aac-tl" type="text" placeholder="Tagalog (optional)">
+            <label class="btn-secondary" style="padding:8px 12px; font-size:13px;">📷 Photo <input id="p-aac-photo" type="file" accept="image/*" style="display:none;"></label>
+            <button id="btn-p-record-aac" class="btn-secondary" type="button" style="padding:8px 12px; font-size:13px;">🎙️ Record Voice (3s)</button>
+            <button id="btn-p-preview-aac-rec" class="btn-secondary" type="button" style="display:none; padding:8px 10px; font-size:12px;">▶️ Preview</button>
+            <button id="btn-p-clear-aac-rec" class="btn-secondary" type="button" style="display:none; padding:8px 10px; font-size:12px;">🗑️ Clear</button>
+            <button id="btn-p-add-aac" class="btn-primary">Add Card</button>
+          </div>
+          <div id="p-aac-rec-status" class="note-muted" style="margin-top:6px;"></div>
+          <div id="parent-custom-aac-list" style="margin-top:10px;"></div>
+        </div>
+
+        <div class="card parent-card">
+          <h3>📋 Customize Daily Routine Steps</h3>
+          <div class="inline-form" style="margin-bottom:10px;">
+            <select id="p-routine-select">
+              <option value="morning">☀️ Morning Routine</option>
+              <option value="afterschool">🎒 After-School Routine</option>
+              <option value="bedtime">🌙 Bedtime Routine</option>
+            </select>
+            <input id="p-routine-step-emoji" type="text" placeholder="Emoji (e.g. 💊)" style="max-width:90px;">
+            <input id="p-routine-step-label" type="text" placeholder="Custom step (e.g. Take Vitamins)">
+            <input id="p-routine-step-tl" type="text" placeholder="Tagalog (optional)">
+            <button id="btn-p-add-routine-step" class="btn-primary">Add Step</button>
+          </div>
+          <div id="parent-routine-steps-list"></div>
+        </div>
+
+        <div class="card parent-card">
+          <h3>📖 Custom 3-Step Social Stories ("What Happens Next?")</h3>
+          <div class="btn-row-wrap" style="margin-bottom:10px;">
+            <button type="button" class="btn-secondary story-tpl-btn" data-tpl="haircut" style="padding:6px 10px; font-size:12px;">✂️ + Haircut Day</button>
+            <button type="button" class="btn-secondary story-tpl-btn" data-tpl="dentist" style="padding:6px 10px; font-size:12px;">🦷 + Dentist Visit</button>
+            <button type="button" class="btn-secondary story-tpl-btn" data-tpl="mall" style="padding:6px 10px; font-size:12px;">🛍️ + Noisy Mall</button>
+            <button type="button" class="btn-secondary story-tpl-btn" data-tpl="brownout" style="padding:6px 10px; font-size:12px;">⚡ + Brownout</button>
+          </div>
+          <div class="form-grid">
+            <label>Story Title <input id="p-story-title" type="text" placeholder="e.g. Going to the Dentist"></label>
+            <label>Step 1 (First) <input id="p-story-s1" type="text" placeholder="e.g. First we sit in the waiting chair"></label>
+            <label>Step 2 (Next) <input id="p-story-s2" type="text" placeholder="e.g. Dentist counts our teeth gently"></label>
+            <label>Step 3 (Then) <input id="p-story-s3" type="text" placeholder="e.g. Then we go home and play!"></label>
+          </div>
+          <div class="btn-row-wrap"><button id="btn-p-add-story" class="btn-primary">+ Add Social Story</button></div>
+          <div id="parent-stories-list" style="margin-top:10px;"></div>
+        </div>
+      </div>
+
+      <!-- TAB 3: PROGRESS & BACKUP -->
+      <div id="parent-panel-insights" class="parent-tab-panel">
+        <div class="card parent-card">
+          <h3>📊 Strengths-Based Progress &amp; Mood Check-Ins</h3>
+          <div id="parent-caregiver-snapshot" class="english-helper-pill" style="margin-bottom:10px;"></div>
+          <div id="parent-week-strip" class="week-dots-grid"></div>
+          <div class="note-muted" style="margin-bottom:10px; font-size:12px;">Legend: ⭐ = Routine completed • ○ = Rest day • 🫧 = Calm breaks</div>
+          <div id="parent-insights-list"></div>
+          <h4 style="margin:12px 0 6px;">Recent Mood Check-Ins</h4>
+          <div id="parent-mood-list"></div>
+          <h4 style="margin:12px 0 6px;">Parent Observation Notes</h4>
+          <div class="inline-form">
+            <input id="p-note-input" type="text" placeholder="Add a quick note (e.g. Focused well today)...">
+            <button id="btn-p-add-note" class="btn-secondary">Add Note</button>
+          </div>
+          <div id="parent-notes-list" style="margin-top:8px;"></div>
+          <div class="btn-row-wrap" style="margin-top:14px;">
+            <button id="btn-p-copy-summary" class="btn-primary">📋 Copy Summary for Therapist / Doctor</button>
+            <button id="btn-p-copy-passport" class="btn-secondary">🪪 Copy My Ausome Passport</button>
+            <button id="btn-p-print-chart" class="btn-secondary">🖨️ Print / Save Visual Chart</button>
+            <button id="btn-p-cache-offline" class="btn-secondary">📲 Cache All Voices Offline (iPhone / iPad)</button>
+            <button id="btn-p-download-backup" class="btn-secondary">💾 Export Backup (.json)</button>
+            <button id="btn-p-import-backup" class="btn-secondary">📂 Import Backup (.json)</button>
+            <input id="p-import-file" type="file" accept=".json" style="display:none;">
+          </div>
+          <div id="p-offline-cache-status" class="note-muted" style="margin-top:6px;"></div>
+          <div class="note-muted" style="margin-top:6px; font-size:12px;">🍎 iPhone / iPad Tip: Open in Safari → Share → Add to Home Screen for full-screen offline mode (use Guided Access to lock screen for kids).</div>
+          <div class="note-muted" style="margin-top:12px; text-align:center;">💚 100% Offline • Zero Ads • Free Forever Core for Ausome Families</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- BOTTOM NAVIGATION -->
+  <nav class="bottom-nav">
+    <button id="nav-home" class="bottom-nav-btn active">🏠<span>Home</span></button>
+    <button id="nav-talk" class="bottom-nav-btn">🗣️<span>Talk Board</span></button>
+    <button id="nav-routines" class="bottom-nav-btn">📋<span>Routines</span></button>
+  </nav>
+
+  <!-- CALM-DOWN CORNER MODAL -->
+  <div id="calm-modal" class="modal">
+    <div class="modal-box calm-modal-box">
+      <h2>🫧 Calm-Down Corner</h2>
+      <p class="subtitle-text">Take all the time you need. You are safe.</p>
+      <div class="calm-tabs">
+        <button class="calm-tab-btn active" data-calmtab="breath">🌬️ Breathing</button>
+        <button class="calm-tab-btn" data-calmtab="pop">🫧 Gentle Bubble Pop</button>
+      </div>
+      <div id="calm-pane-breath">
+        <div id="calm-breath-bubble" class="breath-bubble">🫧</div>
+        <div id="calm-breath-label" class="breath-label">Breathe In Slowly...</div>
+      </div>
+      <div id="calm-pane-pop" style="display:none;">
+        <div id="calm-bubble-grid" class="bubble-pop-grid"></div>
+      </div>
+      <div class="coping-chips">
+        <span>💧 Drink water</span>
+        <span>🎧 Quiet headphones</span>
+        <span>🤗 Ask for a hug</span>
+      </div>
+      <div class="btn-row-wrap" style="justify-content:center; margin-top:14px;">
+        <button id="btn-calm-rain" class="btn-secondary">🌧️ Soft Rain</button>
+        <button id="btn-calm-voice" class="btn-secondary">🔊 Guided Voice</button>
+        <button id="btn-calm-grounding" class="btn-secondary">🌿 5-4-3-2-1 Grounding</button>
+        <button id="btn-calm-close" class="btn-primary">👍 I Feel Ready</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PARENT GATE MODAL -->
+  <div id="parent-gate-modal" class="modal">
+    <div class="modal-box">
+      <h3>👨‍👩‍👧 Parent Check</h3>
+      <p id="parent-gate-question" class="subtitle-text"></p>
+      <input id="parent-gate-input" type="number" inputmode="numeric" placeholder="Type answer" class="gate-input">
+      <div id="parent-gate-error" style="color:#b91c1c; font-size:13px; display:none; margin-top:6px;">Not quite — try again!</div>
+      <button id="btn-gate-forgot" class="pin-forgot-link" type="button" style="display:none;">Forgot PIN? Use backup math check</button>
+      <div class="btn-row-wrap" style="justify-content:center; margin-top:14px;">
+        <button id="btn-gate-cancel" class="btn-secondary">Cancel</button>
+        <button id="btn-gate-submit" class="btn-primary">Open Hub</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXIT QUIZ CONFIRMATION MODAL -->
+  <div id="exit-quiz-modal" class="modal">
+    <div class="modal-box">
+      <h3>🏠 Pause &amp; Go Home?</h3>
+      <p class="subtitle-text">You are doing great! Going home now will pause this round.</p>
+      <div class="btn-row-wrap" style="justify-content:center; margin-top:14px;">
+        <button id="btn-exit-quiz-stay" class="btn-primary">💪 Keep Going</button>
+        <button id="btn-exit-quiz-confirm" class="btn-secondary">🏠 Yes, Go Home</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULT MODAL -->
+  <div id="result-modal" class="modal">
+    <div class="modal-box">
+      <div id="result-icon" style="font-size:56px;">⭐</div>
+      <h2 id="result-title">Awesome Effort!</h2>
+      <p id="result-message" style="line-height:1.6; margin:10px 0;"></p>
+      <button id="result-retry-btn" class="btn-secondary" style="display:none; width:100%; margin-bottom:8px;">🔄 Try Again</button>
+      <button id="result-action-btn" class="btn-primary" style="width:100%;">🏠 Back to Token Board</button>
+    </div>
+  </div>
+
+  <!-- HELPER CARD MODAL -->
+  <div id="helper-card-modal" class="modal">
+    <div class="modal-box helper-card-modal-box">
+      <h3 style="font-size:26px; margin-bottom:6px;">🪪 Calm Helper Card</h3>
+      <div id="helper-card-content" class="helper-card-box"></div>
+      <button id="btn-helper-card-close" class="btn-primary" style="width:100%; font-size:18px; padding:14px;">👍 Close</button>
+    </div>
+  </div>
+
+  <!-- SOCIAL STORY VIEWER MODAL -->
+  <div id="story-viewer-modal" class="modal">
+    <div class="modal-box">
+      <h3 id="story-viewer-title">📖 Social Story</h3>
+      <div id="story-viewer-steps" class="story-steps-grid"></div>
+      <div class="btn-row-wrap" style="justify-content:center;">
+        <button id="btn-story-read" class="btn-secondary">🔊 Read Aloud</button>
+        <button id="btn-story-close" class="btn-primary">👍 Ready</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/ausomeData.js"></script>
+  <script src="js/voiceManifest.js"></script>
+  <script src="js/profiles.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/sensory.js"></script>
+  <script src="js/learnEngine.js"></script>
+  <script src="js/talkBoard.js"></script>
+  <script src="js/routines.js"></script>
+  <script src="js/parentHub.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

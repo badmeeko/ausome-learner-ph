@@ -1,0 +1,7827 @@
+[
+  {
+    "id": "card_feelings_0",
+    "segments": [
+      {
+        "text": "Lesson 1.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Knowing our feelings.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Every feeling is okay!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Masaya",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means happy.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Malungkot",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means sad.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Galit",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means angry.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Takot",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means scared.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Naming our feelings helps us feel safe!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_feelings_1",
+    "segments": [
+      {
+        "text": "Lesson 2.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "When sounds or lights feel too big, your body is telling you it needs comfort!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "You can cover your ears, put on headphones, move to a quiet corner, or say",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "Masyadong maingay.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "which means It is too loud!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_feelings_2",
+    "segments": [
+      {
+        "text": "Lesson 3.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Slow breaths help our body reset when we feel frustrated or wiggly.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Breathe in slowly through your nose, hold gently, and breathe out like blowing a big soap bubble!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_feelings_3",
+    "segments": [
+      {
+        "text": "Lesson 4.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Asking for a break is a smart choice!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "You can tap your Break card or say",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "Pahinga muna po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "And while waiting, you can squeeze your hands or count slowly to five!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_1_q",
+    "segments": [
+      {
+        "text": "Which face shows someone feeling HAPPY",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Masaya",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Pick the happy emotion.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_1_hint",
+    "segments": [
+      {
+        "text": "Look for the big warm smile!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_1_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Masaya",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means happy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "A big smile shows someone feels happy.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6a53b7f539",
+    "segments": [
+      {
+        "text": "Masaya",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Happy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c3ba36862a",
+    "segments": [
+      {
+        "text": "Malungkot",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Sad",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_52d8c68449",
+    "segments": [
+      {
+        "text": "Galit",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Angry",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_34ded20497",
+    "segments": [
+      {
+        "text": "Takot",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Scared",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_2_q",
+    "segments": [
+      {
+        "text": "Maya dropped her ice cream and tears are falling.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How does she feel?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What emotion matches crying over dropped ice cream?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_2_hint",
+    "segments": [
+      {
+        "text": "When tears fall because something nice was lost, we feel...",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_2_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Malungkot",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means sad.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "It is okay to feel sad and ask for a hug!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_dd8a838976",
+    "segments": [
+      {
+        "text": "Pagod",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Tired",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_3_q",
+    "segments": [
+      {
+        "text": "The blender in the kitchen is very loud and hurts your ears.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is a safe choice?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What helps when a sound feels too loud?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_3_hint",
+    "segments": [
+      {
+        "text": "Pick the choice that protects your ears and keeps everyone safe.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_3_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Covering your ears, wearing headphones, or moving to a quiet room keeps you safe and comfortable!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_9b781f0875",
+    "segments": [
+      {
+        "text": "Cover ears or move to a quiet room",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_2cf1caa76e",
+    "segments": [
+      {
+        "text": "Scream at the blender",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_2972f9545c",
+    "segments": [
+      {
+        "text": "Throw a chair",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_4_q",
+    "segments": [
+      {
+        "text": "You feel tired during homework and your brain feels full.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What can you say or tap?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do you ask for a calm rest?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_4_hint",
+    "segments": [
+      {
+        "text": "Use your calm words or Talk Board card to ask for a short rest!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_4_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Saying",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Pahinga muna po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "I need a break lets Mom or Dad know you need a short reset!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_93ee9adcc0",
+    "segments": [
+      {
+        "text": "Pahinga muna po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Break please",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8f7ab6cdd1",
+    "segments": [
+      {
+        "text": "Rip the paper",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c719805e64",
+    "segments": [
+      {
+        "text": "Run outside alone",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_5_q",
+    "segments": [
+      {
+        "text": "When you feel angry",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "galit",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "what helps your body cool down safely?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Which calm-down tool helps when feeling angry?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_5_hint",
+    "segments": [
+      {
+        "text": "Slow breathing sends a calm signal to your brain and heart.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_5_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Taking 3 slow bubble breaths helps your heart slow down and keeps everyone safe!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_2a2ed3b728",
+    "segments": [
+      {
+        "text": "Take 3 slow bubble breaths",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_56784c53c1",
+    "segments": [
+      {
+        "text": "Hit your sibling",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_9d028aecd2",
+    "segments": [
+      {
+        "text": "Shout loudly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_6_q",
+    "segments": [
+      {
+        "text": "What does",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Masyadong maingay",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "mean in English?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Translate the Tagalog phrase",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Masyadong maingay",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_6_hint",
+    "segments": [
+      {
+        "text": "Maingay",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means noisy or loud!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_6_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Masyadong maingay",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means It is too loud! Saying it helps adults lower the volume.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c80c62347b",
+    "segments": [
+      {
+        "text": "It is too loud",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_62bf1dce09",
+    "segments": [
+      {
+        "text": "It is time to eat",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_9091963078",
+    "segments": [
+      {
+        "text": "I am happy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_7_q",
+    "segments": [
+      {
+        "text": "You are waiting for your turn on the slide.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is a helpful thing to do while waiting?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Pick a calm waiting strategy.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_7_hint",
+    "segments": [
+      {
+        "text": "Counting quietly or holding a small fidget keeps waiting calm!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_7_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Counting slowly 1 to 5 helps pass the time calmly until it is your turn!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c822c979a5",
+    "segments": [
+      {
+        "text": "Count slowly 1 to 5",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_27112244f0",
+    "segments": [
+      {
+        "text": "Push the kid in front",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ec76b0c50c",
+    "segments": [
+      {
+        "text": "Lie on the ground",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_8_q",
+    "segments": [
+      {
+        "text": "Your friend is sitting quietly and reading.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How should we respect their personal space?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do we respect someone's space?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_8_hint",
+    "segments": [
+      {
+        "text": "Keep hands to yourself so both of you feel comfortable.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_8_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Keeping an arm's length of gentle space helps friends feel safe around us!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_629628e75a",
+    "segments": [
+      {
+        "text": "Sit comfortably beside without grabbing",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4c03278102",
+    "segments": [
+      {
+        "text": "Poke their face",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d0fa8a3e95",
+    "segments": [
+      {
+        "text": "Grab their book",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_9_q",
+    "segments": [
+      {
+        "text": "Thunder booms loudly outside and your heart beats fast.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Which feeling is this?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Name the feeling during loud thunder.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_9_hint",
+    "segments": [
+      {
+        "text": "When something loud surprises us and makes us want a hug, we feel...",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_9_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Takot",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means scared.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Asking Mom or Dad for a hug or headphones helps!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_cbae225b1a",
+    "segments": [
+      {
+        "text": "Gutom",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Hungry",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_10_q",
+    "segments": [
+      {
+        "text": "Which is a SAFE coping choice when your body feels wiggly and restless?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Pick a safe way to move wiggly energy.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_10_hint",
+    "segments": [
+      {
+        "text": "Stretching or pushing a sturdy wall gives safe movement without hurting anyone!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_10_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Gentle stretches or wall pushes help your muscles feel calm and ready!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_39eab7740d",
+    "segments": [
+      {
+        "text": "Do 5 gentle wall pushes or stretches",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8f7ee3c3ad",
+    "segments": [
+      {
+        "text": "Bang on the glass window",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d194c5f3f4",
+    "segments": [
+      {
+        "text": "Pull the cat's tail",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_11_q",
+    "segments": [
+      {
+        "text": "Your classmate looks sad because their block tower fell.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is a kind thing to do?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How can you help a sad friend?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_11_hint",
+    "segments": [
+      {
+        "text": "Kind words and helping hands cheer up a friend!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_11_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Offering to help rebuild together shows kindness and friendship!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_7ed2ce22c5",
+    "segments": [
+      {
+        "text": "Ask Need help? and rebuild together",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_415de99f6a",
+    "segments": [
+      {
+        "text": "Laugh at them",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a79781672a",
+    "segments": [
+      {
+        "text": "Kick the blocks",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_12_q",
+    "segments": [
+      {
+        "text": "You feel grumpy and your tummy is rumbling.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What might your body need?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Listen to what your body is telling you.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_12_hint",
+    "segments": [
+      {
+        "text": "A rumbling tummy means hunger!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_12_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Sometimes grumpy feelings mean we are hungry or thirsty, drinking water and eating a snack helps!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_10cc2e1ee9",
+    "segments": [
+      {
+        "text": "A healthy snack and water",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_77e5d28c6c",
+    "segments": [
+      {
+        "text": "Louder music",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_9b97cfbf95",
+    "segments": [
+      {
+        "text": "More running",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_13_q",
+    "segments": [
+      {
+        "text": "What does",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Kalmado ako",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "mean in English?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Translate",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Kalmado ako",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_13_hint",
+    "segments": [
+      {
+        "text": "Kalmado",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "sounds just like the English word calm",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_13_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Kalmado, ako",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means I feel calm steady, peaceful, and ready!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4fcc0a8b1e",
+    "segments": [
+      {
+        "text": "I feel calm",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_7f5a9cbddd",
+    "segments": [
+      {
+        "text": "I feel hungry",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_3a3aeb3d4e",
+    "segments": [
+      {
+        "text": "I feel angry",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_14_q",
+    "segments": [
+      {
+        "text": "The transition timer rings: Time is up for tablet. What is the calm next step?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What should you do when the timer finishes?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_14_hint",
+    "segments": [
+      {
+        "text": "Checking your visual schedule shows what fun or calm thing comes next!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_14_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Putting the tablet down when the timer rings earns stars and makes switching smooth!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_f14d7f95a7",
+    "segments": [
+      {
+        "text": "Put the tablet down and check what is next",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_67dc62c312",
+    "segments": [
+      {
+        "text": "Hide the tablet",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_dcc53d2581",
+    "segments": [
+      {
+        "text": "Cry for an hour",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_15_q",
+    "segments": [
+      {
+        "text": "The tag on your new shirt feels itchy on your neck.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is the best thing to do?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do you solve an itchy shirt tag?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "feel_15_hint",
+    "segments": [
+      {
+        "text": "Ask a trusted adult for help so you stay safe and comfy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "feel_15_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Asking Mom or Dad to remove the itchy tag or pick a softer shirt keeps you comfortable and safe!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_b50038bb6d",
+    "segments": [
+      {
+        "text": "Tell Mom or Dad so they can cut the tag or swap shirts",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_fd1e3d8aa8",
+    "segments": [
+      {
+        "text": "Scratch until it hurts",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6502b6a393",
+    "segments": [
+      {
+        "text": "Use sharp scissors alone",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_social_0",
+    "segments": [
+      {
+        "text": "Lesson 1.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Polite Filipino words!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "We say",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "Po at Opo",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "when talking politely to elders, parents, and teachers.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "And we say",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "Salamat po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "to say thank you!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_social_1",
+    "segments": [
+      {
+        "text": "Lesson 2.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Visiting",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Lolo",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "and",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Lola",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "or family parties can be busy.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "You can greet them with a smile, a wave, or",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "Mano po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "And if the room gets too loud, it is okay to sit in a quiet spot with Mom or Dad!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_social_2",
+    "segments": [
+      {
+        "text": "Lesson 3.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Playing nicely means taking turns and asking before borrowing.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "You can say My turn next? or",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "Pahiram po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "which means May I borrow this please!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_social_3",
+    "segments": [
+      {
+        "text": "Lesson 4.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Malls, grocery stores, and fiestas have bright lights and lots of people.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Hold Mom or Dad's hand, wear your headphones if you like, and tell them if you need to step outside for quiet air!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_1_q",
+    "segments": [
+      {
+        "text": "Lola",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "hands you a warm",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "pandesal",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is the polite Filipino thing to say?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What do you say to Grandma after receiving bread?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_1_hint",
+    "segments": [
+      {
+        "text": "Which phrase means Thank you with polite respect?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_1_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Salamat po!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means Thank you, Grandma! it is warm and polite.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_afb9e321b0",
+    "segments": [
+      {
+        "text": "Salamat po!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_69eba2420c",
+    "segments": [
+      {
+        "text": "Go away!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4d8d80d636",
+    "segments": [
+      {
+        "text": "Throw it away",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_2_q",
+    "segments": [
+      {
+        "text": "You arrive at",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Lolo",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "and",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Lola",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "'s house.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is a respectful way to greet them?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Pick a gentle, respectful greeting for grandparents.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_2_hint",
+    "segments": [
+      {
+        "text": "A wave, smile, or",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Mano po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "shows love and respect at your own comfort level!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_2_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Waving, smiling, or doing",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Mano po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "are all wonderful ways to greet",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Lolo",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "and",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Lola",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_0769fc709f",
+    "segments": [
+      {
+        "text": "Wave, smile, or do",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Mano po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_2d2b629169",
+    "segments": [
+      {
+        "text": "Hide under the table immediately",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_95a1fe61d2",
+    "segments": [
+      {
+        "text": "Yell loudly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_3_q",
+    "segments": [
+      {
+        "text": "Your cousin is playing with the toy car you want.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What should you do?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do we handle wanting a toy someone else is using?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_3_hint",
+    "segments": [
+      {
+        "text": "Asking nicely and waiting keeps playtime fun for everyone!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_3_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Asking for a turn nicely and waiting calmly avoids fights and keeps play fun!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_33ff84931f",
+    "segments": [
+      {
+        "text": "⏳ Ask My turn next? and wait calmly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_0a236b3c0b",
+    "segments": [
+      {
+        "text": "Snatch it out of their hands",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_e9f1e4b186",
+    "segments": [
+      {
+        "text": "Push your cousin",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_4_q",
+    "segments": [
+      {
+        "text": "Everyone is singing karaoke loudly at a family party and it hurts your ears.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is okay to do?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What is a safe choice at a loud family party?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_4_hint",
+    "segments": [
+      {
+        "text": "Letting your parent know you need a quiet spot is always okay!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_4_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Telling Mom or Dad and stepping into a quieter room is smart and respectful!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_96107c65bc",
+    "segments": [
+      {
+        "text": "Tell Mom/Dad and rest in a quieter room",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a420d96d24",
+    "segments": [
+      {
+        "text": "Pull out the speaker plug",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d8a9e28a7c",
+    "segments": [
+      {
+        "text": "Scream at everyone",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_5_q",
+    "segments": [
+      {
+        "text": "Mom calls your name: Ready to eat? What is the polite Filipino answer for Yes?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do we say Yes politely to Mom?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_5_hint",
+    "segments": [
+      {
+        "text": "Which short Filipino word means polite Yes",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_5_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Opo",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "is the polite Filipino way to say Yes to parents and elders!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d6fac4a30d",
+    "segments": [
+      {
+        "text": "Opo, Mom!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_5af556fc1a",
+    "segments": [
+      {
+        "text": "Hindi!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "shouting",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d3fdf0de8e",
+    "segments": [
+      {
+        "text": "Ignore her",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_6_q",
+    "segments": [
+      {
+        "text": "A new child sits alone at lunch.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How can you be a welcoming friend?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Pick a friendly way to welcome someone new.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_6_hint",
+    "segments": [
+      {
+        "text": "Even a quiet wave or smile makes someone feel welcome!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_6_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "A friendly smile, wave, or Hi! helps new classmates feel included!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_fea294df44",
+    "segments": [
+      {
+        "text": "Smile, wave, or say Hi!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_cdd7717b15",
+    "segments": [
+      {
+        "text": "Point and laugh",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6a292b8b97",
+    "segments": [
+      {
+        "text": "Tell them to leave",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_7_q",
+    "segments": [
+      {
+        "text": "You want to borrow your classmate's blue crayon.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What should you say?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do you ask to borrow something?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_7_hint",
+    "segments": [
+      {
+        "text": "Pahiram po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means May I borrow please?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_7_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Asking May I borrow? or",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Pahiram po?",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "shows respect for other people's things!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_301637651c",
+    "segments": [
+      {
+        "text": "\"May I borrow?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "/",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Pahiram, po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a1578b8d95",
+    "segments": [
+      {
+        "text": "Take it without asking",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ddc67e4fab",
+    "segments": [
+      {
+        "text": "Give me that!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_8_q",
+    "segments": [
+      {
+        "text": "You accidentally bump a classmate's water bottle and it tips over.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What should you do?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What do we do after an accidental bump?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_8_hint",
+    "segments": [
+      {
+        "text": "Accidents happen!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Saying sorry and helping fixes it.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_8_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Saying Sorry or",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Paumanhin po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "and helping pick it up shows kindness and honesty!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_76c3126cdf",
+    "segments": [
+      {
+        "text": "Say",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Sorry / Paumanhin po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "and help pick it up",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d50dfda924",
+    "segments": [
+      {
+        "text": "Run away fast",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_1570b2b5f9",
+    "segments": [
+      {
+        "text": "Laugh",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_9_q",
+    "segments": [
+      {
+        "text": "You are standing in line at the grocery store.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is the right way to wait?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do we behave while waiting in a store line?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_9_hint",
+    "segments": [
+      {
+        "text": "Staying beside Mom or Dad keeps you safe and polite!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_9_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Standing calmly with Mom or Dad while waiting your turn is safe and polite!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ed16c72653",
+    "segments": [
+      {
+        "text": "Stand calmly with Mom/Dad and wait your turn",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_68fbadf57f",
+    "segments": [
+      {
+        "text": "Push the cart into people",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_525926aacf",
+    "segments": [
+      {
+        "text": "Run down the aisles",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_10_q",
+    "segments": [
+      {
+        "text": "Your teacher is reading a picture book to the class.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What should we do?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do we show respect during story time?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_10_hint",
+    "segments": [
+      {
+        "text": "Quiet ears help everyone enjoy the story!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_10_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Looking and listening quietly lets everyone hear the story nicely!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_44a517f13a",
+    "segments": [
+      {
+        "text": "Look and listen quietly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ce3af2a203",
+    "segments": [
+      {
+        "text": "Talk loudly over the teacher",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_76d910a76b",
+    "segments": [
+      {
+        "text": "Jump on the desk",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_11_q",
+    "segments": [
+      {
+        "text": "Auntie offers you spicy food you do not want to eat.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How do you say no politely?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do you refuse food politely in Tagalog?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_11_hint",
+    "segments": [
+      {
+        "text": "Add",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "and",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "salamat po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "so saying no stays kind!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_11_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Hindi po, salamat po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means No thank you polite and clear!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_bd8cad0b50",
+    "segments": [
+      {
+        "text": "Hindi po, salamat po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c092e521b0",
+    "segments": [
+      {
+        "text": "Say Yuck, gross!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_545775d6be",
+    "segments": [
+      {
+        "text": "Throw the plate",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_12_q",
+    "segments": [
+      {
+        "text": "Your friend dropped their pencils all over the floor.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What can you do?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How can you help a friend who dropped pencils?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_12_hint",
+    "segments": [
+      {
+        "text": "Helping hands make cleanup fast!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_12_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Helping pick up dropped pencils is a kind and helpful choice!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_decd5d3d16",
+    "segments": [
+      {
+        "text": "Help pick them up and give them back",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_14df7599fa",
+    "segments": [
+      {
+        "text": "Step on them",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_b2acf333a7",
+    "segments": [
+      {
+        "text": "Walk away",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_13_q",
+    "segments": [
+      {
+        "text": "Your family has a visitor",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "bisita",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "at home.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is good manners?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How should we treat a visitor at home?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_13_hint",
+    "segments": [
+      {
+        "text": "Filipinos welcome guests warmly!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_13_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Greeting visitors with a smile or offering water is wonderful Filipino hospitality!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_06eb9f6811",
+    "segments": [
+      {
+        "text": "Greet them politely or offer water",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4412a9bc6e",
+    "segments": [
+      {
+        "text": "Shout at your sibling",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a8f50806f7",
+    "segments": [
+      {
+        "text": "Slam the door",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_14_q",
+    "segments": [
+      {
+        "text": "You played a board game and your friend won this round.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What can you say?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What is good sportsmanship when a friend wins?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_14_hint",
+    "segments": [
+      {
+        "text": "Being kind even when we lose makes friends want to play again!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_14_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Saying Good game! shows great sportsmanship, and there is always another round!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a7b46945fa",
+    "segments": [
+      {
+        "text": "Good game! and play again later",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_dc186c92ca",
+    "segments": [
+      {
+        "text": "Flip the board game",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_5eac4f4e68",
+    "segments": [
+      {
+        "text": "Say You cheated!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_15_q",
+    "segments": [
+      {
+        "text": "You are inside a quiet library or clinic.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Which voice volume should we use?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Which voice fits a quiet library or clinic?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "soc_15_hint",
+    "segments": [
+      {
+        "text": "Match your voice to the quiet room!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "soc_15_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Using a soft inside voice helps everyone feel calm in libraries and clinics!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_27e8cb4777",
+    "segments": [
+      {
+        "text": "Soft inside voice",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Mahinang boses",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_3a4ff83188",
+    "segments": [
+      {
+        "text": "Outdoor shouting voice",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_b88bed0db1",
+    "segments": [
+      {
+        "text": "Loud banging",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_safety_0",
+    "segments": [
+      {
+        "text": "Lesson 1.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Everyday hygiene keeps our body clean and healthy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Wash your hands with soap before eating and after using the toilet.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Brush your teeth morning and night!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_safety_1",
+    "segments": [
+      {
+        "text": "Lesson 2.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Street and mall safety!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Always hold an adult's hand and cross at the pedestrian lane, or",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "tawiran.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "Look left, right, and left again.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Never go with a stranger!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_safety_2",
+    "segments": [
+      {
+        "text": "Lesson 3.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "In the Philippines, we practice earthquake safety!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "When the ground shakes, remember: Duck down, Cover your head and neck under a sturdy table, and Hold on until shaking stops!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_safety_3",
+    "segments": [
+      {
+        "text": "Lesson 4.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Safe community helpers!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Doctors and nurses heal us.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Firefighters or",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "bumbero",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "put out fires.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Police and",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "barangay tanod",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "keep our neighborhood safe!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_1_q",
+    "segments": [
+      {
+        "text": "Before eating lunch, what should you always do first?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What hygiene step comes before eating?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_1_hint",
+    "segments": [
+      {
+        "text": "Washing away germs keeps our tummy safe!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_1_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Washing hands with soap and water before eating removes germs and keeps us healthy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d1f8b44869",
+    "segments": [
+      {
+        "text": "Wash hands with soap and water",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_2576b6a8f4",
+    "segments": [
+      {
+        "text": "Put on muddy shoes",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_93a68a7528",
+    "segments": [
+      {
+        "text": "Rub dirt on hands",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_2_q",
+    "segments": [
+      {
+        "text": "Where is the safest place to cross a busy Philippine street?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Where should you cross the road with an adult?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_2_hint",
+    "segments": [
+      {
+        "text": "Look for the white striped crosswalk",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "\"tawiran\"",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_2_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Always cross at the pedestrian lane",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "tawiran",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "while holding a trusted adult's hand!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_e1c81a3055",
+    "segments": [
+      {
+        "text": "Pedestrian lane",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Tawiran",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "holding an adult's hand",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_2b45cbc30f",
+    "segments": [
+      {
+        "text": "Run across the middle of traffic",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_42b3f0f2ac",
+    "segments": [
+      {
+        "text": "Close your eyes and walk",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_3_q",
+    "segments": [
+      {
+        "text": "The ground starts shaking during an earthquake!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What are the 3 safety steps?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What do we do during an earthquake?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_3_hint",
+    "segments": [
+      {
+        "text": "Protect your head and neck under a strong table!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_3_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Duck, Cover your head and neck, and Hold on under a sturdy table until the shaking stops!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_7cfef9a998",
+    "segments": [
+      {
+        "text": "Duck, Cover, and Hold under a sturdy table",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_81c4d63a8e",
+    "segments": [
+      {
+        "text": "Stand right beside glass windows",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a0642a4376",
+    "segments": [
+      {
+        "text": "Use the elevator",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_4_q",
+    "segments": [
+      {
+        "text": "You look around at the mall and cannot see Mom or Dad!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Who is the SAFEST person to ask for help?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Who should you ask for help if separated in a mall?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_4_hint",
+    "segments": [
+      {
+        "text": "Stay inside the mall and look for someone wearing a mall guard or store uniform!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_4_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Stay put inside and ask a uniformed mall security guard or cashier to call your parents!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_293ec091cc",
+    "segments": [
+      {
+        "text": "A uniformed mall security guard or store cashier",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_e745d2a5df",
+    "segments": [
+      {
+        "text": "A stranger offering candy outside",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_355ad84731",
+    "segments": [
+      {
+        "text": "Run out to the parking lot alone",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_5_q",
+    "segments": [
+      {
+        "text": "A small fire starts in a house.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Which helper puts out fires?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Who puts out fires?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_5_hint",
+    "segments": [
+      {
+        "text": "Bumbero",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "rides the red fire truck!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_5_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Firefighters",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Bumbero",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "put out fires and rescue people safely!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c29b3ebb20",
+    "segments": [
+      {
+        "text": "Firefighter",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Bumbero",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d58d8de0ee",
+    "segments": [
+      {
+        "text": "‍ Teacher",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Guro",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4a71d35c3f",
+    "segments": [
+      {
+        "text": "Baker",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_6_q",
+    "segments": [
+      {
+        "text": "A stranger in a car says Come inside, I have toys for you! What should you do?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What is the safe choice when a stranger invites you into a car?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_6_hint",
+    "segments": [
+      {
+        "text": "Never go anywhere with a stranger, even if they offer toys or candy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_6_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Say NO! move away quickly, and tell a trusted adult right away!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_560344dc18",
+    "segments": [
+      {
+        "text": "Say NO! step back, and go straight to Mom/Dad or a teacher",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8924b8299b",
+    "segments": [
+      {
+        "text": "Get inside the car",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6287a439c9",
+    "segments": [
+      {
+        "text": "Keep it a secret",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_7_q",
+    "segments": [
+      {
+        "text": "Your hands are wet from washing.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Should you touch an electric plug or outlet?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Is it safe to touch electric plugs with wet hands?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_7_hint",
+    "segments": [
+      {
+        "text": "Water and electricity do not mix safely!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_7_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Never touch electric outlets with wet hands , dry your hands first and let adults handle plugs!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_dedf13b9d5",
+    "segments": [
+      {
+        "text": "No!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Dry your hands first or ask an adult",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_e724276e05",
+    "segments": [
+      {
+        "text": "Yes, anytime",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d79494aec0",
+    "segments": [
+      {
+        "text": "Splash water on the outlet",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_8_q",
+    "segments": [
+      {
+        "text": "When riding a jeepney or tricycle, how do we stay safe?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do we ride a jeepney or tricycle safely?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_8_hint",
+    "segments": [
+      {
+        "text": "Wait until the wheels completely stop before stepping out!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_8_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Sitting inside, keeping hands in, and waiting for a full stop keeps you safe!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c44a05b476",
+    "segments": [
+      {
+        "text": "Sit properly inside and hold on until it fully stops",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d92f52a167",
+    "segments": [
+      {
+        "text": "Jump out while it is still moving",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_04e2e13ac4",
+    "segments": [
+      {
+        "text": "Stick your head far outside",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_9_q",
+    "segments": [
+      {
+        "text": "How often should we brush our teeth to keep them strong and cavity-free?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "When should we brush our teeth?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_9_hint",
+    "segments": [
+      {
+        "text": "Brush at least twice every single day!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_9_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Brushing every morning and before bed keeps teeth clean and healthy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_dcc6c8c424",
+    "segments": [
+      {
+        "text": "Every morning and before bedtime",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_cfd6fb0ebd",
+    "segments": [
+      {
+        "text": "Once a month",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_f0e101cb16",
+    "segments": [
+      {
+        "text": "Only after eating candy once a year",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_10_q",
+    "segments": [
+      {
+        "text": "There is a strong typhoon and floodwater outside.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Where is the safest place to be?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What is safe during a strong typhoon and flood?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_10_hint",
+    "segments": [
+      {
+        "text": "Floodwater has germs and hidden dangers , stay dry indoors!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_10_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Staying dry indoors with family keeps everyone safe during typhoons!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ad0ded9a28",
+    "segments": [
+      {
+        "text": "Stay safely indoors with family away from floodwater",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a5d62f2207",
+    "segments": [
+      {
+        "text": "Swim in the dirty street flood",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_5b5a462c0c",
+    "segments": [
+      {
+        "text": "Stand under a tall tree",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_11_q",
+    "segments": [
+      {
+        "text": "You see colorful pills on the table that look like candy.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What should you do?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What should you do if you see pills or medicine?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_11_hint",
+    "segments": [
+      {
+        "text": "Medicine is NOT candy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Only take medicine given by your parents or doctor.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_11_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Never touch or eat pills without Mom or Dad , medicine can look like candy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_5f8fb9908d",
+    "segments": [
+      {
+        "text": "Never eat them , ask Mom or Dad first",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_fb012b2940",
+    "segments": [
+      {
+        "text": "Eat them like candy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_495b52d46c",
+    "segments": [
+      {
+        "text": "Mix them in juice",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_12_q",
+    "segments": [
+      {
+        "text": "A pot on the stove is steaming hot.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is the safe rule in the kitchen?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do we stay safe near a hot stove?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_12_hint",
+    "segments": [
+      {
+        "text": "Hot pans and stoves can burn fingers , stay safely back!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_12_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Keeping a safe distance from hot stoves prevents burns!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_882dbc1294",
+    "segments": [
+      {
+        "text": "Keep a safe distance and let adults cook",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a09f9da987",
+    "segments": [
+      {
+        "text": "Touch the hot pan",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_e872297894",
+    "segments": [
+      {
+        "text": "Run fast right past the stove",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_13_q",
+    "segments": [
+      {
+        "text": "Why is it helpful to know Mom or Dad's full name and phone number or carry an ID card",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Why should we know our parent's name or have an ID card?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_13_hint",
+    "segments": [
+      {
+        "text": "If you ever get separated, a guard can call your parents right away!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_13_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Knowing your parent's name or wearing a contact ID helps helpers reunite you fast!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8b126c6684",
+    "segments": [
+      {
+        "text": "So safe helpers can call your parents fast if needed",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_cc7ef1f5b9",
+    "segments": [
+      {
+        "text": "To play video games",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_3e90ba6b4f",
+    "segments": [
+      {
+        "text": "For drawing only",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_14_q",
+    "segments": [
+      {
+        "text": "You have a high fever and cough.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Who helps check your body and give medicine?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Who helps when we are sick?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_14_hint",
+    "segments": [
+      {
+        "text": "Who works at the clinic or hospital?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_14_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Doctors and nurses check our health and help us get better!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a4f9c6f297",
+    "segments": [
+      {
+        "text": "‍ Doctor and Nurse",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c2c1a38403",
+    "segments": [
+      {
+        "text": "Firefighter",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_fafe6be7ff",
+    "segments": [
+      {
+        "text": "Traffic enforcer",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_15_q",
+    "segments": [
+      {
+        "text": "You finished playing with blocks on the floor.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What keeps everyone safe from tripping?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What should we do with toys after playing?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "safe_15_hint",
+    "segments": [
+      {
+        "text": "Packing toys away keeps the floor neat and safe for walking!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "safe_15_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Putting toys back in the bin keeps the floor clear so nobody trips!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_2e18bd0294",
+    "segments": [
+      {
+        "text": "Pack the blocks back into the toy bin",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_0ea41da6ae",
+    "segments": [
+      {
+        "text": "Leave them scattered by the door",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_0ec4714412",
+    "segments": [
+      {
+        "text": "Kick them under the sofa",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_comm_0",
+    "segments": [
+      {
+        "text": "Lesson 1.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Sharing your needs clearly!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Tubig po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means Water please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "CR po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means Toilet please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tulong po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means Help please!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_comm_1",
+    "segments": [
+      {
+        "text": "Lesson 2.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Polite everyday Tagalog phrases!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Pahingi po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means May I have some please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Pakiabot po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means Please pass it.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Paumanhin po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means I am sorry!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_comm_2",
+    "segments": [
+      {
+        "text": "Lesson 3.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Following one-step directions!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "When someone says Sit on the blue chair find the blue chair and sit down calmly.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_comm_3",
+    "segments": [
+      {
+        "text": "Lesson 4.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Following two-step directions!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Always do FIRST step first, THEN second step!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "For example: First pick up the book, then put it on the desk.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_1_q",
+    "segments": [
+      {
+        "text": "You feel thirsty and want a drink.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Which card or phrase should you use?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What do you say when you are thirsty?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_1_hint",
+    "segments": [
+      {
+        "text": "Tubig",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means water!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_1_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Tubig po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means Water please! clear and polite.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4a05ea2f80",
+    "segments": [
+      {
+        "text": "Tubig po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Water please",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6d149921e6",
+    "segments": [
+      {
+        "text": "CR po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Toilet please",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_043ae04957",
+    "segments": [
+      {
+        "text": "Masakit po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "It hurts",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_2_q",
+    "segments": [
+      {
+        "text": "You need to use the bathroom at school or the mall.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What do you say?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do you ask to use the bathroom in the Philippines?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_2_hint",
+    "segments": [
+      {
+        "text": "In the Philippines, the bathroom is called CR Comfort Room",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_2_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "CR po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means Toilet please! everyone in the Philippines understands it right away.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6bd9d30e83",
+    "segments": [
+      {
+        "text": "Gutom po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Hungry",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_532520ca16",
+    "segments": [
+      {
+        "text": "Laro tayo",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Let us play",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_3_q",
+    "segments": [
+      {
+        "text": "Your shoe zipper is stuck and you cannot open it alone.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What can you say?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What do you say when you need help?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_3_hint",
+    "segments": [
+      {
+        "text": "Tulong",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means help!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_3_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Tulong po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means Help please! asking for help is smart!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_09bd38eb43",
+    "segments": [
+      {
+        "text": "Tulong po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Help please",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6d031425c9",
+    "segments": [
+      {
+        "text": "Tapos na po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "All done",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6683085ddd",
+    "segments": [
+      {
+        "text": "Tara na",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Let us go",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_4_q",
+    "segments": [
+      {
+        "text": "Your tummy or tooth hurts.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Which phrase helps Mom and Dad know right away?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do you tell your parents something hurts?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_4_hint",
+    "segments": [
+      {
+        "text": "Masakit",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means painful or hurts!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_4_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Masakit po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means It hurts and you can point to where it hurts so parents can help!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_29cc244b25",
+    "segments": [
+      {
+        "text": "Masaya ako",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "I am happy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d3df45b463",
+    "segments": [
+      {
+        "text": "Salamat po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Thank you",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_5_q",
+    "segments": [
+      {
+        "text": "What does",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Tapos na po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "mean in English?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Translate",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Tapos na po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_5_hint",
+    "segments": [
+      {
+        "text": "You say this when you finish eating or finish an activity!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_5_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Tapos na po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means All done! or I am finished!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c9b5b1dac7",
+    "segments": [
+      {
+        "text": "All done / I am finished",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_fe262c44aa",
+    "segments": [
+      {
+        "text": "Wait a moment",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_2aa2d21a7f",
+    "segments": [
+      {
+        "text": "I want water",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_6_q",
+    "segments": [
+      {
+        "text": "What does",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Pahingi po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "mean when Mom is holding cookies?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Translate",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Pahingi po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_6_hint",
+    "segments": [
+      {
+        "text": "Say this politely when asking for a snack or share!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_6_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Pahingi po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means May I have some please?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_7b90b7848f",
+    "segments": [
+      {
+        "text": "May I have some please?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ba6426976e",
+    "segments": [
+      {
+        "text": "Put it in the trash",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_06fdecda08",
+    "segments": [
+      {
+        "text": "I am sleepy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_7_q",
+    "segments": [
+      {
+        "text": "What does",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Sandali lang po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "mean?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Translate",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Sandali lang po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_7_hint",
+    "segments": [
+      {
+        "text": "Think of holding up one finger politely when you need a second!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_7_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Sandali lang po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means Just a moment or Wait please!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ebbee7e598",
+    "segments": [
+      {
+        "text": "Just a moment / Wait please",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_06f1da6c81",
+    "segments": [
+      {
+        "text": "Let us run",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4e44298897",
+    "segments": [
+      {
+        "text": "Good morning",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_8_q",
+    "segments": [
+      {
+        "text": "The spoon is across the table where you cannot reach.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What can you say?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do you ask someone to pass the spoon?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_8_hint",
+    "segments": [
+      {
+        "text": "Pakiabot po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means Please pass",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_8_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Pakiabot po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "politely asks someone to pass something you cannot reach!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8a49f8c4d0",
+    "segments": [
+      {
+        "text": "Pakiabot po ng kutsara",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Please pass the spoon",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_b621930683",
+    "segments": [
+      {
+        "text": "Climb onto the table",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_e32012152e",
+    "segments": [
+      {
+        "text": "Scream",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_9_q",
+    "segments": [
+      {
+        "text": "Teacher says: Put the red apple inside the basket. Which picture matches?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Follow the 1-step direction: red apple inside the basket.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_9_hint",
+    "segments": [
+      {
+        "text": "Look for the RED APPLE and the BASKET!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_9_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Putting the red apple inside the basket matches the exact instruction!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_e6dc932939",
+    "segments": [
+      {
+        "text": "inside",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ae4c556a11",
+    "segments": [
+      {
+        "text": "inside",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_b14a91e733",
+    "segments": [
+      {
+        "text": "under",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_10_q",
+    "segments": [
+      {
+        "text": "Mom says: First wash your hands, then sit at the table. What do you do FIRST?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Look closely at the word FIRST in the 2-step instruction.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_10_hint",
+    "segments": [
+      {
+        "text": "Read what comes right after the word First",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_10_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Step 1 First is washing your hands, and Step 2 Then is sitting at the table!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_cf3ba11d33",
+    "segments": [
+      {
+        "text": "Wash your hands",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_f26f59e2f6",
+    "segments": [
+      {
+        "text": "Sit at the table",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_7f75832a2a",
+    "segments": [
+      {
+        "text": "Turn on the TV",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_11_q",
+    "segments": [
+      {
+        "text": "Dad says: First pick up your backpack, then hang it on the hook. What do you do SECOND?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Look closely at what comes AFTER picking up the backpack.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_11_hint",
+    "segments": [
+      {
+        "text": "Read what comes after the word then",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_11_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "First you pick up the backpack, and second then you hang it on the hook!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c467d8f683",
+    "segments": [
+      {
+        "text": "Hang it on the hook",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8738957e42",
+    "segments": [
+      {
+        "text": "Drop it on the floor",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_727be6c8db",
+    "segments": [
+      {
+        "text": "Take off your shoes",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_12_q",
+    "segments": [
+      {
+        "text": "When someone asks Do you want to play? and you do NOT want to right now, what can you say?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "How do you say no politely?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_12_hint",
+    "segments": [
+      {
+        "text": "It is always okay to say No thank you politely!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_12_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Saying",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Hindi po, maybe later",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "lets friends know kindly that you want space right now!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_b4888c24ed",
+    "segments": [
+      {
+        "text": "Hindi po, maybe later",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "No thank you",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_86bb204162",
+    "segments": [
+      {
+        "text": "Hit them",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_205af0e7ef",
+    "segments": [
+      {
+        "text": "Push them down",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_13_q",
+    "segments": [
+      {
+        "text": "What does",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Magandang umaga po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "mean when you wake up?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Translate",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Magandang umaga po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_13_hint",
+    "segments": [
+      {
+        "text": "Umaga",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means morning!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_13_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Magandang umaga po",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means Good morning",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c843a05d2d",
+    "segments": [
+      {
+        "text": "Good night",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_9bb2fd6b82",
+    "segments": [
+      {
+        "text": "I am hungry",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_14_q",
+    "segments": [
+      {
+        "text": "You want to know where your favorite blue toy is.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Which question helps?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Pick the question that asks WHERE something is.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_14_hint",
+    "segments": [
+      {
+        "text": "Using Where is... helps adults find exactly what you are looking for!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_14_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Asking Where is my blue toy, please? gives clear words so Mom or Dad can help you find it!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_1ee2f20477",
+    "segments": [
+      {
+        "text": "Where is my blue toy, please?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_081e531dbd",
+    "segments": [
+      {
+        "text": "Blue! yelling",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_61fa2ea03b",
+    "segments": [
+      {
+        "text": "Cry without pointing",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_15_q",
+    "segments": [
+      {
+        "text": "You do not understand what the teacher asked you to do.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What is a great thing to say?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "What should you do when instructions are confusing?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "comm_15_hint",
+    "segments": [
+      {
+        "text": "Asking for a visual example or repeat is always smart!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "comm_15_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Asking Can you show me again, please? helps your teacher show you clearly step by step!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_50589f64eb",
+    "segments": [
+      {
+        "text": "Can you show me again, please?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_83ec689c65",
+    "segments": [
+      {
+        "text": "Hide under the desk",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c1946339a2",
+    "segments": [
+      {
+        "text": "Tear the worksheet",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_money_0",
+    "segments": [
+      {
+        "text": "Lesson 1.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Real Philippine coins!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Our five coins are 25 centavos, 1 peso, 5 pesos, 10 pesos, and the two-tone 20 peso coin!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_money_1",
+    "segments": [
+      {
+        "text": "Lesson 2.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Real Philippine paper bills!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Each bill has its own color and number: 20 pesos orange, 50 pesos red, 100 pesos purple, 200 pesos green, 500 pesos yellow, and 1,000 pesos blue!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_money_2",
+    "segments": [
+      {
+        "text": "Lesson 3.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Paying at the",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "sari-sari",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "store!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Look at the price tag, match the right peso coin or bill, and say",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "Salamat po!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "card_money_3",
+    "segments": [
+      {
+        "text": "Lesson 4.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Time of day!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Umaga",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means morning, when we wake up.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Hapon",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means afternoon, after lunch.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Gabi",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.08
+      },
+      {
+        "text": "means night, when the moon shines and we sleep!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_1_q",
+    "segments": [
+      {
+        "text": "Look at this real Philippine coin!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How much is it worth?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Check the number printed on the coin.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_1_hint",
+    "segments": [
+      {
+        "text": "Look closely at the big number 5 on the coin!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_1_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "The number 5 is printed right on the gold-colored coin , that is 5 pesos 5 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_df7abee45f",
+    "segments": [
+      {
+        "text": "5 pesos 5 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_7922284f5e",
+    "segments": [
+      {
+        "text": "1 pesos 1 peso",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_3c77445fc6",
+    "segments": [
+      {
+        "text": "10 pesos 10 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_16a8c7cec2",
+    "segments": [
+      {
+        "text": "20 pesos 20 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_2_q",
+    "segments": [
+      {
+        "text": "How much is this two-tone Philippine coin worth?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Read the number on the large silver-and-gold coin.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_2_hint",
+    "segments": [
+      {
+        "text": "Look at the two-digit number printed in the center!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_2_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "That coin has 10 printed in the center , it is our 10 pesos 10-peso coin!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_15817fdf0c",
+    "segments": [
+      {
+        "text": "25 centavos 25 centavos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_3_q",
+    "segments": [
+      {
+        "text": "Look at this red Philippine bill!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How much is it worth?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Check the color and the corner number on the bill.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_3_hint",
+    "segments": [
+      {
+        "text": "Look at the number 50 in the corner of the red bill!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_3_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "The red Philippine bill with 50 in the corner is 50 pesos 50 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4dc941f7c9",
+    "segments": [
+      {
+        "text": "50 pesos 50 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_94b90ad2f7",
+    "segments": [
+      {
+        "text": "100 pesos 100 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_f953320e60",
+    "segments": [
+      {
+        "text": "500 pesos 500 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_4_q",
+    "segments": [
+      {
+        "text": "How much is this purple Philippine bill worth?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Check the number on the purple bill.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_4_hint",
+    "segments": [
+      {
+        "text": "Count the digits in 1-0-0 on the purple bill!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_4_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "The purple Philippine bill with 100 in the corner is 100 pesos 100 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ff1edf4fab",
+    "segments": [
+      {
+        "text": "200 pesos 200 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6c7c28011e",
+    "segments": [
+      {
+        "text": "1,000 pesos 1,000 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_5_q",
+    "segments": [
+      {
+        "text": "Look at this blue Philippine bill!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How much is it worth?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Check the biggest Philippine bill.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_5_hint",
+    "segments": [
+      {
+        "text": "Count the zeros: 1 with THREE zeros!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_5_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "The blue bill with 1000 is 1,000 pesos 1,000 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_6_q",
+    "segments": [
+      {
+        "text": "Count all the mangoes carefully!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How many mangoes are there?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Count each mango one by one.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_6_hint",
+    "segments": [
+      {
+        "text": "5 on the top row, plus 3 on the bottom row!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_6_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "5 + 3 = 8!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "There are 8 mangoes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c9f0f895fb",
+    "segments": [
+      {
+        "text": "8",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_1679091c5a",
+    "segments": [
+      {
+        "text": "6",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d3d9446802",
+    "segments": [
+      {
+        "text": "10",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8f14e45fce",
+    "segments": [
+      {
+        "text": "7",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_7_q",
+    "segments": [
+      {
+        "text": "Count the stars!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How many stars do you see?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Count every star carefully.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_7_hint",
+    "segments": [
+      {
+        "text": "There are 6 stars on top and 6 stars on the bottom!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_7_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "6 + 6 = 12!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "There are 12 stars.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c20ad4d76f",
+    "segments": [
+      {
+        "text": "12",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_aab3238922",
+    "segments": [
+      {
+        "text": "14",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_45c48cce2e",
+    "segments": [
+      {
+        "text": "9",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_8_q",
+    "segments": [
+      {
+        "text": "A pack of biscuits costs 10 pesos.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Which real coin pays for it exactly?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Match the 10 pesos price tag.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_8_hint",
+    "segments": [
+      {
+        "text": "Find the coin that has the exact same number 10!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_8_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "A 10 pesos coin pays for 10 pesos biscuits with zero change needed!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_256fc9a7cc",
+    "segments": [
+      {
+        "text": "10 pesos coin",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_10cf525f67",
+    "segments": [
+      {
+        "text": "1 pesos coin",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_895fbe17bf",
+    "segments": [
+      {
+        "text": "5 pesos coin",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_9_q",
+    "segments": [
+      {
+        "text": "A bottle of cold water costs 20 pesos.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Which bill or coin pays 20 pesos?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Match the 20 pesos price tag.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_9_hint",
+    "segments": [
+      {
+        "text": "Find the money that says 20!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_9_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "A 20 pesos bill or 20 pesos coin pays for 20 pesos water!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_0ae87d5648",
+    "segments": [
+      {
+        "text": "20 pesos bill or coin",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_10_q",
+    "segments": [
+      {
+        "text": "You have one 5 pesos coin and one 1 pesos coin.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How many pesos do you have in all?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Add 5 pesos plus 1 peso.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_10_hint",
+    "segments": [
+      {
+        "text": "Start at 5 and count up 1 more!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_10_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "5 + 1 = 6!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "You have 6 pesos in all.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8649811290",
+    "segments": [
+      {
+        "text": "6 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c708a1d824",
+    "segments": [
+      {
+        "text": "4 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a61f2631e6",
+    "segments": [
+      {
+        "text": "10 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_97d9122000",
+    "segments": [
+      {
+        "text": "15 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_11_q",
+    "segments": [
+      {
+        "text": "You have two 5 pesos coins.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "How many pesos do you have altogether?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Add 5 pesos plus 5 pesos.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_11_hint",
+    "segments": [
+      {
+        "text": "Count by 5s: 5, 10!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_11_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "5 + 5 = 10!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Two 5 pesos coins equal 10 pesos!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_5ce5a0787f",
+    "segments": [
+      {
+        "text": "5 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_fcec1b005f",
+    "segments": [
+      {
+        "text": "20 pesos",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_12_q",
+    "segments": [
+      {
+        "text": "Which Philippine bill is WORTH MORE?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Pick the bigger money value.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_12_hint",
+    "segments": [
+      {
+        "text": "Which number is bigger: 100 or 20?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_12_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "100 is bigger than 20, so the 100 pesos bill is worth more!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_768c0b35ae",
+    "segments": [
+      {
+        "text": "100 pesos bill",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_e1e5a48781",
+    "segments": [
+      {
+        "text": "20 pesos bill",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_3060db47f3",
+    "segments": [
+      {
+        "text": "They are the same",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_13_q",
+    "segments": [
+      {
+        "text": "The sun just came up and you are eating breakfast.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What time of day is it?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Name the morning time in Tagalog & English.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_13_hint",
+    "segments": [
+      {
+        "text": "Breakfast happens right after waking up in the...",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_13_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Umaga",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means morning , the start of the day!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ea3c705deb",
+    "segments": [
+      {
+        "text": "Umaga",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Morning",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_40275c6245",
+    "segments": [
+      {
+        "text": "Gabi",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Night",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_7a765f10f7",
+    "segments": [
+      {
+        "text": "Hapon",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Afternoon",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_14_q",
+    "segments": [
+      {
+        "text": "The moon and stars are out and it is time for pajamas and sleep.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "What time is it?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Name the night time in Tagalog & English.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_14_hint",
+    "segments": [
+      {
+        "text": "When the moon shines, we say",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Magandang gabi!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_14_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Gabi",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "means night , time to rest and sleep!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_15_q",
+    "segments": [
+      {
+        "text": "Your snack costs 15 pesos and you have a 20 pesos bill.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Do you have ENOUGH money to buy it?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.35
+      },
+      {
+        "text": "Is 20 pesos enough to pay for 15 pesos?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "mon_15_hint",
+    "segments": [
+      {
+        "text": "Compare 20 and 15!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Is 20 bigger than 15?",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "mon_15_exp",
+    "segments": [
+      {
+        "text": "Good try!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Yes!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Since 20 is bigger than 15, you have enough money and will even get 5 pesos change!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_5031390e48",
+    "segments": [
+      {
+        "text": "Yes!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "20 pesos is enough with 5 pesos change",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_454f5ade04",
+    "segments": [
+      {
+        "text": "No, 20 pesos is too small",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "aac_need_break",
+    "segments": [
+      {
+        "text": "I need a break.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Pahinga muna po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_need_break",
+    "segments": [
+      {
+        "text": "I need a break.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_need_loud",
+    "segments": [
+      {
+        "text": "It is too loud.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Masyadong maingay.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_need_loud",
+    "segments": [
+      {
+        "text": "It is too loud.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_need_water",
+    "segments": [
+      {
+        "text": "Water please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Tubig po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_need_water",
+    "segments": [
+      {
+        "text": "Water please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_need_cr",
+    "segments": [
+      {
+        "text": "Toilet please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "CR po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_need_cr",
+    "segments": [
+      {
+        "text": "Toilet please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_need_hungry",
+    "segments": [
+      {
+        "text": "I am hungry.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Gutom na po ako.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_need_hungry",
+    "segments": [
+      {
+        "text": "I am hungry.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_need_hurts",
+    "segments": [
+      {
+        "text": "It hurts.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Masakit po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_need_hurts",
+    "segments": [
+      {
+        "text": "It hurts.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_need_help",
+    "segments": [
+      {
+        "text": "Help please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Tulong po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_need_help",
+    "segments": [
+      {
+        "text": "Help please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_need_done",
+    "segments": [
+      {
+        "text": "All done.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Tapos na po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_need_done",
+    "segments": [
+      {
+        "text": "All done.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_act_want",
+    "segments": [
+      {
+        "text": "I want",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Gusto ko po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_act_want",
+    "segments": [
+      {
+        "text": "I want",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_act_stop",
+    "segments": [
+      {
+        "text": "Stop please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Tigil po muna.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_act_stop",
+    "segments": [
+      {
+        "text": "Stop please.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_act_wait",
+    "segments": [
+      {
+        "text": "Wait.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Sandali lang po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_act_wait",
+    "segments": [
+      {
+        "text": "Wait.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_act_play",
+    "segments": [
+      {
+        "text": "Let us play.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Laro tayo.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_act_play",
+    "segments": [
+      {
+        "text": "Let us play.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_act_eat",
+    "segments": [
+      {
+        "text": "Eat.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Kain na.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_act_eat",
+    "segments": [
+      {
+        "text": "Eat.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_act_sleep",
+    "segments": [
+      {
+        "text": "Sleep.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Tulog na.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_act_sleep",
+    "segments": [
+      {
+        "text": "Sleep.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_act_go",
+    "segments": [
+      {
+        "text": "Let us go.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Tara na.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_act_go",
+    "segments": [
+      {
+        "text": "Let us go.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_act_look",
+    "segments": [
+      {
+        "text": "Look.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Tingnan mo.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_act_look",
+    "segments": [
+      {
+        "text": "Look.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_feel_happy",
+    "segments": [
+      {
+        "text": "I feel happy.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Masaya ako.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_feel_happy",
+    "segments": [
+      {
+        "text": "I feel happy.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_feel_calm",
+    "segments": [
+      {
+        "text": "I feel calm.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Kalmado ako.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_feel_calm",
+    "segments": [
+      {
+        "text": "I feel calm.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_feel_tired",
+    "segments": [
+      {
+        "text": "I feel tired.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Pagod na ako.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_feel_tired",
+    "segments": [
+      {
+        "text": "I feel tired.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_feel_angry",
+    "segments": [
+      {
+        "text": "I feel angry.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Galit ako.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_feel_angry",
+    "segments": [
+      {
+        "text": "I feel angry.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_feel_scared",
+    "segments": [
+      {
+        "text": "I feel scared.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Takot ako.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_feel_scared",
+    "segments": [
+      {
+        "text": "I feel scared.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_feel_overwhelmed",
+    "segments": [
+      {
+        "text": "I feel overwhelmed.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Nabibigatan ako.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_feel_overwhelmed",
+    "segments": [
+      {
+        "text": "I feel overwhelmed.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_pol_yes",
+    "segments": [
+      {
+        "text": "Yes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Opo.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_pol_yes",
+    "segments": [
+      {
+        "text": "Yes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_pol_no",
+    "segments": [
+      {
+        "text": "No thank you.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Hindi po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_pol_no",
+    "segments": [
+      {
+        "text": "No thank you.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_pol_thanks",
+    "segments": [
+      {
+        "text": "Thank you.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Salamat po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_pol_thanks",
+    "segments": [
+      {
+        "text": "Thank you.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "aac_pol_sorry",
+    "segments": [
+      {
+        "text": "I am sorry.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Paumanhin po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "aac_en_pol_sorry",
+    "segments": [
+      {
+        "text": "I am sorry.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_m_1",
+    "segments": [
+      {
+        "text": "Wake up and stretch.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Gising na at mag-inat.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_m_1",
+    "segments": [
+      {
+        "text": "Wake up and stretch.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_m_2",
+    "segments": [
+      {
+        "text": "Use the toilet.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Gumamit ng CR.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_m_2",
+    "segments": [
+      {
+        "text": "Use the toilet.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_m_3",
+    "segments": [
+      {
+        "text": "Brush your teeth and wash your face.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Magsipilyo at maghilamos.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_m_3",
+    "segments": [
+      {
+        "text": "Brush your teeth and wash your face.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_m_4",
+    "segments": [
+      {
+        "text": "Put on clean clothes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Magsuot ng malinis na damit.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_m_4",
+    "segments": [
+      {
+        "text": "Put on clean clothes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_m_5",
+    "segments": [
+      {
+        "text": "Eat breakfast and drink water.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Kumain ng almusal at uminom ng tubig.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_m_5",
+    "segments": [
+      {
+        "text": "Eat breakfast and drink water.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_m_6",
+    "segments": [
+      {
+        "text": "Ready for the day!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Handa na!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_m_6",
+    "segments": [
+      {
+        "text": "Ready for the day!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_a_1",
+    "segments": [
+      {
+        "text": "Put your shoes and bag away.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Ilagay sa tamang lugar ang sapatos at bag.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_a_1",
+    "segments": [
+      {
+        "text": "Put your shoes and bag away.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_a_2",
+    "segments": [
+      {
+        "text": "Wash your hands with soap.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Maghugas ng kamay gamit ang sabon.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_a_2",
+    "segments": [
+      {
+        "text": "Wash your hands with soap.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_a_3",
+    "segments": [
+      {
+        "text": "Have a snack and water.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Kumain ng meryenda.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_a_3",
+    "segments": [
+      {
+        "text": "Have a snack and water.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_a_4",
+    "segments": [
+      {
+        "text": "Take a quiet sensory rest.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Tahimik na pahinga muna.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_a_4",
+    "segments": [
+      {
+        "text": "Take a quiet sensory rest.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_a_5",
+    "segments": [
+      {
+        "text": "Time for fun learning.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Oras ng pag-aaral.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_a_5",
+    "segments": [
+      {
+        "text": "Time for fun learning.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_a_6",
+    "segments": [
+      {
+        "text": "Pack up toys when done.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Iligpit ang mga laruan.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_a_6",
+    "segments": [
+      {
+        "text": "Pack up toys when done.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_b_1",
+    "segments": [
+      {
+        "text": "Take a warm bath or wash up.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Magpunas bago matulog.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_b_1",
+    "segments": [
+      {
+        "text": "Take a warm bath or wash up.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_b_2",
+    "segments": [
+      {
+        "text": "Wear cozy pajamas.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Magsuot ng pantulog.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_b_2",
+    "segments": [
+      {
+        "text": "Wear cozy pajamas.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_b_3",
+    "segments": [
+      {
+        "text": "Brush teeth before bed.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Magsipilyo bago matulog.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_b_3",
+    "segments": [
+      {
+        "text": "Brush teeth before bed.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_b_4",
+    "segments": [
+      {
+        "text": "Listen to a calm story or quiet song.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Kalmado na kuwento.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_b_4",
+    "segments": [
+      {
+        "text": "Listen to a calm story or quiet song.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_b_5",
+    "segments": [
+      {
+        "text": "Say goodnight to your family.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Magandang gabi po.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_b_5",
+    "segments": [
+      {
+        "text": "Say goodnight to your family.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "routine_b_6",
+    "segments": [
+      {
+        "text": "Lights low and sweet dreams.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Matulog nang mahimbing.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "routine_en_b_6",
+    "segments": [
+      {
+        "text": "Lights low and sweet dreams.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      }
+    ]
+  },
+  {
+    "id": "sys_breathe_guide",
+    "segments": [
+      {
+        "text": "Let us take a slow calm breath together.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Breathe in, hold gently, and breathe out.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "sys_grounding",
+    "segments": [
+      {
+        "text": "Look around calmly.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Notice 5 things you can see, 4 things you can touch, 3 sounds you hear, 2 smells, and 1 deep breath.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "You are safe.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "sys_timer_1min",
+    "segments": [
+      {
+        "text": "Almost done!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "One minute left.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "sys_timer_done",
+    "segments": [
+      {
+        "text": "Time is up!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Great job switching to what comes next.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  }
+]

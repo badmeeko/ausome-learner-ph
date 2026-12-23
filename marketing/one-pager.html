@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ausome Learner PH — Product One-Pager</title>
+<style>
+  @page { size: A4 portrait; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: #F8FAFC;
+    color: #0F172A;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 6.5mm 10mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2.2mm;
+  }
+
+  /* HERO BANNER */
+  .hero {
+    background: linear-gradient(135deg, #0F766E 0%, #115E59 100%);
+    border-radius: 12px;
+    padding: 4.2mm 5.5mm;
+    color: #FFFFFF;
+    display: grid;
+    grid-template-columns: 1.28fr 0.92fr;
+    gap: 4.5mm;
+    align-items: center;
+    box-shadow: 0 4px 14px rgba(15, 118, 110, 0.16);
+  }
+  .brand-pill {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #CCFBF1;
+    font-size: 7.2pt;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-bottom: 1.6mm;
+  }
+  .hero h1 {
+    font-size: 16pt;
+    line-height: 1.14;
+    font-weight: 800;
+    margin-bottom: 1.5mm;
+    letter-spacing: -0.2px;
+  }
+  .hero-sub {
+    font-size: 8.2pt;
+    line-height: 1.36;
+    color: #E2E8F0;
+    margin-bottom: 2.2mm;
+  }
+  .proof-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .proof-pill {
+    background: #FFFFFF;
+    color: #0F766E;
+    font-size: 7.2pt;
+    font-weight: 700;
+    padding: 2.5px 7px;
+    border-radius: 999px;
+  }
+  .hero-photo-wrap {
+    position: relative;
+    border-radius: 9px;
+    overflow: hidden;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    height: 36mm;
+    background: #134E4A;
+  }
+  .hero-photo-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .hero-caption {
+    position: absolute;
+    bottom: 4px;
+    left: 5px;
+    background: rgba(15, 23, 42, 0.72);
+    color: #F8FAFC;
+    font-size: 6.8pt;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+  }
+
+  /* SECTION HEADERS */
+  .sec-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1.5px solid #CBD5E1;
+    padding-bottom: 1mm;
+    margin-bottom: 1.6mm;
+  }
+  .sec-head h2 {
+    font-size: 8.8pt;
+    font-weight: 800;
+    color: #0F766E;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+  }
+  .sec-head span {
+    font-size: 7.2pt;
+    color: #64748B;
+    font-weight: 600;
+  }
+
+  /* APP SHOWCASE */
+  .showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3.5mm;
+  }
+  .phone-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 9px;
+    padding: 2.2mm;
+    text-align: center;
+  }
+  .phone-bezel {
+    background: #0F172A;
+    border-radius: 8px;
+    padding: 2px;
+    margin-bottom: 1.8mm;
+    border: 1px solid #334155;
+  }
+  .phone-bezel img {
+    width: 100%;
+    height: 46mm;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 6px;
+    display: block;
+  }
+  .phone-title {
+    font-size: 7.8pt;
+    font-weight: 800;
+    color: #0F172A;
+    margin-bottom: 0.6mm;
+  }
+  .phone-desc {
+    font-size: 6.8pt;
+    line-height: 1.3;
+    color: #475569;
+  }
+
+  /* FAB MATRIX */
+  .fab-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 7.25pt;
+    line-height: 1.28;
+  }
+  .fab-table th {
+    background: #0F766E;
+    color: #FFFFFF;
+    text-align: left;
+    padding: 1.5mm 2.4mm;
+    font-size: 7.1pt;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+  }
+  .fab-table td {
+    padding: 1.35mm 2.4mm;
+    border-top: 1px solid #E2E8F0;
+    vertical-align: top;
+  }
+  .fab-table tr:nth-child(even) td {
+    background: #F8FAFC;
+  }
+  .feat-name {
+    font-weight: 800;
+    color: #0F172A;
+    display: block;
+    margin-bottom: 0.5px;
+  }
+  .feat-tag {
+    display: inline-block;
+    font-size: 6.4pt;
+    font-weight: 700;
+    color: #B45309;
+    background: #FEF3C7;
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+  .ben-cell {
+    color: #0F766E;
+    font-weight: 600;
+  }
+
+  /* MARKET FIT + FOOTER */
+  .market-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3mm;
+  }
+  .market-card {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-top: 3px solid #D97706;
+    border-radius: 8px;
+    padding: 2mm 2.6mm;
+  }
+  .market-card h3 {
+    font-size: 7.8pt;
+    font-weight: 800;
+    color: #0F172A;
+    margin-bottom: 0.7mm;
+  }
+  .market-card p {
+    font-size: 6.9pt;
+    line-height: 1.3;
+    color: #475569;
+  }
+
+  .footer-cta {
+    background: #0F172A;
+    color: #FFFFFF;
+    border-radius: 8px;
+    padding: 2.2mm 3.5mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 7.3pt;
+  }
+  .footer-badge {
+    background: #D97706;
+    color: #FFFFFF;
+    font-weight: 800;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 7.2pt;
+    margin-right: 6px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- 1. HERO -->
+  <section class="hero">
+    <div>
+      <div class="brand-pill">AUSOME LEARNER PH • 100% OFFLINE ANDROID APP</div>
+      <h1>Calm Days. Confident Voices. Real Independence.</h1>
+      <p class="hero-sub">
+        The bilingual, sensory-friendly home companion designed with Filipino neurodivergent families — turning daily routines, communication, and life skills into calm, predictable wins.
+      </p>
+      <div class="proof-row">
+        <span class="proof-pill">🎙️ 546 Native PH Voice Clips</span>
+        <span class="proof-pill">📵 100% Offline &amp; Ad-Free</span>
+        <span class="proof-pill">🇵🇭 English + Tagalog</span>
+        <span class="proof-pill">📱 Phones &amp; Tablets</span>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <img src="hero-family.jpg" alt="Filipino mother and son using Ausome Learner PH together">
+      <div class="hero-caption">💚 Neurodiversity-Affirming Home Support</div>
+    </div>
+  </section>
+
+  <!-- 2. REAL APP SCREENSHOTS -->
+  <section>
+    <div class="sec-head">
+      <h2>Inside the App — Built for Calm Focus</h2>
+      <span>Actual mobile screens • Low-glare palette • Large 64px+ touch targets</span>
+    </div>
+    <div class="showcase-grid">
+      <div class="phone-card">
+        <div class="phone-bezel"><img src="shot-home.png" alt="Learner Home Dashboard"></div>
+        <div class="phone-title">Token Board &amp; Mood</div>
+        <div class="phone-desc">Visual stars toward real-life rewards + gentle body check-in.</div>
+      </div>
+      <div class="phone-card">
+        <div class="phone-bezel"><img src="shot-aac.png" alt="Quick-Speak Talk Board"></div>
+        <div class="phone-title">Bilingual Talk Board</div>
+        <div class="phone-desc">Fitzgerald-color AAC cards + parent voice recording &amp; Helper Card.</div>
+      </div>
+      <div class="phone-card">
+        <div class="phone-bezel"><img src="shot-routines.png" alt="Visual Daily Routines"></div>
+        <div class="phone-title">Routines &amp; Stories</div>
+        <div class="phone-desc">Step-by-step "👉 NEXT" cues, transition timer &amp; Social Stories.</div>
+      </div>
+      <div class="phone-card">
+        <div class="phone-bezel"><img src="shot-calm.png" alt="Calm-Down Corner"></div>
+        <div class="phone-title">Calm-Down Corner</div>
+        <div class="phone-desc">Silent-first breathing bubble, Gentle Bubble Pop &amp; Soft Rain.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. CAPABILITIES MATRIX -->
+  <section>
+    <div class="sec-head">
+      <h2>How It Helps Every Day — Built for Kids &amp; Parents</h2>
+      <span>Designed for real-world home routines &amp; clinic continuity</span>
+    </div>
+    <table class="fab-table">
+      <thead>
+        <tr>
+          <th style="width:27%;">What's Included</th>
+          <th style="width:36%;">Why It Works</th>
+          <th style="width:37%;">Impact for Your Child &amp; Family</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="feat-name">🗣️ Bilingual Talk Board (AAC) + Parent Voice</span><span class="feat-tag">Fitzgerald Key</span></td>
+          <td>Combines 26 English/Tagalog core cards with Sentence Builder or 1-Tap Direct Speak, plus native 3s parent voice recording.</td>
+          <td class="ben-cell">Gives minimally speaking kids an instant voice — hearing Mom, Dad, or Lola reduces daily frustration and meltdowns.</td>
+        </tr>
+        <tr>
+          <td><span class="feat-name">⭐ First → Then Token Board &amp; Routines</span><span class="feat-tag">Executive Function</span></td>
+          <td>Pairs visual Star goals with customizable Morning/After-School/Bedtime checklists, "👉 NEXT" highlights, and 3-step Social Stories.</td>
+          <td class="ben-cell">Predictable transitions eliminate power struggles; kids see what happens next and earn real-life rewards proudly.</td>
+        </tr>
+        <tr>
+          <td><span class="feat-name">🫧 Silent-First Calm-Down Corner</span><span class="feat-tag">Sensory Safety</span></td>
+          <td>Always-accessible modal that stops all quiz speech on open, offering slow 4-2-4 breathing, Gentle Bubble Pop, and Soft Rain audio.</td>
+          <td class="ben-cell">Supports independent emotional regulation during sensory overload without loud buzzers, timers, or punitive fail states.</td>
+        </tr>
+        <tr>
+          <td><span class="feat-name">📚 5 Everyday Life-Skill Modules</span><span class="feat-tag">75 Guided Scenarios</span></td>
+          <td>Visual Study Cards, Tap-to-Hear choices, and Listen-First explanations across Feelings, Social, Safety, Communication, and BSP Money.</td>
+          <td class="ben-cell">Builds practical independence (₱1–₱1,000 recognition, "Po &amp; Opo", community safety) at your child's own calm pace.</td>
+        </tr>
+        <tr>
+          <td><span class="feat-name">👨‍👩‍👧 Parent Insights Hub &amp; Helper Card</span><span class="feat-tag">Caregiver Control</span></td>
+          <td>PIN-gated dashboard with sensory toggles, Large Text Mode, 7-day consistency strip, printable charts, and 1-tap Therapist Summary.</td>
+          <td class="ben-cell">Saves parents hours of manual tracking — share real home progress with OTs/SLPs via Viber/Messenger in one tap.</td>
+        </tr>
+        <tr>
+          <td><span class="feat-name">📵 100% Offline, Ad-Free &amp; Multi-Child</span><span class="feat-tag">Zero Tracking</span></td>
+          <td>All 546 PH voice clips, BSP assets, custom photos, and voice recordings live locally in the APK with zero internet or ads.</td>
+          <td class="ben-cell">Works anywhere (province, clinic waiting rooms, brownouts) with complete privacy and zero accidental in-app purchases.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 4. PHILIPPINE MARKET FIT & CTA -->
+  <section>
+    <div class="sec-head">
+      <h2>Why Ausome Learner PH Wins for Filipino Families</h2>
+      <span>100% Neurodiversity-Affirming • Zero Clinical Jargon</span>
+    </div>
+    <div class="market-grid">
+      <div class="market-card">
+        <h3>🏥 Bridges Therapy &amp; Home</h3>
+        <p>With Philippine OT/SLP sessions costing ₱1,000–₱2,500/hr and long waitlists, parents get a structured 5-minute daily home practice companion.</p>
+      </div>
+      <div class="market-card">
+        <h3>🇵🇭 Authentic Filipino Context</h3>
+        <p>Natural Philippine English &amp; Tagalog voices, real BSP bills/coins, "Po &amp; Opo" culture, and ready-to-use Haircut, Mall &amp; Brownout Social Stories.</p>
+      </div>
+      <div class="market-card">
+        <h3>💚 Trust-First Family Model</h3>
+        <p>Zero ads, zero loot boxes, and a Free Forever Core — earning parent trust as an everyday home essential before any optional premium packs.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-cta">
+    <div><span class="footer-badge">AusomeLearner.apk (23.28 MB)</span> Android 7.0+ Phones &amp; Tablets • 100% Offline Ready</div>
+    <div style="color:#CCFBF1; font-weight:700;">Empowering every ausome learner, one calm step at a time.</div>
+  </footer>
+
+</div>
+</body>
+</html>
