@@ -199,7 +199,8 @@ class ParentHubManager {
     const snapEl = document.getElementById('parent-caregiver-snapshot');
     if (snapEl) {
       const topMood = p.moodLogs.length ? p.moodLogs[0].label : 'None yet';
-      snapEl.innerHTML = `<b>📅 Caregiver Snapshot:</b> ${totalSessions} total sessions • Latest Mood: ${topMood} • Calm Breaks: ${p.calmBreaksUsed || 0}`;
+      const flexDone = Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted.length : 0;
+      snapEl.innerHTML = `<b>📅 Caregiver Snapshot:</b> ${totalSessions} sessions • 🧠 Brain Gym: ${flexDone}/90 • Mood: ${topMood} • Calm Breaks: ${p.calmBreaksUsed || 0}`;
     }
     const weekEl = document.getElementById('parent-week-strip');
     if (weekEl) {
@@ -235,6 +236,16 @@ class ParentHubManager {
     if (delBtn) delBtn.style.display = all.length > 1 ? 'inline-block' : 'none';
     this.renderRoutineEditor();
     this.renderSocialStoriesEditor();
+    const scriptsEl = document.getElementById('parent-scripts-list');
+    if (scriptsEl && typeof FLEX_BRAIN_DATA !== 'undefined') {
+      scriptsEl.innerHTML = FLEX_BRAIN_DATA.parentScripts.map(sc => `
+        <div class="script-card">
+          <div><b>${sc.situation}</b></div>
+          <div style="margin:4px 0; color:#0f766e; font-weight:700;">${sc.sayThis}</div>
+          <div class="note-muted">${sc.whyItWorks}</div>
+        </div>
+      `).join('');
+    }
   }
 
   saveProfileSettings(silent = false) {

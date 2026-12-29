@@ -58,6 +58,20 @@
         <div id="mood-feedback-msg" class="mood-feedback"></div>
       </div>
 
+      <!-- FEATURED 90-DAY FLEXIBLE BRAIN GYM -->
+      <div class="card flex-home-card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <div>
+            <div style="font-weight:800; font-size:16px;">🧠 90-Day Flexible Brain Gym</div>
+            <div id="home-flex-status" class="note-muted">Day 1 of 90 • Calm Pause &amp; Plan B Play</div>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button id="btn-home-open-planb" class="btn-secondary" style="padding:8px 12px; font-size:13px;">🔄 Plan A → B</button>
+            <button id="btn-home-open-brain" class="btn-primary" style="padding:8px 14px; font-size:14px;">▶️ Play 5-Min</button>
+          </div>
+        </div>
+      </div>
+
       <!-- 5 LEARNING MODULES -->
       <div class="section-heading" style="margin:14px 4px 8px;">📚 Everyday Independence &amp; Learning</div>
       <div id="home-modules-grid" class="modules-grid"></div>
@@ -433,6 +447,46 @@
           <div class="note-muted" style="margin-top:6px; font-size:12px;">🍎 iPhone / iPad Tip: Open in Safari → Share → Add to Home Screen for full-screen offline mode (use Guided Access to lock screen for kids).</div>
           <div class="note-muted" style="margin-top:12px; text-align:center;">💚 100% Offline • Zero Ads • Free Forever Core for Ausome Families</div>
         </div>
+
+        <div class="card parent-card">
+          <h3>💬 Calm Parent Co-Regulation Scripts</h3>
+          <p class="subtitle-text" style="margin-bottom:8px;">What to say without walking on eggshells — validate, hold a calm boundary, and offer Plan B or Tomorrow.</p>
+          <div id="parent-scripts-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 8: 90-DAY FLEXIBLE BRAIN GYM -->
+    <section id="view-flex-brain" class="view">
+      <div id="flex-map-wrap">
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+            <div>
+              <h2 style="font-size:20px;">🧠 90-Day Flexible Brain Journey</h2>
+              <div id="flex-progress-label" class="note-muted">0 / 90 Days Completed</div>
+            </div>
+            <button id="btn-flex-open-planb" class="btn-secondary" style="padding:8px 12px; font-size:13px;">🔄 Plan A → B Card</button>
+          </div>
+          <div class="progress-track" style="margin:10px 0;"><div id="flex-progress-bar" class="progress-fill"></div></div>
+          <button id="btn-flex-play-today" class="btn-primary" style="width:100%;">▶️ Play Today's Session (Day 1)</button>
+        </div>
+
+        <div class="flex-phase-tabs">
+          <button class="flex-phase-btn active" data-phase="1">🌱 Days 1–30</button>
+          <button class="flex-phase-btn" data-phase="2">🔄 Days 31–60</button>
+          <button class="flex-phase-btn" data-phase="3">🌟 Days 61–90</button>
+        </div>
+        <div id="flex-phase-note" class="note-muted" style="margin-bottom:8px;"></div>
+        <div id="flex-days-grid" class="flex-days-grid"></div>
+      </div>
+
+      <div id="flex-stage-card" class="card" style="display:none;">
+        <div class="view-top-row" style="margin-bottom:10px;">
+          <button id="btn-flex-back-map" class="btn-back">⬅️ 90-Day Map</button>
+          <span id="flex-stage-badge" class="badge-pill">Day 1 of 90</span>
+        </div>
+        <h2 id="flex-stage-title" style="margin-bottom:8px;">Session Title</h2>
+        <div id="flex-stage-body"></div>
       </div>
     </section>
   </main>
@@ -442,6 +496,7 @@
     <button id="nav-home" class="bottom-nav-btn active">🏠<span>Home</span></button>
     <button id="nav-talk" class="bottom-nav-btn">🗣️<span>Talk Board</span></button>
     <button id="nav-routines" class="bottom-nav-btn">📋<span>Routines</span></button>
+    <button id="nav-brain" class="bottom-nav-btn">🧠<span>Brain Gym</span></button>
   </nav>
 
   <!-- CALM-DOWN CORNER MODAL -->
@@ -533,7 +588,18 @@
     </div>
   </div>
 
+  <!-- PLAN A -> PLAN B MODAL -->
+  <div id="plan-b-modal" class="modal">
+    <div class="modal-box plan-b-modal-box">
+      <h3 style="font-size:24px; margin-bottom:6px;">🔄 Plan A → Plan B Card</h3>
+      <p id="plan-b-step-msg" class="subtitle-text" style="font-size:16px; margin-bottom:12px;">1. Take 1 slow breath together. 2. Tap a calm Plan B!</p>
+      <div id="plan-b-choices" class="choices-col"></div>
+      <button id="btn-plan-b-close" class="btn-primary" style="width:100%; margin-top:14px; font-size:17px; padding:12px;">👍 I Feel Ready</button>
+    </div>
+  </div>
+
   <script src="js/ausomeData.js"></script>
+  <script src="js/flexBrainData.js"></script>
   <script src="js/voiceManifest.js"></script>
   <script src="js/profiles.js"></script>
   <script src="js/audio.js"></script>
@@ -541,6 +607,7 @@
   <script src="js/learnEngine.js"></script>
   <script src="js/talkBoard.js"></script>
   <script src="js/routines.js"></script>
+  <script src="js/flexBrain.js"></script>
   <script src="js/parentHub.js"></script>
   <script src="js/app.js"></script>
 </body>

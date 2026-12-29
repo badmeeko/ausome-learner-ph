@@ -57,6 +57,7 @@ class AusomeProfileManager {
       hiddenRoutineSteps: [],
       routineStepOrder: { morning: [], afterschool: [], bedtime: [] },
       socialStories: [],   // { id, title, emoji, steps: [{ emoji, text }] }
+      flexBrainCompleted: [], // [1, 2, ...] up to 90
       routineLogs: {},     // { 'YYYY-MM-DD': { checked: { 'morning_m_1': true }, claimed: { 'morning': true } } }
       parentNotes: [],     // { text, ts }
       createdAt: new Date().toISOString()
@@ -89,6 +90,7 @@ class AusomeProfileManager {
       hiddenRoutineSteps: Array.isArray(p.hiddenRoutineSteps) ? p.hiddenRoutineSteps : [],
       routineStepOrder,
       socialStories: Array.isArray(p.socialStories) ? p.socialStories : [],
+      flexBrainCompleted: Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted : [],
       routineLogs: (p.routineLogs && typeof p.routineLogs === 'object') ? p.routineLogs : {},
       parentNotes: Array.isArray(p.parentNotes) ? p.parentNotes : [],
       visibleModules: (Array.isArray(p.visibleModules) && p.visibleModules.length > 0) ? p.visibleModules : def.visibleModules
@@ -481,6 +483,7 @@ class AusomeProfileManager {
       `Date: ${new Date().toLocaleDateString()}`,
       `Token Board: ${p.tokenBoard.starsEarned}/${p.tokenBoard.starGoal} stars (Reward: ${p.tokenBoard.rewardName}; Redeemed: ${p.tokenBoard.totalRedeemed || 0}x)`,
       `Calm Breaks Used: ${p.calmBreaksUsed || 0}`,
+      `Flexible Brain Journey: ${(p.flexBrainCompleted || []).length}/90 days completed`,
       `Last 7 Days: ${this.getLast7DaysSummary().map(d => `${d.dayLabel}(R:${d.routinesClaimed}/C:${d.calmBreaks})`).join(' ')}`,
       ``,
       `LEARNING AREAS (Strengths-Based):`
@@ -528,6 +531,31 @@ class AusomeProfileManager {
       `What Motivates Me: ${p.tokenBoard.rewardEmoji} ${p.tokenBoard.rewardName} (Every ${p.tokenBoard.starGoal} ⭐)`,
       `Best Way to Support Me: Clear "First -> Then" steps, short ${p.sessionLength}-item chunks, and gentle patience!`
     ].join('\n');
+  }
+
+  completeFlexBrainDay(dayNum) {
+    const day = Number(dayNum);
+    if (!(day >= 1 && day <= 90)) return { isFirstCompletion: false, totalCompleted: 0 };
+    const p = this.getCurrentProfile();
+    if (!Array.isArray(p.flexBrainCompleted)) p.flexBrainCompleted = [];
+    const isFirstCompletion = !p.flexBrainCompleted.includes(day);
+    if (isFirstCompletion) {
+      p.flexBrainCompleted.push(day);
+      p.flexBrainCompleted.sort((a, b) => a - b);
+      this.awardStar(1);
+    } else {
+      this.saveState();
+    }
+    return { isFirstCompletion, totalCompleted: p.flexBrainCompleted.length };
+  }
+
+  getNextFlexBrainDay() {
+    const p = this.getCurrentProfile();
+    const done = new Set(Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted : []);
+    for (let d = 1; d <= 90; d++) {
+      if (!done.has(d)) return d;
+    }
+    return 90;
   }
 }
 

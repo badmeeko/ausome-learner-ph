@@ -1,10 +1,11 @@
-const CACHE_NAME = 'ausome-learner-ph-v1';
+const CACHE_NAME = 'ausome-learner-ph-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './css/app.css',
   './js/ausomeData.js',
+  './js/flexBrainData.js',
   './js/voiceManifest.js',
   './js/profiles.js',
   './js/audio.js',
@@ -12,6 +13,7 @@ const CORE_ASSETS = [
   './js/learnEngine.js',
   './js/talkBoard.js',
   './js/routines.js',
+  './js/flexBrain.js',
   './js/parentHub.js',
   './js/app.js',
   './assets/icon-192.png',

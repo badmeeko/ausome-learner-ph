@@ -11,6 +11,7 @@ global.localStorage = {
 };
 
 const { AUSOME_DATA } = require('../web/js/ausomeData.js');
+const { FLEX_BRAIN_DATA } = require('../web/js/flexBrainData.js');
 const { AusomeProfileManager } = require('../web/js/profiles.js');
 
 console.log('🧪 Running Ausome Learner PH Verification Suite...');
@@ -168,13 +169,22 @@ console.log(`  ✅ Zero-Leak Bilingual Audit PASSED across all ${jobs.length} vo
 
 // 6. Zero Missing DOM IDs Audit
 const htmlText = fs.readFileSync(path.join(webDir, 'index.html'), 'utf-8');
-const htmlIds = new Set([...htmlText.matchAll(/id="([^"]+)"/g)].map(m => m[1]));
 const jsFiles = walkFiles(path.join(webDir, 'js'));
+const allIds = new Set([...htmlText.matchAll(/id="([^"]+)"/g)].map(m => m[1]));
+jsFiles.forEach(fp => {
+  const js = fs.readFileSync(fp, 'utf-8');
+  for (const m of js.matchAll(/\bid=['"]([^'"]+)['"]/g)) {
+    allIds.add(m[1]);
+  }
+  for (const m of js.matchAll(/\.id\s*=\s*['"]([^'"]+)['"]/g)) {
+    allIds.add(m[1]);
+  }
+});
 const missingIds = [];
 jsFiles.forEach(fp => {
   const js = fs.readFileSync(fp, 'utf-8');
   for (const m of js.matchAll(/getElementById\(['"]([^'"]+)['"]\)/g)) {
-    if (!htmlIds.has(m[1])) missingIds.push(`${path.basename(fp)}: #${m[1]}`);
+    if (!allIds.has(m[1])) missingIds.push(`${path.basename(fp)}: #${m[1]}`);
   }
 });
 assert.strictEqual(missingIds.length, 0, `Missing DOM IDs referenced in JS:\n${missingIds.join('\n')}`);
@@ -193,3 +203,37 @@ pwaManifest.icons.forEach(ic => {
 assert(fs.existsSync(path.join(webDir, 'assets', 'apple-touch-icon.png')), 'apple-touch-icon.png must exist');
 assert(htmlText.includes('apple-mobile-web-app-capable') && htmlText.includes('manifest.webmanifest'), 'index.html must include Apple PWA meta tags & manifest link');
 console.log('  ✅ iOS / iPad PWA readiness (manifest, icons, sw.js & Apple tags) verified!');
+
+// 8. 90-Day Flexible Brain Journey Verification
+assert.strictEqual(FLEX_BRAIN_DATA.phases.length, 3, 'Expected 3 Flexible Brain phases');
+assert.strictEqual(FLEX_BRAIN_DATA.days.length, 90, 'Expected 90 unique Flexible Brain days');
+const dayNums = new Set();
+const dayTitles = new Set();
+FLEX_BRAIN_DATA.days.forEach((d, i) => {
+  assert.strictEqual(d.day, i + 1, `Day ${i + 1} number mismatch`);
+  assert(!dayNums.has(d.day), `Duplicate day number ${d.day}`);
+  assert(!dayTitles.has(d.title), `Duplicate day title ${d.title}`);
+  dayNums.add(d.day);
+  dayTitles.add(d.title);
+  if (d.type === 'planb') {
+    assert(Array.isArray(d.options) && d.options.length === 3, `Day ${d.day} planb must have 3 options`);
+  } else if (d.type === 'traffic') {
+    assert(Array.isArray(d.rounds) && d.rounds.length === 5, `Day ${d.day} traffic must have 5 rounds`);
+  } else if (d.type === 'breath') {
+    assert(d.breathsNeeded === 3 && d.revealEmoji && d.revealTitle, `Day ${d.day} breath must be valid`);
+  } else {
+    assert.fail(`Unknown day type ${d.type}`);
+  }
+});
+assert.strictEqual(pm.getNextFlexBrainDay(), 1, 'Initial next Flexible Brain day must be 1');
+const starsBefore = pm.getCurrentProfile().tokenBoard.starsEarned;
+const fbRes1 = pm.completeFlexBrainDay(1);
+assert.strictEqual(fbRes1.isFirstCompletion, true);
+assert.strictEqual(pm.getCurrentProfile().tokenBoard.starsEarned, starsBefore + 1, 'First completion must award +1 star');
+assert.strictEqual(pm.getNextFlexBrainDay(), 2, 'Next Flexible Brain day should advance to 2');
+const fbRes2 = pm.completeFlexBrainDay(1);
+assert.strictEqual(fbRes2.isFirstCompletion, false);
+assert.strictEqual(pm.getCurrentProfile().tokenBoard.starsEarned, starsBefore + 1, 'Replay must not double-award star');
+const swText = fs.readFileSync(swPath, 'utf-8');
+assert(swText.includes('flexBrainData.js') && swText.includes('flexBrain.js'), 'sw.js must cache flexBrainData.js and flexBrain.js');
+console.log('  ✅ 90-Day Flexible Brain Journey (90 unique days, 3 phases, star guard & SW cache) verified!');

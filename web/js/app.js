@@ -68,6 +68,15 @@ class AusomeApp {
     document.getElementById('nav-home').onclick = () => this.showHome();
     document.getElementById('nav-talk').onclick = () => { this.showView('view-talk'); talkBoard.render(); };
     document.getElementById('nav-routines').onclick = () => { this.showView('view-routines'); routinesManager.render(); };
+    document.getElementById('nav-brain').onclick = () => { this.showView('view-flex-brain'); flexBrain.render(); };
+    document.getElementById('btn-home-open-brain').onclick = () => { this.showView('view-flex-brain'); flexBrain.render(); };
+    document.getElementById('btn-home-open-planb').onclick = () => flexBrain.openPlanBModal();
+    document.getElementById('btn-flex-open-planb').onclick = () => flexBrain.openPlanBModal();
+    document.getElementById('btn-flex-back-map').onclick = () => flexBrain.backToMap();
+    document.getElementById('btn-plan-b-close').onclick = () => flexBrain.closePlanBModal();
+    document.querySelectorAll('.flex-phase-btn').forEach(btn => {
+      btn.onclick = () => flexBrain.selectPhase(btn.dataset.phase);
+    });
 
     document.querySelectorAll('.btn-back-home').forEach(btn => {
       btn.onclick = () => {
@@ -215,6 +224,9 @@ class AusomeApp {
     if (this.currentView === 'view-quiz' && viewId !== 'view-quiz') {
       learnEngine.cancelAdvanceTimer();
     }
+    if (this.currentView === 'view-flex-brain' && viewId !== 'view-flex-brain') {
+      flexBrain.cancelTimers();
+    }
     sounds.stopSpeaking();
     document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
     const target = document.getElementById(viewId);
@@ -236,6 +248,7 @@ class AusomeApp {
     if (viewId === 'view-home') document.getElementById('nav-home').classList.add('active');
     if (viewId === 'view-talk') document.getElementById('nav-talk').classList.add('active');
     if (viewId === 'view-routines') document.getElementById('nav-routines').classList.add('active');
+    if (viewId === 'view-flex-brain') document.getElementById('nav-brain').classList.add('active');
   }
 
   showHome() {
@@ -252,6 +265,13 @@ class AusomeApp {
     badgeEl.textContent = allCount > 1 ? `${p.avatar} ${p.name} 🔄` : `${p.avatar} ${p.name}`;
     badgeEl.title = allCount > 1 ? 'Tap to switch learner' : p.name;
     document.getElementById('home-welcome-name').textContent = `Hi, ${p.name}! ${p.avatar}`;
+
+    const flexEl = document.getElementById('home-flex-status');
+    if (flexEl) {
+      const done = Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted.length : 0;
+      const next = profileManager.getNextFlexBrainDay();
+      flexEl.textContent = `Day ${next} of 90 • ${done} completed`;
+    }
 
     // Render Token Board (capped visual stars + Reward Photo + Reward Unlocked banner)
     const tb = p.tokenBoard;
