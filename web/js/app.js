@@ -71,6 +71,8 @@ class AusomeApp {
     document.getElementById('nav-brain').onclick = () => { this.showView('view-flex-brain'); flexBrain.render(); };
     document.getElementById('btn-home-open-brain').onclick = () => { this.showView('view-flex-brain'); flexBrain.render(); };
     document.getElementById('btn-home-open-planb').onclick = () => flexBrain.openPlanBModal();
+    document.getElementById('btn-flex-shuffle').onclick = () => flexBrain.playRandomActivity();
+    document.getElementById('btn-flex-read').onclick = () => flexBrain.readCurrentActivity();
     document.getElementById('btn-flex-open-planb').onclick = () => flexBrain.openPlanBModal();
     document.getElementById('btn-flex-back-map').onclick = () => flexBrain.backToMap();
     document.getElementById('btn-plan-b-close').onclick = () => flexBrain.closePlanBModal();
@@ -193,6 +195,7 @@ class AusomeApp {
     document.getElementById('btn-p-print-chart').onclick = () => parentHub.printVisualChart();
     document.getElementById('btn-p-cache-offline').onclick = () => parentHub.cacheAllVoicesOffline();
     document.getElementById('btn-p-download-backup').onclick = () => parentHub.downloadBackup();
+    document.getElementById('btn-p-reset-progress').onclick = () => parentHub.resetChildProgress();
     document.getElementById('btn-p-import-backup').onclick = () => document.getElementById('p-import-file').click();
     document.getElementById('p-import-file').onchange = (e) => {
       if (e.target.files && e.target.files[0]) parentHub.handleImportBackup(e.target.files[0]);
@@ -268,9 +271,9 @@ class AusomeApp {
 
     const flexEl = document.getElementById('home-flex-status');
     if (flexEl) {
-      const done = Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted.length : 0;
+      const totalDone = p.flexBrainTotalDone || (Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted.length : 0);
       const next = profileManager.getNextFlexBrainDay();
-      flexEl.textContent = `Day ${next} of 90 • ${done} completed`;
+      flexEl.textContent = `Rotational Play • Next: #${next} • ${totalDone} completed`;
     }
 
     // Render Token Board (capped visual stars + Reward Photo + Reward Unlocked banner)

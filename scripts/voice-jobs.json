@@ -7823,5 +7823,4390 @@
         "pauseAfter": 0.45
       }
     ]
+  },
+  {
+    "id": "flex_en_1_q",
+    "segments": [
+      {
+        "text": "Whole Banana Was Cut",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Dad sliced the banana, and you wanted it whole!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_1_q",
+    "segments": [
+      {
+        "text": "Whole Banana Was Cut",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Dad sliced the banana, and you wanted it whole!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Hiniwa ang saging. Huminga nang malalim at pumili ng Plan B.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_1_ok",
+    "segments": [
+      {
+        "text": "Awesome flexible brain!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Asking for tomorrow is a superpower!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_2_q",
+    "segments": [
+      {
+        "text": "Green Frog Hop!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Freeze hands on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_2_q",
+    "segments": [
+      {
+        "text": "Green Frog Hop!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Freeze hands on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_3_q",
+    "segments": [
+      {
+        "text": "Pink Shirt in the Wash",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your favorite pink shirt is still wet in the laundry.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_3_q",
+    "segments": [
+      {
+        "text": "Pink Shirt in the Wash",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your favorite pink shirt is still wet in the laundry.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Nasa labahan ang paboritong damit. Ano ang Plan B?",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_3_ok",
+    "segments": [
+      {
+        "text": "Great Plan B!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Tomorrow your pink shirt will be clean and ready!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_4_q",
+    "segments": [
+      {
+        "text": "Cloudy Sky Rainbow",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_4_q",
+    "segments": [
+      {
+        "text": "Cloudy Sky Rainbow",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_4_ok",
+    "segments": [
+      {
+        "text": "Rainbow After the Rain!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "My body is calm and bright.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Kalmado at masaya ang katawan ko.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_5_q",
+    "segments": [
+      {
+        "text": "Space Rocket Launch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap to boost on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Hold still on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_5_q",
+    "segments": [
+      {
+        "text": "Space Rocket Launch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap to boost on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Hold still on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_6_q",
+    "segments": [
+      {
+        "text": "Wrong Color Cup",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your water was poured into the green cup instead of the blue cup.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_6_q",
+    "segments": [
+      {
+        "text": "Wrong Color Cup",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your water was poured into the green cup instead of the blue cup.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Ibang kulay ng baso ang nagamit. Ano ang magandang gawin?",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_6_ok",
+    "segments": [
+      {
+        "text": "Cool and flexible!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Water tastes just as refreshing in the green cup!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_7_q",
+    "segments": [
+      {
+        "text": "Favorite Cereal Finished",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The cereal box is empty this morning!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_7_q",
+    "segments": [
+      {
+        "text": "Favorite Cereal Finished",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The cereal box is empty this morning!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Ubos na ang paboritong pagkain. Pili tayo ng Plan B!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_7_ok",
+    "segments": [
+      {
+        "text": "Smart thinking!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Adding it to the grocery list helps everyone!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_8_q",
+    "segments": [
+      {
+        "text": "Jeepney Stop & Go!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Drive on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Brake gently on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_8_q",
+    "segments": [
+      {
+        "text": "Jeepney Stop & Go!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Drive on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Brake gently on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_9_q",
+    "segments": [
+      {
+        "text": "Tablet Battery Low",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The tablet needs to charge right in the middle of your video.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_9_q",
+    "segments": [
+      {
+        "text": "Tablet Battery Low",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The tablet needs to charge right in the middle of your video.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Low-bat na ang tablet at kailangang i-charge.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_9_ok",
+    "segments": [
+      {
+        "text": "Great patience!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Charging helps the tablet rest too!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_10_q",
+    "segments": [
+      {
+        "text": "Sleepy Dino Wakeup",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_10_q",
+    "segments": [
+      {
+        "text": "Sleepy Dino Wakeup",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_10_ok",
+    "segments": [
+      {
+        "text": "Happy Baby Dino!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "Slow breaths help me feel safe.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Ligtas ako kapag humihinga nang dahan-dahan.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_11_q",
+    "segments": [
+      {
+        "text": "Ice Cream Flavor Out",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The store ran out of chocolate ice cream today.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_11_q",
+    "segments": [
+      {
+        "text": "Ice Cream Flavor Out",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The store ran out of chocolate ice cream today.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Walang chocolate flavor ngayon. Ano ang Plan B?",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_11_ok",
+    "segments": [
+      {
+        "text": "Yum!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Trying a new flavor is a brave Plan B!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_12_q",
+    "segments": [
+      {
+        "text": "Bouncing Ball Freeze!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap to bounce on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Freeze on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_12_q",
+    "segments": [
+      {
+        "text": "Bouncing Ball Freeze!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap to bounce on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Freeze on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_13_q",
+    "segments": [
+      {
+        "text": "Shoes Are Muddy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your favorite sneakers got muddy from the rain.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_13_q",
+    "segments": [
+      {
+        "text": "Shoes Are Muddy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your favorite sneakers got muddy from the rain.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Maputik ang sapatos. Pili ng ibang sapatos muna!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_13_ok",
+    "segments": [
+      {
+        "text": "Nice switch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Clean, dry feet feel much better!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_14_q",
+    "segments": [
+      {
+        "text": "Ocean Wave Pearl",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_14_q",
+    "segments": [
+      {
+        "text": "Ocean Wave Pearl",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_14_ok",
+    "segments": [
+      {
+        "text": "Shiny Sea Pearl!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "I can ride big feelings like a wave.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Kaya kong palipasin ang malakas na damdamin.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_15_q",
+    "segments": [
+      {
+        "text": "Butterfly Flutter!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Flutter on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Rest on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_15_q",
+    "segments": [
+      {
+        "text": "Butterfly Flutter!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Flutter on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Rest on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_16_q",
+    "segments": [
+      {
+        "text": "Puzzle Piece Missing",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "One puzzle piece rolled under the sofa and you cannot find it yet.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_16_q",
+    "segments": [
+      {
+        "text": "Puzzle Piece Missing",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "One puzzle piece rolled under the sofa and you cannot find it yet.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Nawawala ang isang piraso ng puzzle.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_16_ok",
+    "segments": [
+      {
+        "text": "Awesome teamwork!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Asking for help keeps play fun!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_17_q",
+    "segments": [
+      {
+        "text": "Cartoon Episode Ended",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your favorite show ended and it is time for dinner.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_17_q",
+    "segments": [
+      {
+        "text": "Cartoon Episode Ended",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your favorite show ended and it is time for dinner.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tapos na ang palabas at kakain na.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_17_ok",
+    "segments": [
+      {
+        "text": "Smooth transition!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Saying goodbye helps our brain switch gears!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_18_q",
+    "segments": [
+      {
+        "text": "Train Station Stop!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Chugga-chugga on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Wait at RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_18_q",
+    "segments": [
+      {
+        "text": "Train Station Stop!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Chugga-chugga on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Wait at RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_19_q",
+    "segments": [
+      {
+        "text": "Toast Got Too Crunchy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The toast came out darker than usual.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_19_q",
+    "segments": [
+      {
+        "text": "Toast Got Too Crunchy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The toast came out darker than usual.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Medyo tostado ang tinapay ngayon.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_19_ok",
+    "segments": [
+      {
+        "text": "Polite and calm!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Asking gently works wonders!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_20_q",
+    "segments": [
+      {
+        "text": "Garden Butterfly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_20_q",
+    "segments": [
+      {
+        "text": "Garden Butterfly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_20_ok",
+    "segments": [
+      {
+        "text": "Gentle Butterfly!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "Quiet breaths give me wings.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Nagbibigay-lakas ang tahimik na paghinga.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_21_q",
+    "segments": [
+      {
+        "text": "Bath Water Needs Warming",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The bath water is still filling up slowly.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_21_q",
+    "segments": [
+      {
+        "text": "Bath Water Needs Warming",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The bath water is still filling up slowly.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Pinupuno pa ang tubig para sa paligo.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_21_ok",
+    "segments": [
+      {
+        "text": "Calm waiting!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Counting helps our body stay relaxed!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_22_q",
+    "segments": [
+      {
+        "text": "Bunny Hop Pause!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Hop on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Freeze ears on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_22_q",
+    "segments": [
+      {
+        "text": "Bunny Hop Pause!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Hop on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Freeze ears on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_23_q",
+    "segments": [
+      {
+        "text": "Spoon Fell on Floor",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your spoon dropped right when you were ready to eat.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_23_q",
+    "segments": [
+      {
+        "text": "Spoon Fell on Floor",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your spoon dropped right when you were ready to eat.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Nahulog ang kutsara sa sahig.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_23_ok",
+    "segments": [
+      {
+        "text": "Easy fix!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Getting a clean spoon takes just a second!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_24_q",
+    "segments": [
+      {
+        "text": "Cozy Moon & Stars",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_24_q",
+    "segments": [
+      {
+        "text": "Cozy Moon & Stars",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_24_ok",
+    "segments": [
+      {
+        "text": "Smiling Crescent Moon!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "I can rest anytime I need.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Pwede akong magpahinga anumang oras.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_25_q",
+    "segments": [
+      {
+        "text": "Turtle Walk & Hide!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Walk on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Tuck in shell on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_25_q",
+    "segments": [
+      {
+        "text": "Turtle Walk & Hide!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Walk on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Tuck in shell on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_26_q",
+    "segments": [
+      {
+        "text": "Wind Blew Paper Away",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "A breeze blew your drawing off the table.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_26_q",
+    "segments": [
+      {
+        "text": "Wind Blew Paper Away",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "A breeze blew your drawing off the table.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Nilipad ng hangin ang papel.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_26_ok",
+    "segments": [
+      {
+        "text": "Clever Plan B!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "A paperweight keeps your art safe!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_27_q",
+    "segments": [
+      {
+        "text": "Socks Feel Scratchy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "One pair of socks feels itchy on your toes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_27_q",
+    "segments": [
+      {
+        "text": "Socks Feel Scratchy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "One pair of socks feels itchy on your toes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Makati sa paa ang medyas.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_27_ok",
+    "segments": [
+      {
+        "text": "Great self-advocacy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Speaking up helps your body feel comfy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_28_q",
+    "segments": [
+      {
+        "text": "Bubble Float Game!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Float on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Pause on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_28_q",
+    "segments": [
+      {
+        "text": "Bubble Float Game!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Float on GO!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Pause on RED!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_29_q",
+    "segments": [
+      {
+        "text": "Nightlight Bulb Out",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your bedroom nightlight stopped glowing at bedtime.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_29_q",
+    "segments": [
+      {
+        "text": "Nightlight Bulb Out",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your bedroom nightlight stopped glowing at bedtime.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Napundi ang nightlight sa kuwarto.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_29_ok",
+    "segments": [
+      {
+        "text": "Safe and calm!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Another soft light keeps the room cozy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_30_q",
+    "segments": [
+      {
+        "text": "Sunny Sunflower",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_30_q",
+    "segments": [
+      {
+        "text": "Sunny Sunflower",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_30_ok",
+    "segments": [
+      {
+        "text": "Blooming Sunflower!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "Patience helps me grow.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Lumalakas ako sa bawat paghihintay.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_31_q",
+    "segments": [
+      {
+        "text": "Purple Marker Is Taken",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Someone else at school is using the purple marker you wanted.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_31_q",
+    "segments": [
+      {
+        "text": "Purple Marker Is Taken",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Someone else at school is using the purple marker you wanted.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "May ibang gumagamit ng purple marker. Ano ang Plan B?",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_31_ok",
+    "segments": [
+      {
+        "text": "Super star!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Sharing and picking another color shows real brain agility!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_32_q",
+    "segments": [
+      {
+        "text": "Star Switcheroo!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap on GO, Freeze on RED, Tap Star on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_32_q",
+    "segments": [
+      {
+        "text": "Star Switcheroo!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap on GO, Freeze on RED, Tap Star on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_33_q",
+    "segments": [
+      {
+        "text": "Drawing Stays at School",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Teacher says your painting needs to dry and go home tomorrow.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_33_q",
+    "segments": [
+      {
+        "text": "Drawing Stays at School",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Teacher says your painting needs to dry and go home tomorrow.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Kailangang patuyuin muna ang drawing hanggang bukas.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_33_ok",
+    "segments": [
+      {
+        "text": "Awesome!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Tomorrow your painting will be dry and look amazing!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_34_q",
+    "segments": [
+      {
+        "text": "Gentle Panda Snack",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_34_q",
+    "segments": [
+      {
+        "text": "Gentle Panda Snack",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_34_ok",
+    "segments": [
+      {
+        "text": "Smiling Bamboo Panda!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "Hearing no is okay , I am safe.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Ayos lang ang \"hindi muna\" , ligtas ako.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_35_q",
+    "segments": [
+      {
+        "text": "Dino Gear Shift!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Stomp on GO, Freeze on RED, Roar-tap on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_35_q",
+    "segments": [
+      {
+        "text": "Dino Gear Shift!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Stomp on GO, Freeze on RED, Roar-tap on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_36_q",
+    "segments": [
+      {
+        "text": "Line Leader Turn Next Time",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Another classmate gets to be line leader today.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_36_q",
+    "segments": [
+      {
+        "text": "Line Leader Turn Next Time",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Another classmate gets to be line leader today.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Iba muna ang line leader ngayon.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_36_ok",
+    "segments": [
+      {
+        "text": "Kind and flexible!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Everyone gets a turn when we wait calmly!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_37_q",
+    "segments": [
+      {
+        "text": "Rain Cancels Playground",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Heavy rain means outdoor recess moved inside the classroom.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_37_q",
+    "segments": [
+      {
+        "text": "Rain Cancels Playground",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Heavy rain means outdoor recess moved inside the classroom.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Umuulan kaya sa loob muna maglalaro.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_37_ok",
+    "segments": [
+      {
+        "text": "Great gear switch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Indoor games can be super fun too!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_38_q",
+    "segments": [
+      {
+        "text": "Rainbow Color Flip!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap on GO, Hands off on RED, Flip on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_38_q",
+    "segments": [
+      {
+        "text": "Rainbow Color Flip!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap on GO, Hands off on RED, Flip on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_39_q",
+    "segments": [
+      {
+        "text": "Seat Changed in Class",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Teacher moved the desks around for a group activity.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_39_q",
+    "segments": [
+      {
+        "text": "Seat Changed in Class",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Teacher moved the desks around for a group activity.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Nagpalit ng puwesto ang mga upuan.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_39_ok",
+    "segments": [
+      {
+        "text": "Brave!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Trying a new spot helps our brain grow stronger!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_40_q",
+    "segments": [
+      {
+        "text": "Magic Kite Breeze",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_40_q",
+    "segments": [
+      {
+        "text": "Magic Kite Breeze",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_40_ok",
+    "segments": [
+      {
+        "text": "Soaring Pinoy Kite!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "I can switch gears like the wind.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Kaya kong magpalit ng plano nang kalmado.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_41_q",
+    "segments": [
+      {
+        "text": "Tag Game Rules Changed",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your friends added a freeze rule to the tag game.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_41_q",
+    "segments": [
+      {
+        "text": "Tag Game Rules Changed",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your friends added a freeze rule to the tag game.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "May bagong rule sa laro ng mga kaibigan.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_41_ok",
+    "segments": [
+      {
+        "text": "Team player!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Learning new rules keeps playtime going!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_42_q",
+    "segments": [
+      {
+        "text": "Kitten Pounce & Freeze!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Pounce on GO, Freeze on RED, Stretch on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_42_q",
+    "segments": [
+      {
+        "text": "Kitten Pounce & Freeze!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Pounce on GO, Freeze on RED, Stretch on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_43_q",
+    "segments": [
+      {
+        "text": "Snack Time Is 5 Mins Later",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Class finished an activity late so snack time starts in 5 minutes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_43_q",
+    "segments": [
+      {
+        "text": "Snack Time Is 5 Mins Later",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Class finished an activity late so snack time starts in 5 minutes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Medyo nahuli nang 5 minuto ang merienda.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_43_ok",
+    "segments": [
+      {
+        "text": "Great waiting skills!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Drinking water helps while we wait!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_44_q",
+    "segments": [
+      {
+        "text": "Friendly Firefly Jar",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_44_q",
+    "segments": [
+      {
+        "text": "Friendly Firefly Jar",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_44_ok",
+    "segments": [
+      {
+        "text": "Glowing Fireflies!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "One calm breath lights my way.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Isang malalim na hinga ang gabay ko.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_45_q",
+    "segments": [
+      {
+        "text": "Robot Power Switch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Beep on GO, Pause on RED, Reboot on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_45_q",
+    "segments": [
+      {
+        "text": "Robot Power Switch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Beep on GO, Pause on RED, Reboot on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_46_q",
+    "segments": [
+      {
+        "text": "Swing Is Occupied",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Both swings at the park are being used right now.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_46_q",
+    "segments": [
+      {
+        "text": "Swing Is Occupied",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Both swings at the park are being used right now.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "May gumagamit pa ng swing.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_46_ok",
+    "segments": [
+      {
+        "text": "Smart Plan B!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Sliding first makes waiting feel super short!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_47_q",
+    "segments": [
+      {
+        "text": "Pencil Tip Broke",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your pencil tip snapped right in the middle of writing.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_47_q",
+    "segments": [
+      {
+        "text": "Pencil Tip Broke",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your pencil tip snapped right in the middle of writing.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Naputol ang tasa ng lapis.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_47_ok",
+    "segments": [
+      {
+        "text": "No big deal!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "A quick sharpen gets you right back on track!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_48_q",
+    "segments": [
+      {
+        "text": "Fish Swim & Turn!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Swim on GO, Float on RED, Turn on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_48_q",
+    "segments": [
+      {
+        "text": "Fish Swim & Turn!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Swim on GO, Float on RED, Turn on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_49_q",
+    "segments": [
+      {
+        "text": "Parent Says Not Today",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Mom says",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Hindi muna ngayon",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "to buying a toy at the store.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_49_q",
+    "segments": [
+      {
+        "text": "Parent Says Not Today",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Mom says",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Hindi muna ngayon",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "to buying a toy at the store.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Sinabi ni Nanay na \"Hindi muna ngayon.\"",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_49_ok",
+    "segments": [
+      {
+        "text": "Mature and calm!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Wish lists help us remember what we like!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_50_q",
+    "segments": [
+      {
+        "text": "Mountain Eagle Glide",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_50_q",
+    "segments": [
+      {
+        "text": "Mountain Eagle Glide",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_50_ok",
+    "segments": [
+      {
+        "text": "Peaceful Eagle!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "I see Plan A and Plan B clearly.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Malinaw sa akin ang Plan A at Plan B.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_51_q",
+    "segments": [
+      {
+        "text": "Storybook Borrowed Already",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The dinosaur book you wanted at the library is checked out.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_51_q",
+    "segments": [
+      {
+        "text": "Storybook Borrowed Already",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The dinosaur book you wanted at the library is checked out.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Nahiram na ang paboritong libro.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_51_ok",
+    "segments": [
+      {
+        "text": "Explorer mindset!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Discovering new books is exciting!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_52_q",
+    "segments": [
+      {
+        "text": "Bicycle Bell Ring!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Pedal on GO, Brake on RED, Ring on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_52_q",
+    "segments": [
+      {
+        "text": "Bicycle Bell Ring!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Pedal on GO, Brake on RED, Ring on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_53_q",
+    "segments": [
+      {
+        "text": "Blocks Tower Knocked Over",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "A friend accidentally bumped your tall block tower.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_53_q",
+    "segments": [
+      {
+        "text": "Blocks Tower Knocked Over",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "A friend accidentally bumped your tall block tower.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Natumba nang hindi sinasadya ang tower.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_53_ok",
+    "segments": [
+      {
+        "text": "Awesome resilience!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Rebuilding together makes it twice as fun!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_54_q",
+    "segments": [
+      {
+        "text": "Warm Cocoa Mug",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_54_q",
+    "segments": [
+      {
+        "text": "Warm Cocoa Mug",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_54_ok",
+    "segments": [
+      {
+        "text": "Cozy Warm Mug!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "I handle surprises calmly.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Kalmado ako kahit may biglang pagbabago.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_55_q",
+    "segments": [
+      {
+        "text": "Kite Wind Shift!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Fly on GO, Hold on RED, Glide on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_55_q",
+    "segments": [
+      {
+        "text": "Kite Wind Shift!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Fly on GO, Hold on RED, Glide on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_56_q",
+    "segments": [
+      {
+        "text": "Music Class Too Loud",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The drums in music class sound extra loud today.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_56_q",
+    "segments": [
+      {
+        "text": "Music Class Too Loud",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The drums in music class sound extra loud today.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Masyadong malakas ang tambol sa klase.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_56_ok",
+    "segments": [
+      {
+        "text": "Smart sensory choice!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Protecting your ears helps you stay calm!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_57_q",
+    "segments": [
+      {
+        "text": "Wrong Sticker Color",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Teacher gave you a green star sticker instead of a gold one.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_57_q",
+    "segments": [
+      {
+        "text": "Wrong Sticker Color",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Teacher gave you a green star sticker instead of a gold one.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Green star ang nakuha imbes na gold.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_57_ok",
+    "segments": [
+      {
+        "text": "Grateful and flexible!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Every star celebrates your effort!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_58_q",
+    "segments": [
+      {
+        "text": "Drumbeat Stop & Switch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap beat on GO, Quiet on RED, Clap on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_58_q",
+    "segments": [
+      {
+        "text": "Drumbeat Stop & Switch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Tap beat on GO, Quiet on RED, Clap on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_59_q",
+    "segments": [
+      {
+        "text": "Computer Turn Ended",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The classroom timer dinged , it is your classmate’s turn.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_59_q",
+    "segments": [
+      {
+        "text": "Computer Turn Ended",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The classroom timer dinged , it is your classmate’s turn.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tapos na ang oras sa computer.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_59_ok",
+    "segments": [
+      {
+        "text": "Respectful and smooth!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Great gear-switching!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_60_q",
+    "segments": [
+      {
+        "text": "Puppy Belly Breaths",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_60_q",
+    "segments": [
+      {
+        "text": "Puppy Belly Breaths",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_60_ok",
+    "segments": [
+      {
+        "text": "Happy Puppy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "My breath is always with me.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Laging kasama ko ang aking paghinga.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_61_q",
+    "segments": [
+      {
+        "text": "Haircut Buzz Sound",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The barber’s clippers sound loud near your ears.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_61_q",
+    "segments": [
+      {
+        "text": "Haircut Buzz Sound",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The barber’s clippers sound loud near your ears.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Maingay ang panggupit ng buhok.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_61_ok",
+    "segments": [
+      {
+        "text": "Brave!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Telling adults what helps your ears makes haircuts easier!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_62_q",
+    "segments": [
+      {
+        "text": "Supermarket Cart Shift!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Roll on GO, Wait in line on RED, Aisle B on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_62_q",
+    "segments": [
+      {
+        "text": "Supermarket Cart Shift!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Roll on GO, Wait in line on RED, Aisle B on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_63_q",
+    "segments": [
+      {
+        "text": "Dentist Light Is Bright",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The dentist lamp feels very bright on your eyes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_63_q",
+    "segments": [
+      {
+        "text": "Dentist Light Is Bright",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The dentist lamp feels very bright on your eyes.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Maliwanag ang ilaw sa dentista.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_63_ok",
+    "segments": [
+      {
+        "text": "Genius Plan B!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Cool sunglasses make the dentist chair easy!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_64_q",
+    "segments": [
+      {
+        "text": "Mango Tree Shade",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_64_q",
+    "segments": [
+      {
+        "text": "Mango Tree Shade",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_64_ok",
+    "segments": [
+      {
+        "text": "Sweet Golden Mango!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "Waiting calmly brings sweet rewards.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "May magandang bunga ang paghihintay.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_65_q",
+    "segments": [
+      {
+        "text": "Weather Switcheroo!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Walk on GO, Shelter on RED, Umbrella on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_65_q",
+    "segments": [
+      {
+        "text": "Weather Switcheroo!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Walk on GO, Shelter on RED, Umbrella on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_66_q",
+    "segments": [
+      {
+        "text": "Brownout at Home",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The electricity went out and the fan & Wi-Fi turned off.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_66_q",
+    "segments": [
+      {
+        "text": "Brownout at Home",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The electricity went out and the fan & Wi-Fi turned off.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Nag-brownout at namatay ang ilaw at Wi-Fi.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_66_ok",
+    "segments": [
+      {
+        "text": "Awesome Filipino Plan B!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Shadow puppets turn brownouts into fun!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_67_q",
+    "segments": [
+      {
+        "text": "Heavy Manila Traffic",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The car is stuck in traffic longer than expected.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_67_q",
+    "segments": [
+      {
+        "text": "Heavy Manila Traffic",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The car is stuck in traffic longer than expected.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Matagal ang traffic sa daan.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_67_ok",
+    "segments": [
+      {
+        "text": "Safe and calm traveler!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "I-Spy makes traffic fly by!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_68_q",
+    "segments": [
+      {
+        "text": "School Bell Transition!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Work on GO, Listen on RED, Next Subject on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_68_q",
+    "segments": [
+      {
+        "text": "School Bell Transition!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Work on GO, Listen on RED, Next Subject on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_69_q",
+    "segments": [
+      {
+        "text": "Long Grocery Checkout Line",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "There are 5 carts ahead of you at the supermarket.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_69_q",
+    "segments": [
+      {
+        "text": "Long Grocery Checkout Line",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "There are 5 carts ahead of you at the supermarket.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Mahaba ang pila sa cashier.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_69_ok",
+    "segments": [
+      {
+        "text": "Awesome helper!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Spotting colors keeps your brain busy and calm!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_70_q",
+    "segments": [
+      {
+        "text": "Jeepney Sunrise",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_70_q",
+    "segments": [
+      {
+        "text": "Jeepney Sunrise",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_70_ok",
+    "segments": [
+      {
+        "text": "Golden Morning Sky!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "New day, fresh Plan B choices!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Bagong araw, bagong mga pagpipilian!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_71_q",
+    "segments": [
+      {
+        "text": "Jollibee Chicken Wait",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your favorite meal takes 10 minutes extra to cook fresh.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_71_q",
+    "segments": [
+      {
+        "text": "Jollibee Chicken Wait",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your favorite meal takes 10 minutes extra to cook fresh.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Maghihintay pa nang 10 minuto para sa pagkain.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_71_ok",
+    "segments": [
+      {
+        "text": "Great patience!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Fresh food is worth a calm wait!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_72_q",
+    "segments": [
+      {
+        "text": "Playground Turn Switch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Play on GO, Wait turn on RED, Slide B on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_72_q",
+    "segments": [
+      {
+        "text": "Playground Turn Switch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Play on GO, Wait turn on RED, Slide B on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_73_q",
+    "segments": [
+      {
+        "text": "Sibling Wants Same Toy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your younger sibling wants to hold the car you are playing with.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_73_q",
+    "segments": [
+      {
+        "text": "Sibling Wants Same Toy",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Your younger sibling wants to hold the car you are playing with.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Gustong humiram ng kapatid mo.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_73_ok",
+    "segments": [
+      {
+        "text": "Kind big sibling!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Offering a second toy solves it fast!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_74_q",
+    "segments": [
+      {
+        "text": "Coral Reef Dolphin",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_74_q",
+    "segments": [
+      {
+        "text": "Coral Reef Dolphin",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_74_ok",
+    "segments": [
+      {
+        "text": "Playful Dolphin!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "My flexible brain flows smoothly.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Magaan ang pag-iisip ko kapag nag-iiba ang plano.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_75_q",
+    "segments": [
+      {
+        "text": "Chef Kitchen Swap!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Stir on GO, Cool down on RED, New Bowl on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_75_q",
+    "segments": [
+      {
+        "text": "Chef Kitchen Swap!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Stir on GO, Cool down on RED, New Bowl on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_76_q",
+    "segments": [
+      {
+        "text": "Mall Escalator Out of Order",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The escalator is blocked for repair, so we take the stairs.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_76_q",
+    "segments": [
+      {
+        "text": "Mall Escalator Out of Order",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The escalator is blocked for repair, so we take the stairs.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Hindi gumagana ang escalator; maghahagdan muna.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_76_ok",
+    "segments": [
+      {
+        "text": "Flexible mover!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Stairs and elevators get us there safely too!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_77_q",
+    "segments": [
+      {
+        "text": "Birthday Party Noise",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Everyone sang loudly and popped balloons at the party.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_77_q",
+    "segments": [
+      {
+        "text": "Birthday Party Noise",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Everyone sang loudly and popped balloons at the party.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Maingay ang mga lobo at kanta sa party.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_77_ok",
+    "segments": [
+      {
+        "text": "Smart self-care!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Taking a quiet corner break lets you enjoy the party!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_78_q",
+    "segments": [
+      {
+        "text": "Firefly Glow & Rest!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Glow on GO, Dim on RED, Twinkle on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_78_q",
+    "segments": [
+      {
+        "text": "Firefly Glow & Rest!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Glow on GO, Dim on RED, Twinkle on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_79_q",
+    "segments": [
+      {
+        "text": "Park Slide Is Wet",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Morning dew made the park slide wet.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_79_q",
+    "segments": [
+      {
+        "text": "Park Slide Is Wet",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Morning dew made the park slide wet.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Basa pa ang slide sa park.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_79_ok",
+    "segments": [
+      {
+        "text": "Clever Plan B!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Swings and seesaws are super fun!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_80_q",
+    "segments": [
+      {
+        "text": "Lighthouse Beam",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_80_q",
+    "segments": [
+      {
+        "text": "Lighthouse Beam",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_80_ok",
+    "segments": [
+      {
+        "text": "Steady Lighthouse!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "I stay steady even in loud places.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Matatag ako kahit sa maingay na lugar.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_81_q",
+    "segments": [
+      {
+        "text": "Wrong Order Delivered",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The restaurant packed rice instead of fries.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_81_q",
+    "segments": [
+      {
+        "text": "Wrong Order Delivered",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The restaurant packed rice instead of fries.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Ibang side dish ang dumating.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_81_ok",
+    "segments": [
+      {
+        "text": "Calm problem-solver!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Checking kindly fixes mix-ups fast!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_82_q",
+    "segments": [
+      {
+        "text": "Music Freeze Champion!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Dance on GO, Statue on RED, New Move on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_82_q",
+    "segments": [
+      {
+        "text": "Music Freeze Champion!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Dance on GO, Statue on RED, New Move on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_83_q",
+    "segments": [
+      {
+        "text": "Grandma Nap Time",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Lola",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "is resting so the living room needs quiet voices.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_83_q",
+    "segments": [
+      {
+        "text": "Grandma Nap Time",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Lola",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "is resting so the living room needs quiet voices.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Nagpapahinga si Lola kaya tahimik muna.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_83_ok",
+    "segments": [
+      {
+        "text": "Respectful and loving!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Whisper voices show care for",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.07
+      },
+      {
+        "text": "Lola",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_84_q",
+    "segments": [
+      {
+        "text": "Paper Boat River",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_84_q",
+    "segments": [
+      {
+        "text": "Paper Boat River",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_84_ok",
+    "segments": [
+      {
+        "text": "Floating Paper Boat!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "I let small worries float away.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Pinapadaan ko lang ang maliliit na inis.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_85_q",
+    "segments": [
+      {
+        "text": "City Crosswalk Pro!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Cross on GO, Wait curb on RED, Look both ways on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_85_q",
+    "segments": [
+      {
+        "text": "City Crosswalk Pro!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Cross on GO, Wait curb on RED, Look both ways on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_86_q",
+    "segments": [
+      {
+        "text": "Sudden Rain on Walk",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "It started drizzling while walking home.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_86_q",
+    "segments": [
+      {
+        "text": "Sudden Rain on Walk",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "It started drizzling while walking home.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Biglang umambon habang naglalakad.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_86_ok",
+    "segments": [
+      {
+        "text": "Safe choice!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Waiting under a dry roof keeps everyone safe!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_87_q",
+    "segments": [
+      {
+        "text": "Doctor Check-Up Wait",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The clinic waiting room has more people than usual.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_87_q",
+    "segments": [
+      {
+        "text": "Doctor Check-Up Wait",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "The clinic waiting room has more people than usual.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Maraming tao sa clinic ngayon.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_87_ok",
+    "segments": [
+      {
+        "text": "Pro move!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Using Bubble Pop in waiting rooms keeps your brain relaxed!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_88_q",
+    "segments": [
+      {
+        "text": "Plan B Brain Master!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Plan A on GO, Breathe on RED, Plan B on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_88_q",
+    "segments": [
+      {
+        "text": "Plan B Brain Master!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Plan A on GO, Breathe on RED, Plan B on SWITCH!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Tap on , keep hands still on , and switch gently on !",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_89_q",
+    "segments": [
+      {
+        "text": "Bedtime Routine Switched",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "We brushed teeth before pajamas tonight instead of after.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_89_q",
+    "segments": [
+      {
+        "text": "Bedtime Routine Switched",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "We brushed teeth before pajamas tonight instead of after.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Nauna ang pagsisipilyo bago magpalit ng pantulog.",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_89_ok",
+    "segments": [
+      {
+        "text": "Plan B Master!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Different order, same peaceful bedtime!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_en_90_q",
+    "segments": [
+      {
+        "text": "90-Day Brain Champion",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_90_q",
+    "segments": [
+      {
+        "text": "90-Day Brain Champion",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Take 3 slow bubble breaths to clear the clouds and reveal your surprise!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.4
+      },
+      {
+        "text": "Huminga nang tatlong beses para makita ang sorpresa!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_90_ok",
+    "segments": [
+      {
+        "text": "Golden Flexible Brain!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.25
+      },
+      {
+        "text": "I am calm, brave, and flexible!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.3
+      },
+      {
+        "text": "Kalmado, matapang, at flexible ako!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "flex_traffic_ok",
+    "segments": [
+      {
+        "text": "Awesome flexible brain!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "You did a great job stopping and switching gears!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "flex_planb_coach",
+    "segments": [
+      {
+        "text": "That one might feel stressful.",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Let us pick the calm Plan B choice!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "planb_quick_0",
+    "segments": [
+      {
+        "text": "Ask for Plan A tomorrow!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.2
+      },
+      {
+        "text": "Bukas na lang!",
+        "voice": "fil-PH-BlessicaNeural",
+        "pauseAfter": 0.35
+      }
+    ]
+  },
+  {
+    "id": "planb_quick_1",
+    "segments": [
+      {
+        "text": "Pick another color or choice today",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "planb_quick_2",
+    "segments": [
+      {
+        "text": "Take a 2-minute quiet break first",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "planb_quick_3",
+    "segments": [
+      {
+        "text": "Ask Mom or Dad for a calm hug",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
   }
 ]

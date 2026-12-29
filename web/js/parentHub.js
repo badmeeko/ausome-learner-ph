@@ -124,6 +124,7 @@ class ParentHubManager {
     document.getElementById('p-sens-sfx').checked = p.sensory.sfxEnabled !== false;
     document.getElementById('p-sens-focus').checked = !!p.sensory.focusMode;
     document.getElementById('p-sens-large-text').checked = !!p.sensory.largeText;
+    document.getElementById('p-sens-autoread').checked = p.sensory.autoRead !== false;
     document.getElementById('p-helper-name').value = (p.helperCard && p.helperCard.caregiverName) || '';
     document.getElementById('p-helper-phone').value = (p.helperCard && p.helperCard.caregiverPhone) || '';
     document.getElementById('p-helper-tip').value = (p.helperCard && p.helperCard.calmingTip) || 'Please speak softly and give me a quiet moment.';
@@ -199,8 +200,8 @@ class ParentHubManager {
     const snapEl = document.getElementById('parent-caregiver-snapshot');
     if (snapEl) {
       const topMood = p.moodLogs.length ? p.moodLogs[0].label : 'None yet';
-      const flexDone = Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted.length : 0;
-      snapEl.innerHTML = `<b>📅 Caregiver Snapshot:</b> ${totalSessions} sessions • 🧠 Brain Gym: ${flexDone}/90 • Mood: ${topMood} • Calm Breaks: ${p.calmBreaksUsed || 0}`;
+      const flexTotal = p.flexBrainTotalDone || (Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted.length : 0);
+      snapEl.innerHTML = `<b>📅 Caregiver Snapshot:</b> ${totalSessions} sessions • 🧠 Brain Gym: ${flexTotal} sessions • Mood: ${topMood} • Calm Breaks: ${p.calmBreaksUsed || 0}`;
     }
     const weekEl = document.getElementById('parent-week-strip');
     if (weekEl) {
@@ -268,7 +269,8 @@ class ParentHubManager {
         voiceEnabled: document.getElementById('p-sens-voice').checked,
         sfxEnabled: document.getElementById('p-sens-sfx').checked,
         focusMode: document.getElementById('p-sens-focus').checked,
-        largeText: document.getElementById('p-sens-large-text').checked
+        largeText: document.getElementById('p-sens-large-text').checked,
+        autoRead: document.getElementById('p-sens-autoread').checked
       },
       helperCard: {
         caregiverName: document.getElementById('p-helper-name').value.trim(),
@@ -293,6 +295,17 @@ class ParentHubManager {
     this.saveProfileSettings(true);
     profileManager.completeSetup();
     app.showHome();
+  }
+
+  resetChildProgress() {
+    const p = profileManager.getCurrentProfile();
+    if (!confirm(`Reset learning progress, Brain Gym cycle, and stars for ${p.name}? (Custom AAC cards, routines, and stories will be kept.)`)) {
+      return;
+    }
+    profileManager.resetCurrentChildProgress();
+    this.render();
+    app.renderHome();
+    this.flashToast(`Progress reset for ${p.name}.`);
   }
 
   addChild() {

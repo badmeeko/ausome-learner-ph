@@ -234,6 +234,17 @@ assert.strictEqual(pm.getNextFlexBrainDay(), 2, 'Next Flexible Brain day should 
 const fbRes2 = pm.completeFlexBrainDay(1);
 assert.strictEqual(fbRes2.isFirstCompletion, false);
 assert.strictEqual(pm.getCurrentProfile().tokenBoard.starsEarned, starsBefore + 1, 'Replay must not double-award star');
+pm.completeFlexBrainDay(90);
+assert.strictEqual(pm.getNextFlexBrainDay(), 1, 'Rotational Brain Gym must wrap from #90 back to #1');
+assert(!/90-day\s*map/i.test(htmlText), 'index.html must not contain "90-Day Map"');
 const swText = fs.readFileSync(swPath, 'utf-8');
 assert(swText.includes('flexBrainData.js') && swText.includes('flexBrain.js'), 'sw.js must cache flexBrainData.js and flexBrain.js');
-console.log('  ✅ 90-Day Flexible Brain Journey (90 unique days, 3 phases, star guard & SW cache) verified!');
+
+// Auto-read toggle & Reset Child Progress
+assert.strictEqual(pm.getCurrentProfile().sensory.autoRead, true, 'Default autoRead must be true');
+pm.addCustomAacCard('Taho', 'Taho po', '🍮', 'needs');
+pm.resetCurrentChildProgress();
+assert.strictEqual(pm.getCurrentProfile().tokenBoard.starsEarned, 0, 'Reset progress must clear stars');
+assert.strictEqual(pm.getCurrentProfile().flexBrainTotalDone, 0, 'Reset progress must clear Brain Gym total');
+assert.strictEqual(pm.getCurrentProfile().customAacCards.length, 1, 'Reset progress must keep custom AAC cards');
+console.log('  ✅ Rotational Flexible Brain Gym, Auto-Read toggle & Reset Progress verified!');

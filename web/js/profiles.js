@@ -27,6 +27,7 @@ class AusomeProfileManager {
         sfxEnabled: true,
         focusMode: false,
         largeText: false,
+        autoRead: true,
         speechRate: 0.90         // 0.75, 0.90, 1.0
       },
       helperCard: {
@@ -57,7 +58,9 @@ class AusomeProfileManager {
       hiddenRoutineSteps: [],
       routineStepOrder: { morning: [], afterschool: [], bedtime: [] },
       socialStories: [],   // { id, title, emoji, steps: [{ emoji, text }] }
-      flexBrainCompleted: [], // [1, 2, ...] up to 90
+      flexBrainCompleted: [], // completed activity IDs in current cycle
+      flexBrainCursor: 1,
+      flexBrainTotalDone: 0,
       routineLogs: {},     // { 'YYYY-MM-DD': { checked: { 'morning_m_1': true }, claimed: { 'morning': true } } }
       parentNotes: [],     // { text, ts }
       createdAt: new Date().toISOString()
@@ -91,6 +94,10 @@ class AusomeProfileManager {
       routineStepOrder,
       socialStories: Array.isArray(p.socialStories) ? p.socialStories : [],
       flexBrainCompleted: Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted : [],
+      flexBrainCursor: Number(p.flexBrainCursor) >= 1 && Number(p.flexBrainCursor) <= 90 ? Number(p.flexBrainCursor) : 1,
+      flexBrainTotalDone: typeof p.flexBrainTotalDone === 'number'
+        ? p.flexBrainTotalDone
+        : (Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted.length : 0),
       routineLogs: (p.routineLogs && typeof p.routineLogs === 'object') ? p.routineLogs : {},
       parentNotes: Array.isArray(p.parentNotes) ? p.parentNotes : [],
       visibleModules: (Array.isArray(p.visibleModules) && p.visibleModules.length > 0) ? p.visibleModules : def.visibleModules
@@ -483,7 +490,7 @@ class AusomeProfileManager {
       `Date: ${new Date().toLocaleDateString()}`,
       `Token Board: ${p.tokenBoard.starsEarned}/${p.tokenBoard.starGoal} stars (Reward: ${p.tokenBoard.rewardName}; Redeemed: ${p.tokenBoard.totalRedeemed || 0}x)`,
       `Calm Breaks Used: ${p.calmBreaksUsed || 0}`,
-      `Flexible Brain Journey: ${(p.flexBrainCompleted || []).length}/90 days completed`,
+      `Flexible Brain Gym: ${p.flexBrainTotalDone || 0} sessions completed (Rotational Play)`,
       `Last 7 Days: ${this.getLast7DaysSummary().map(d => `${d.dayLabel}(R:${d.routinesClaimed}/C:${d.calmBreaks})`).join(' ')}`,
       ``,
       `LEARNING AREAS (Strengths-Based):`
@@ -538,24 +545,47 @@ class AusomeProfileManager {
     if (!(day >= 1 && day <= 90)) return { isFirstCompletion: false, totalCompleted: 0 };
     const p = this.getCurrentProfile();
     if (!Array.isArray(p.flexBrainCompleted)) p.flexBrainCompleted = [];
+    p.flexBrainTotalDone = (p.flexBrainTotalDone || 0) + 1;
+    p.flexBrainCursor = (day % 90) + 1;
+
     const isFirstCompletion = !p.flexBrainCompleted.includes(day);
     if (isFirstCompletion) {
       p.flexBrainCompleted.push(day);
       p.flexBrainCompleted.sort((a, b) => a - b);
+      if (p.flexBrainCompleted.length >= 90) {
+        p.flexBrainCompleted = [];
+      }
       this.awardStar(1);
     } else {
       this.saveState();
     }
-    return { isFirstCompletion, totalCompleted: p.flexBrainCompleted.length };
+    return { isFirstCompletion, totalCompleted: p.flexBrainTotalDone };
   }
 
   getNextFlexBrainDay() {
     const p = this.getCurrentProfile();
-    const done = new Set(Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted : []);
-    for (let d = 1; d <= 90; d++) {
-      if (!done.has(d)) return d;
-    }
-    return 90;
+    const cur = Number(p.flexBrainCursor);
+    return (cur >= 1 && cur <= 90) ? cur : 1;
+  }
+
+  resetCurrentChildProgress() {
+    const p = this.getCurrentProfile();
+    p.moduleStats = {
+      feelings: { studied: false, sessions: 0, bestPct: 0, confidence: 'Exploring' },
+      social:   { studied: false, sessions: 0, bestPct: 0, confidence: 'Exploring' },
+      safety:   { studied: false, sessions: 0, bestPct: 0, confidence: 'Exploring' },
+      comm:     { studied: false, sessions: 0, bestPct: 0, confidence: 'Exploring' },
+      money:    { studied: false, sessions: 0, bestPct: 0, confidence: 'Exploring' }
+    };
+    p.flexBrainCompleted = [];
+    p.flexBrainCursor = 1;
+    p.flexBrainTotalDone = 0;
+    p.tokenBoard.starsEarned = 0;
+    p.moodLogs = [];
+    p.calmBreaksUsed = 0;
+    p.calmBreakDays = {};
+    this.saveState();
+    return p;
   }
 }
 

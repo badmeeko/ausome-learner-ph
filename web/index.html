@@ -58,12 +58,12 @@
         <div id="mood-feedback-msg" class="mood-feedback"></div>
       </div>
 
-      <!-- FEATURED 90-DAY FLEXIBLE BRAIN GYM -->
+      <!-- FEATURED ROTATIONAL FLEXIBLE BRAIN GYM -->
       <div class="card flex-home-card">
         <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
           <div>
-            <div style="font-weight:800; font-size:16px;">🧠 90-Day Flexible Brain Gym</div>
-            <div id="home-flex-status" class="note-muted">Day 1 of 90 • Calm Pause &amp; Plan B Play</div>
+            <div style="font-weight:800; font-size:16px;">🧠 Flexible Brain Gym</div>
+            <div id="home-flex-status" class="note-muted">Rotational Play • Calm Pause &amp; Plan B</div>
           </div>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
             <button id="btn-home-open-planb" class="btn-secondary" style="padding:8px 12px; font-size:13px;">🔄 Plan A → B</button>
@@ -317,6 +317,7 @@
             <label><input id="p-sens-gentle" type="checkbox"> Gentle Feedback (No Buzzers)</label>
             <label><input id="p-sens-focus" type="checkbox"> Focus Mode</label>
             <label><input id="p-sens-large-text" type="checkbox"> Large Text Mode</label>
+            <label><input id="p-sens-autoread" type="checkbox"> Auto-Read Activities on Open</label>
             <label><input id="p-edit-manual-next" type="checkbox"> Tap "Next Question" (No Auto-Advance)</label>
           </div>
           <hr style="margin:12px 0; border:none; border-top:1px solid #e2e8f0;">
@@ -441,6 +442,7 @@
             <button id="btn-p-cache-offline" class="btn-secondary">📲 Cache All Voices Offline (iPhone / iPad)</button>
             <button id="btn-p-download-backup" class="btn-secondary">💾 Export Backup (.json)</button>
             <button id="btn-p-import-backup" class="btn-secondary">📂 Import Backup (.json)</button>
+            <button id="btn-p-reset-progress" class="btn-secondary" style="color:#b91c1c;">🔄 Reset Child Progress</button>
             <input id="p-import-file" type="file" accept=".json" style="display:none;">
           </div>
           <div id="p-offline-cache-status" class="note-muted" style="margin-top:6px;"></div>
@@ -456,25 +458,28 @@
       </div>
     </section>
 
-    <!-- VIEW 8: 90-DAY FLEXIBLE BRAIN GYM -->
+    <!-- VIEW 8: ROTATIONAL FLEXIBLE BRAIN GYM -->
     <section id="view-flex-brain" class="view">
       <div id="flex-map-wrap">
         <div class="card">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
             <div>
-              <h2 style="font-size:20px;">🧠 90-Day Flexible Brain Journey</h2>
-              <div id="flex-progress-label" class="note-muted">0 / 90 Days Completed</div>
+              <h2 style="font-size:20px;">🧠 Flexible Brain Gym</h2>
+              <div id="flex-progress-label" class="note-muted">Rotational Cycle: 0 / 90</div>
             </div>
-            <button id="btn-flex-open-planb" class="btn-secondary" style="padding:8px 12px; font-size:13px;">🔄 Plan A → B Card</button>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button id="btn-flex-shuffle" class="btn-secondary" style="padding:8px 12px; font-size:13px;">🎲 Shuffle</button>
+              <button id="btn-flex-open-planb" class="btn-secondary" style="padding:8px 12px; font-size:13px;">🔄 Plan A → B</button>
+            </div>
           </div>
           <div class="progress-track" style="margin:10px 0;"><div id="flex-progress-bar" class="progress-fill"></div></div>
-          <button id="btn-flex-play-today" class="btn-primary" style="width:100%;">▶️ Play Today's Session (Day 1)</button>
+          <button id="btn-flex-play-today" class="btn-primary" style="width:100%;">▶️ Play Next Activity (#1)</button>
         </div>
 
         <div class="flex-phase-tabs">
-          <button class="flex-phase-btn active" data-phase="1">🌱 Days 1–30</button>
-          <button class="flex-phase-btn" data-phase="2">🔄 Days 31–60</button>
-          <button class="flex-phase-btn" data-phase="3">🌟 Days 61–90</button>
+          <button class="flex-phase-btn active" data-phase="1">🌱 Calm Pause</button>
+          <button class="flex-phase-btn" data-phase="2">🔄 Switch Gears</button>
+          <button class="flex-phase-btn" data-phase="3">🌟 Real-World Plan B</button>
         </div>
         <div id="flex-phase-note" class="note-muted" style="margin-bottom:8px;"></div>
         <div id="flex-days-grid" class="flex-days-grid"></div>
@@ -482,8 +487,11 @@
 
       <div id="flex-stage-card" class="card" style="display:none;">
         <div class="view-top-row" style="margin-bottom:10px;">
-          <button id="btn-flex-back-map" class="btn-back">⬅️ 90-Day Map</button>
-          <span id="flex-stage-badge" class="badge-pill">Day 1 of 90</span>
+          <button id="btn-flex-back-map" class="btn-back">⬅️ Back to Brain Gym</button>
+          <div style="display:flex; align-items:center; gap:6px;">
+            <span id="flex-stage-badge" class="badge-pill">Activity #1</span>
+            <button id="btn-flex-read" class="btn-read-sm">🔊 Read</button>
+          </div>
         </div>
         <h2 id="flex-stage-title" style="margin-bottom:8px;">Session Title</h2>
         <div id="flex-stage-body"></div>

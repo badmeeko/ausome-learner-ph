@@ -47,13 +47,14 @@ class FlexBrainManager {
     if (stage) stage.style.display = 'none';
 
     const doneCount = completed.size;
+    const totalDone = p.flexBrainTotalDone || doneCount;
     const lbl = document.getElementById('flex-progress-label');
     const bar = document.getElementById('flex-progress-bar');
     const playBtn = document.getElementById('btn-flex-play-today');
-    if (lbl) lbl.textContent = `${doneCount} / 90 Days Completed • Next: Day ${nextDay}`;
+    if (lbl) lbl.textContent = `Rotational Cycle: ${doneCount} / 90 • Total Sessions: ${totalDone}`;
     if (bar) bar.style.width = `${Math.round((doneCount / 90) * 100)}%`;
     if (playBtn) {
-      playBtn.textContent = doneCount >= 90 ? '🏆 Replay Day 90' : `▶️ Play Today's Session (Day ${nextDay})`;
+      playBtn.textContent = `▶️ Play Next Activity (#${nextDay})`;
       playBtn.onclick = () => this.openDay(nextDay);
     }
 
@@ -63,7 +64,7 @@ class FlexBrainManager {
 
     const phaseMeta = FLEX_BRAIN_DATA.phases.find(ph => ph.id === this.activePhase) || FLEX_BRAIN_DATA.phases[0];
     const phaseNote = document.getElementById('flex-phase-note');
-    if (phaseNote) phaseNote.textContent = phaseMeta.subtitle;
+    if (phaseNote) phaseNote.textContent = phaseMeta.subtitle.replace(/^Days \d+–\d+:\s*/i, '');
 
     const grid = document.getElementById('flex-days-grid');
     if (!grid) return;
@@ -77,11 +78,35 @@ class FlexBrainManager {
       const tile = document.createElement('button');
       tile.className = `flex-day-tile ${isDone ? 'done' : ''} ${isNext ? 'next' : ''} ${isMilestone ? 'milestone' : ''}`.trim();
       const icon = isDone ? '✅' : (isNext ? '👉' : (isMilestone ? '🏆' : d.emoji));
-      tile.innerHTML = `<div class="flex-day-num">Day ${d.day}</div><div class="flex-day-icon">${icon}</div>`;
-      tile.title = `Day ${d.day}: ${d.title}`;
+      tile.innerHTML = `<div class="flex-day-num">#${d.day}</div><div class="flex-day-icon">${icon}</div>`;
+      tile.title = `Activity #${d.day}: ${d.title}`;
       tile.onclick = () => this.openDay(d.day);
       grid.appendChild(tile);
     });
+  }
+
+  playRandomActivity() {
+    const p = profileManager.getCurrentProfile();
+    const completed = new Set(Array.isArray(p.flexBrainCompleted) ? p.flexBrainCompleted : []);
+    const remaining = FLEX_BRAIN_DATA.days.filter(d => !completed.has(d.day));
+    const pool = remaining.length ? remaining : FLEX_BRAIN_DATA.days;
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    this.openDay(pick.day);
+  }
+
+  _activityClipId(day) {
+    const p = profileManager.getCurrentProfile();
+    return p.languageMode === 'bilingual' ? `flex_${day.day}_q` : `flex_en_${day.day}_q`;
+  }
+
+  readCurrentActivity() {
+    if (!this.activeDayObj) return;
+    const d = this.activeDayObj;
+    const p = profileManager.getCurrentProfile();
+    const fallback = (p.languageMode === 'bilingual' && d.tagalogHelper)
+      ? `${d.title}. ${d.prompt} ${d.tagalogHelper}`
+      : `${d.title}. ${d.prompt}`;
+    sounds.playVoiceClip(this._activityClipId(d), fallback);
   }
 
   openDay(dayNum) {
@@ -95,7 +120,7 @@ class FlexBrainManager {
     if (stage) stage.style.display = 'block';
 
     const typeNames = { planb: '🔄 Pick Plan B', traffic: '🚦 Stop & Switch', breath: '🌬️ Breath Reset' };
-    document.getElementById('flex-stage-badge').textContent = `Day ${day.day} of 90 • ${typeNames[day.type] || 'Brain Gym'}`;
+    document.getElementById('flex-stage-badge').textContent = `Activity #${day.day} • ${typeNames[day.type] || 'Brain Gym'}`;
     document.getElementById('flex-stage-title').textContent = `${day.emoji} ${day.title}`;
 
     if (day.type === 'planb') this.renderPlanB(day);
@@ -121,7 +146,9 @@ class FlexBrainManager {
       <div id="flex-planb-feedback" class="explain-box" style="display:none;"></div>
     `;
 
-    sounds.playVoiceClip(null, `${day.title}. ${day.prompt}`);
+    if (p.sensory && p.sensory.autoRead !== false) {
+      this.readCurrentActivity();
+    }
 
     document.getElementById('btn-flex-take-breath').onclick = () => {
       const btn = document.getElementById('btn-flex-take-breath');
@@ -134,24 +161,28 @@ class FlexBrainManager {
         const choicesEl = document.getElementById('flex-planb-choices');
         choicesEl.style.display = 'grid';
         choicesEl.innerHTML = '';
+        let solved = false;
         day.options.forEach((opt, idx) => {
           const b = document.createElement('button');
           b.className = 'ausome-choice-btn';
           b.textContent = opt;
           b.onclick = () => {
+            if (solved) return;
             const fb = document.getElementById('flex-planb-feedback');
             fb.style.display = 'block';
             if (idx === day.bestIndex) {
+              solved = true;
+              choicesEl.querySelectorAll('.ausome-choice-btn').forEach(btnEl => { btnEl.disabled = true; });
               b.classList.add('correct');
               sounds.playCorrect();
               fb.innerHTML = `<b>🌟 ${day.praise}</b>`;
-              sounds.playVoiceClip(null, day.praise);
+              sounds.playVoiceClip(`flex_${day.day}_ok`, day.praise);
               this.showCompleteBanner(day);
             } else {
               b.classList.add('gentle-try');
               sounds.playGentleCue();
               fb.innerHTML = `💛 <b>Gentle Hint:</b> ${day.gentleCoach}`;
-              sounds.playVoiceClip(null, day.gentleCoach);
+              sounds.playVoiceClip('flex_planb_coach', day.gentleCoach);
             }
           };
           choicesEl.appendChild(b);
@@ -171,12 +202,17 @@ class FlexBrainManager {
       <button id="btn-flex-traffic-tap" class="btn-primary" style="width:100%; font-size:20px; padding:16px;">TAP HERE!</button>
       <div id="flex-traffic-msg" class="note-muted" style="text-align:center; margin-top:8px; min-height:20px;"></div>
     `;
+    const p = profileManager.getCurrentProfile();
+    if (p.sensory && p.sensory.autoRead !== false) {
+      this.readCurrentActivity();
+    }
     this._runTrafficRound(day);
   }
 
   _runTrafficRound(day) {
     this.cancelTimers();
     if (this.trafficIndex >= day.rounds.length) {
+      sounds.playVoiceClip('flex_traffic_ok', 'Awesome flexible brain! You did a great job stopping and switching gears!');
       this.showCompleteBanner(day);
       return;
     }
@@ -247,6 +283,9 @@ class FlexBrainManager {
       </div>
     `;
 
+    if (p.sensory && p.sensory.autoRead !== false) {
+      this.readCurrentActivity();
+    }
     const btn = document.getElementById('btn-flex-breath-step');
     btn.onclick = () => {
       this.breathCount++;
@@ -264,7 +303,7 @@ class FlexBrainManager {
         const rev = document.getElementById('flex-breath-reveal');
         if (rev) rev.style.display = 'block';
         sounds.playCorrect();
-        sounds.playVoiceClip(null, `${day.revealTitle}. ${day.affirmationEn}`);
+        sounds.playVoiceClip(`flex_${day.day}_ok`, `${day.revealTitle}. ${day.affirmationEn}`);
         this.showCompleteBanner(day);
       }
     };
@@ -283,9 +322,9 @@ class FlexBrainManager {
     banner.style.textAlign = 'center';
     const starNote = res.isFirstCompletion ? '⭐ +1 Token Board Star earned!' : '✅ Great practice replay!';
     banner.innerHTML = `
-      <div style="font-size:18px; font-weight:800; color:#065f46;">🎉 Day ${day.day} Complete!</div>
-      <div style="margin:6px 0;">${starNote} (${res.totalCompleted}/90 Days)</div>
-      <button id="btn-flex-done-back" class="btn-primary" style="width:100%; margin-top:8px;">🗺️ Back to 90-Day Map</button>
+      <div style="font-size:18px; font-weight:800; color:#065f46;">🎉 Activity #${day.day} Complete!</div>
+      <div style="margin:6px 0;">${starNote} (${res.totalCompleted} total sessions)</div>
+      <button id="btn-flex-done-back" class="btn-primary" style="width:100%; margin-top:8px;">🧠 Back to Brain Gym</button>
     `;
     body.appendChild(banner);
     document.getElementById('btn-flex-done-back').onclick = () => this.backToMap();
@@ -305,13 +344,13 @@ class FlexBrainManager {
         { emoji: '🫧', text: 'Take a 2-minute quiet break first' },
         { emoji: '🤗', text: 'Ask Mom or Dad for a calm hug' }
       ];
-      quickPlans.forEach(item => {
+      quickPlans.forEach((item, idx) => {
         const b = document.createElement('button');
         b.className = 'ausome-choice-btn';
         b.textContent = `${item.emoji} ${item.text}`;
         b.onclick = () => {
           sounds.playCorrect();
-          sounds.playVoiceClip(null, item.text);
+          sounds.playVoiceClip(`planb_quick_${idx}`, item.text);
           if (msgEl) msgEl.textContent = `🌟 Awesome Plan B: "${item.text}"`;
         };
         choicesEl.appendChild(b);

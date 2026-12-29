@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { AUSOME_DATA } = require('../web/js/ausomeData.js');
+const { FLEX_BRAIN_DATA } = require('../web/js/flexBrainData.js');
 
 const VOICE_EN = 'en-PH-RosaNeural';
 const VOICE_TL = 'fil-PH-BlessicaNeural';
@@ -163,6 +164,43 @@ jobs.push({ id: 'sys_breathe_guide', segments: splitSegments(['Let us take a slo
 jobs.push({ id: 'sys_grounding', segments: splitSegments(['Look around calmly. Notice 5 things you can see, 4 things you can touch, 3 sounds you hear, 2 smells, and 1 deep breath. You are safe.']) });
 jobs.push({ id: 'sys_timer_1min', segments: splitSegments(['Almost done! One minute left.']) });
 jobs.push({ id: 'sys_timer_done', segments: splitSegments(['Time is up! Great job switching to what comes next.']) });
+
+// 5. Flexible Brain Gym (90 Activities + Shared Feedback + Plan A->B Card)
+FLEX_BRAIN_DATA.days.forEach(d => {
+  const enSegs = splitSegments([
+    { text: d.title, voice: VOICE_EN, pauseAfter: 0.30 },
+    { text: d.prompt, voice: VOICE_EN, pauseAfter: 0.40 }
+  ]);
+  jobs.push({ id: `flex_en_${d.day}_q`, segments: enSegs });
+
+  const biSegs = [...enSegs];
+  if (d.tagalogHelper) {
+    const cleanTl = formatForSpeech(d.tagalogHelper);
+    if (cleanTl) biSegs.push({ text: cleanTl, voice: VOICE_TL, pauseAfter: 0.40 });
+  }
+  jobs.push({ id: `flex_${d.day}_q`, segments: biSegs });
+
+  if (d.type === 'planb') {
+    jobs.push({ id: `flex_${d.day}_ok`, segments: splitSegments([{ text: d.praise, voice: VOICE_EN, pauseAfter: 0.40 }]) });
+  } else if (d.type === 'breath') {
+    const okSegs = splitSegments([
+      { text: d.revealTitle, voice: VOICE_EN, pauseAfter: 0.25 },
+      { text: d.affirmationEn, voice: VOICE_EN, pauseAfter: 0.30 }
+    ]);
+    if (d.affirmationTl) {
+      const cleanTl = formatForSpeech(d.affirmationTl);
+      if (cleanTl) okSegs.push({ text: cleanTl, voice: VOICE_TL, pauseAfter: 0.40 });
+    }
+    jobs.push({ id: `flex_${d.day}_ok`, segments: okSegs });
+  }
+});
+
+jobs.push({ id: 'flex_traffic_ok', segments: splitSegments(['Awesome flexible brain! You did a great job stopping and switching gears!']) });
+jobs.push({ id: 'flex_planb_coach', segments: splitSegments(['That one might feel stressful. Let us pick the calm Plan B choice!']) });
+jobs.push({ id: 'planb_quick_0', segments: [{ text: 'Ask for Plan A tomorrow!', voice: VOICE_EN, pauseAfter: 0.20 }, { text: 'Bukas na lang!', voice: VOICE_TL, pauseAfter: 0.35 }] });
+jobs.push({ id: 'planb_quick_1', segments: splitSegments(['Pick another color or choice today']) });
+jobs.push({ id: 'planb_quick_2', segments: splitSegments(['Take a 2-minute quiet break first']) });
+jobs.push({ id: 'planb_quick_3', segments: splitSegments(['Ask Mom or Dad for a calm hug']) });
 
 fs.writeFileSync(path.join(__dirname, 'voice-jobs.json'), JSON.stringify(jobs, null, 2), 'utf-8');
 fs.writeFileSync(path.join(__dirname, 'option-map.json'), JSON.stringify(optionAudioMap, null, 2), 'utf-8');
