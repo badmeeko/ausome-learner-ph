@@ -182,6 +182,14 @@ FLEX_BRAIN_DATA.days.forEach(d => {
 
   if (d.type === 'planb') {
     jobs.push({ id: `flex_${d.day}_ok`, segments: splitSegments([{ text: d.praise, voice: VOICE_EN, pauseAfter: 0.40 }]) });
+    (d.options || []).forEach(opt => {
+      const h = 'opt_' + crypto.createHash('md5').update(opt).digest('hex').slice(0, 10);
+      optionAudioMap[opt] = h;
+      if (!seenOptHash.has(h)) {
+        seenOptHash.add(h);
+        jobs.push({ id: h, segments: splitSegments([opt]) });
+      }
+    });
   } else if (d.type === 'breath') {
     const okSegs = splitSegments([
       { text: d.revealTitle, voice: VOICE_EN, pauseAfter: 0.25 },
@@ -196,6 +204,10 @@ FLEX_BRAIN_DATA.days.forEach(d => {
 });
 
 jobs.push({ id: 'flex_traffic_ok', segments: splitSegments(['Awesome flexible brain! You did a great job stopping and switching gears!']) });
+jobs.push({ id: 'flex_sig_go', segments: splitSegments(['Green light! Tap to go!']) });
+jobs.push({ id: 'flex_sig_red', segments: splitSegments(['Red light! Freeze your hands!']) });
+jobs.push({ id: 'flex_sig_switch', segments: splitSegments(['Yellow switch! Tap the Star!']) });
+jobs.push({ id: 'flex_sig_wiggle', segments: splitSegments(['Oops! Slippery brakes — calm hands until green!']) });
 jobs.push({ id: 'flex_planb_coach', segments: splitSegments(['That one might feel stressful. Let us pick the calm Plan B choice!']) });
 jobs.push({ id: 'planb_quick_0', segments: [{ text: 'Ask for Plan A tomorrow!', voice: VOICE_EN, pauseAfter: 0.20 }, { text: 'Bukas na lang!', voice: VOICE_TL, pauseAfter: 0.35 }] });
 jobs.push({ id: 'planb_quick_1', segments: splitSegments(['Pick another color or choice today']) });

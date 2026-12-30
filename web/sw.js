@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ausome-learner-ph-v4';
+const CACHE_NAME = 'ausome-learner-ph-v5';
 const CORE_ASSETS = [
   './',
   './index.html',

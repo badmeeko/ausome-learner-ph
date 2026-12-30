@@ -255,6 +255,20 @@ const FLEX_BRAIN_DATA = (() => {
   let bIdx = 0;
   const days = [];
 
+  const pickPlanBImage = (title) => {
+    const t = String(title || '').toLowerCase();
+    if (/banana|cup|cereal|ice cream|toast|spoon|order|jollibee|snack/.test(t)) return 'assets/brain/brain_banana.jpg';
+    if (/shirt|shoes|socks/.test(t)) return 'assets/brain/brain_laundry.jpg';
+    if (/bedtime|nightlight|bath|nap|brownout/.test(t)) return 'assets/brain/brain_bedtime.jpg';
+    if (/haircut|dentist|doctor|music|party/.test(t)) return 'assets/brain/brain_haircut.jpg';
+    if (/marker|drawing|paper|pencil|sticker/.test(t)) return 'assets/brain/brain_marker.jpg';
+    if (/rain|playground|seat|tag|line|swing|blocks|computer|tablet|puzzle/.test(t)) return 'assets/brain/brain_school.jpg';
+    if (/sibling|sharing/.test(t)) return 'assets/study-gmrc-kindness.jpg';
+    if (/traffic|mall|grocery|parent|walk|cartoon/.test(t)) return 'assets/study-gmrc-family.jpg';
+    if (/book|library/.test(t)) return 'assets/study-eng-story.jpg';
+    return 'assets/study-eng-steps.jpg';
+  };
+
   for (let dayNum = 1; dayNum <= 90; dayNum++) {
     const phase = dayNum <= 30 ? 1 : (dayNum <= 60 ? 2 : 3);
     const kind = cyclePattern[(dayNum - 1) % 10];
@@ -266,6 +280,7 @@ const FLEX_BRAIN_DATA = (() => {
         phase,
         type: 'planb',
         emoji,
+        image: pickPlanBImage(title),
         title,
         prompt,
         tagalogHelper,
@@ -296,6 +311,7 @@ const FLEX_BRAIN_DATA = (() => {
         phase,
         type: 'traffic',
         emoji,
+        image: 'assets/brain/brain_traffic_game.jpg',
         title,
         prompt,
         tagalogHelper: 'Tap on 🟢, keep hands still on 🔴, and switch gently on 🟡!',
@@ -308,6 +324,7 @@ const FLEX_BRAIN_DATA = (() => {
         phase,
         type: 'breath',
         emoji: '☁️',
+        image: 'assets/brain/brain_breath_sky.jpg',
         title,
         prompt: 'Take 3 slow bubble breaths to clear the clouds and reveal your surprise!',
         tagalogHelper: 'Huminga nang tatlong beses para makita ang sorpresa!',

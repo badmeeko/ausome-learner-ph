@@ -215,6 +215,7 @@ FLEX_BRAIN_DATA.days.forEach((d, i) => {
   assert(!dayTitles.has(d.title), `Duplicate day title ${d.title}`);
   dayNums.add(d.day);
   dayTitles.add(d.title);
+  assert(d.image && fs.existsSync(path.join(webDir, d.image)), `Day ${d.day} missing image ${d.image}`);
   if (d.type === 'planb') {
     assert(Array.isArray(d.options) && d.options.length === 3, `Day ${d.day} planb must have 3 options`);
   } else if (d.type === 'traffic') {

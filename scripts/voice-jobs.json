@@ -7875,6 +7875,36 @@
     ]
   },
   {
+    "id": "opt_ba89d8cb0c",
+    "segments": [
+      {
+        "text": "Eat the slices now & ask for a whole one tomorrow",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_345c322c64",
+    "segments": [
+      {
+        "text": "Throw the plate on the floor",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_641e458cfa",
+    "segments": [
+      {
+        "text": "Scream until it glues back",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_2_q",
     "segments": [
       {
@@ -7966,6 +7996,36 @@
         "text": "Tomorrow your pink shirt will be clean and ready!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_0078912f40",
+    "segments": [
+      {
+        "text": "Pick another comfy shirt today, pink tomorrow",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_044a9d1caa",
+    "segments": [
+      {
+        "text": "Refuse to wear any clothes",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_f4728b7fed",
+    "segments": [
+      {
+        "text": "Cry for 30 minutes",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -8120,6 +8180,36 @@
     ]
   },
   {
+    "id": "opt_f015d0271a",
+    "segments": [
+      {
+        "text": "Drink from green today, blue next time",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_59755531a5",
+    "segments": [
+      {
+        "text": "Spill the water out",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_9e0c7b2ae4",
+    "segments": [
+      {
+        "text": "Hit the table",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_7_q",
     "segments": [
       {
@@ -8166,6 +8256,36 @@
         "text": "Adding it to the grocery list helps everyone!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_4c8b11b6aa",
+    "segments": [
+      {
+        "text": "Pick toast, egg, or fruit & add cereal to the list",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_9abcd2136f",
+    "segments": [
+      {
+        "text": "Stomp feet in the kitchen",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_b58630e119",
+    "segments": [
+      {
+        "text": "Skip breakfast angry",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -8261,6 +8381,36 @@
         "text": "Charging helps the tablet rest too!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_6ac5d941c6",
+    "segments": [
+      {
+        "text": "Plug it in calmly & play with blocks while waiting",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_90358be1f4",
+    "segments": [
+      {
+        "text": "Pull the charger out",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6d359ec8b4",
+    "segments": [
+      {
+        "text": "Throw the tablet",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -8370,6 +8520,36 @@
     ]
   },
   {
+    "id": "opt_70774cb5ec",
+    "segments": [
+      {
+        "text": "Try vanilla or mango today, chocolate next visit",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_edeee76dc5",
+    "segments": [
+      {
+        "text": "Lie down on the floor",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_f9c3a8b22d",
+    "segments": [
+      {
+        "text": "Yell at the cashier",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_12_q",
     "segments": [
       {
@@ -8461,6 +8641,36 @@
         "text": "Clean, dry feet feel much better!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_0a83f00011",
+    "segments": [
+      {
+        "text": "Wear sandals or clean shoes while sneakers dry",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_de50a32600",
+    "segments": [
+      {
+        "text": "Go barefoot outside",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_7d2f7e6a2a",
+    "segments": [
+      {
+        "text": "Kick the shoe rack",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -8615,6 +8825,36 @@
     ]
   },
   {
+    "id": "opt_2e2bc25fe8",
+    "segments": [
+      {
+        "text": "Finish the rest & ask Mom/Dad to check under the sofa",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4b9520bfc1",
+    "segments": [
+      {
+        "text": "Rip the puzzle box",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c64210959f",
+    "segments": [
+      {
+        "text": "Throw all the pieces",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_17_q",
     "segments": [
       {
@@ -8661,6 +8901,36 @@
         "text": "Saying goodbye helps our brain switch gears!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_0beac2ad99",
+    "segments": [
+      {
+        "text": "Say Bye show, see you tomorrow! and wash hands",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_faee57a677",
+    "segments": [
+      {
+        "text": "Hide the remote",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8ef6e37099",
+    "segments": [
+      {
+        "text": "Scream at the TV",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -8756,6 +9026,36 @@
         "text": "Asking gently works wonders!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_400da1e9b2",
+    "segments": [
+      {
+        "text": "Try a softer slice or ask gently for another",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_1da0a97d3d",
+    "segments": [
+      {
+        "text": "Throw the toast",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_134759311f",
+    "segments": [
+      {
+        "text": "Cry loudly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -8865,6 +9165,36 @@
     ]
   },
   {
+    "id": "opt_db51dd4876",
+    "segments": [
+      {
+        "text": "Count to 10 or pick bath toys while waiting",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_0720eb46be",
+    "segments": [
+      {
+        "text": "Splash water everywhere",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_f19ee71b15",
+    "segments": [
+      {
+        "text": "Run away",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_22_q",
     "segments": [
       {
@@ -8956,6 +9286,36 @@
         "text": "Getting a clean spoon takes just a second!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_55d5589aec",
+    "segments": [
+      {
+        "text": "Take 1 breath & get a clean spoon",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a8e505c6a6",
+    "segments": [
+      {
+        "text": "Eat off the floor",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_296309d330",
+    "segments": [
+      {
+        "text": "Push the bowl away",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -9110,6 +9470,36 @@
     ]
   },
   {
+    "id": "opt_95669a7cf1",
+    "segments": [
+      {
+        "text": "Walk calmly, pick it up, and put a book on top",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_890217bdcf",
+    "segments": [
+      {
+        "text": "Stomp on the paper",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a33c49b0db",
+    "segments": [
+      {
+        "text": "Give up drawing",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_27_q",
     "segments": [
       {
@@ -9156,6 +9546,36 @@
         "text": "Speaking up helps your body feel comfy!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_ca8252cff8",
+    "segments": [
+      {
+        "text": "Tell Mom/Dad calmly & swap for soft socks",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_523cd45bdf",
+    "segments": [
+      {
+        "text": "Pull at your toes crying",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_79cbec5421",
+    "segments": [
+      {
+        "text": "Refuse to go",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -9251,6 +9671,36 @@
         "text": "Another soft light keeps the room cozy!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_c3cedab1ef",
+    "segments": [
+      {
+        "text": "Use a small lamp or hallway light tonight",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_1abc6ce766",
+    "segments": [
+      {
+        "text": "Stay awake shouting",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_b0f6b88ea6",
+    "segments": [
+      {
+        "text": "Hide under the bed",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -9360,6 +9810,36 @@
     ]
   },
   {
+    "id": "opt_e0574b1230",
+    "segments": [
+      {
+        "text": "Ask to use it after them & pick blue first",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4e7fa96846",
+    "segments": [
+      {
+        "text": "Grab it from their hand",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d8a7c32b24",
+    "segments": [
+      {
+        "text": "Refuse to color",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_32_q",
     "segments": [
       {
@@ -9441,6 +9921,36 @@
         "text": "Tomorrow your painting will be dry and look amazing!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_495adf4ce5",
+    "segments": [
+      {
+        "text": "Say Okay, I can bring it home tomorrow!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ec41f3c46b",
+    "segments": [
+      {
+        "text": "Fold the wet painting",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8d303617a2",
+    "segments": [
+      {
+        "text": "Cry at the door",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -9585,6 +10095,36 @@
     ]
   },
   {
+    "id": "opt_49b3e6a253",
+    "segments": [
+      {
+        "text": "Smile and say My turn will come another day!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_13422433c8",
+    "segments": [
+      {
+        "text": "Push to the front",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_afa6895c67",
+    "segments": [
+      {
+        "text": "Sit down and refuse to walk",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_37_q",
     "segments": [
       {
@@ -9631,6 +10171,36 @@
         "text": "Indoor games can be super fun too!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_4a102e0875",
+    "segments": [
+      {
+        "text": "Play indoor board games or draw with friends",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_c6fe65aa02",
+    "segments": [
+      {
+        "text": "Stand by the door crying",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_26d222aa8f",
+    "segments": [
+      {
+        "text": "Throw a chair",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -9716,6 +10286,36 @@
         "text": "Trying a new spot helps our brain grow stronger!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_05340b16aa",
+    "segments": [
+      {
+        "text": "Find your name tag calmly & try the new spot",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_33082f88f9",
+    "segments": [
+      {
+        "text": "Drag the desk back",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_44c13fbad6",
+    "segments": [
+      {
+        "text": "Cover ears and shout",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -9825,6 +10425,36 @@
     ]
   },
   {
+    "id": "opt_49f11e1f3f",
+    "segments": [
+      {
+        "text": "Ask How do we play? & try the new rule",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_00d94152d5",
+    "segments": [
+      {
+        "text": "Yell Cheater! and quit",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6a5c907430",
+    "segments": [
+      {
+        "text": "Push everyone",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_42_q",
     "segments": [
       {
@@ -9906,6 +10536,36 @@
         "text": "Drinking water helps while we wait!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_8a6c5f13b3",
+    "segments": [
+      {
+        "text": "Sip water & do 3 finger breaths while waiting",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_3ea70c6fc3",
+    "segments": [
+      {
+        "text": "Bang on the lunchbox",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d71d9924a9",
+    "segments": [
+      {
+        "text": "Grab food early",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -10050,6 +10710,36 @@
     ]
   },
   {
+    "id": "opt_21fd9a0c58",
+    "segments": [
+      {
+        "text": "Slide first or count to 20 until a swing opens",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a080a4a001",
+    "segments": [
+      {
+        "text": "Pull the child off",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_972cd86aed",
+    "segments": [
+      {
+        "text": "Leave crying",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_47_q",
     "segments": [
       {
@@ -10096,6 +10786,36 @@
         "text": "A quick sharpen gets you right back on track!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_e6848a10b4",
+    "segments": [
+      {
+        "text": "Sharpen it calmly or borrow a spare pencil",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_cf59940637",
+    "segments": [
+      {
+        "text": "Rip the worksheet",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_1df26fa492",
+    "segments": [
+      {
+        "text": "Throw the pencil",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -10205,6 +10925,36 @@
     ]
   },
   {
+    "id": "opt_f62aeea437",
+    "segments": [
+      {
+        "text": "Take 1 breath & add it to your birthday wish list",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_71d3467542",
+    "segments": [
+      {
+        "text": "Drop on the floor",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_0110536856",
+    "segments": [
+      {
+        "text": "Grab it anyway",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_50_q",
     "segments": [
       {
@@ -10310,6 +11060,36 @@
     ]
   },
   {
+    "id": "opt_3854f940d4",
+    "segments": [
+      {
+        "text": "Pick a space or animal book today, dino next week",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_2220c02a57",
+    "segments": [
+      {
+        "text": "Cry in the library",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_5d20b93c11",
+    "segments": [
+      {
+        "text": "Hide under the table",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_52_q",
     "segments": [
       {
@@ -10391,6 +11171,36 @@
         "text": "Rebuilding together makes it twice as fun!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_fdf841d987",
+    "segments": [
+      {
+        "text": "Take a breath & rebuild it even cooler together",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_8ee0915e53",
+    "segments": [
+      {
+        "text": "Hit your friend",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_f9cfd30bcb",
+    "segments": [
+      {
+        "text": "Kick all the blocks",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -10535,6 +11345,36 @@
     ]
   },
   {
+    "id": "opt_4f7c1ccfed",
+    "segments": [
+      {
+        "text": "Use quiet headphones or ask to sit near the back",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_5160b97f44",
+    "segments": [
+      {
+        "text": "Scream louder than the drums",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_b9e6ef419e",
+    "segments": [
+      {
+        "text": "Run out of room",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_57_q",
     "segments": [
       {
@@ -10581,6 +11421,36 @@
         "text": "Every star celebrates your effort!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_b9bd0cf5f5",
+    "segments": [
+      {
+        "text": "Say Thank you! green stars shine bright too!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_120ea3183d",
+    "segments": [
+      {
+        "text": "Peel it off angrily",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4b089f47e5",
+    "segments": [
+      {
+        "text": "Ask for 5 more",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -10666,6 +11536,36 @@
         "text": "Great gear-switching!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_a7ec7b405a",
+    "segments": [
+      {
+        "text": "Click pause, stand up calmly, and say Your turn!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_01a593b20f",
+    "segments": [
+      {
+        "text": "Hold onto the mouse",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_03f8e531a0",
+    "segments": [
+      {
+        "text": "Turn off the monitor",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -10775,6 +11675,36 @@
     ]
   },
   {
+    "id": "opt_be19c6c0f3",
+    "segments": [
+      {
+        "text": "Ask for scissors/headphones & count to 10 calmly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_39c137cd57",
+    "segments": [
+      {
+        "text": "Jump out of the chair",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_91bcbc0f83",
+    "segments": [
+      {
+        "text": "Swat the barber",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_62_q",
     "segments": [
       {
@@ -10856,6 +11786,36 @@
         "text": "Cool sunglasses make the dentist chair easy!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_604b9a3fda",
+    "segments": [
+      {
+        "text": "Ask calmly for sunglasses & squeeze a stress ball",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_29fdeb72e3",
+    "segments": [
+      {
+        "text": "Clamp mouth shut yelling",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_fba4964509",
+    "segments": [
+      {
+        "text": "Kick the chair",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -11000,6 +11960,36 @@
     ]
   },
   {
+    "id": "opt_75e6cf7d19",
+    "segments": [
+      {
+        "text": "Grab a flashlight, fan yourself, & play shadow puppets",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_b668992c7b",
+    "segments": [
+      {
+        "text": "Scream in the dark",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_7175fb8f46",
+    "segments": [
+      {
+        "text": "Throw pillows",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_67_q",
     "segments": [
       {
@@ -11046,6 +12036,36 @@
         "text": "I-Spy makes traffic fly by!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_80c901cf1c",
+    "segments": [
+      {
+        "text": "Listen to calm music, play I-Spy, or breathe",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_e9b3715241",
+    "segments": [
+      {
+        "text": "Kick the front seat",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_58972e7a0f",
+    "segments": [
+      {
+        "text": "Unbuckle seatbelt",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -11131,6 +12151,36 @@
         "text": "Spotting colors keeps your brain busy and calm!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_519513a165",
+    "segments": [
+      {
+        "text": "Hold Mom’s cart, help spot colors, or breathe",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_da2457afcf",
+    "segments": [
+      {
+        "text": "Run down the aisles",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_afe9f687b4",
+    "segments": [
+      {
+        "text": "Sit crying",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -11240,6 +12290,26 @@
     ]
   },
   {
+    "id": "opt_b3e877cbd4",
+    "segments": [
+      {
+        "text": "Sip water, color on paper, or play Quiet Hands",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a073495ef7",
+    "segments": [
+      {
+        "text": "Bang on the table",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_72_q",
     "segments": [
       {
@@ -11321,6 +12391,36 @@
         "text": "Offering a second toy solves it fast!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_64d365bfe8",
+    "segments": [
+      {
+        "text": "Offer a second car or set a 2-min turn timer",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_a13e712463",
+    "segments": [
+      {
+        "text": "Hide all the toys",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_ca07196f70",
+    "segments": [
+      {
+        "text": "Push your sibling",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -11465,6 +12565,36 @@
     ]
   },
   {
+    "id": "opt_8e005cc87c",
+    "segments": [
+      {
+        "text": "Hold the handrail and take the stairs or elevator",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_efe148e4ff",
+    "segments": [
+      {
+        "text": "Sit at the barrier",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_050793da3e",
+    "segments": [
+      {
+        "text": "Refuse to move",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_77_q",
     "segments": [
       {
@@ -11511,6 +12641,36 @@
         "text": "Taking a quiet corner break lets you enjoy the party!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_e4e0580199",
+    "segments": [
+      {
+        "text": "Step to a quiet corner for 3 breaths & headphones",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_91bee14ae0",
+    "segments": [
+      {
+        "text": "Throw party hats",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_992093e15b",
+    "segments": [
+      {
+        "text": "Push guests away",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -11596,6 +12756,36 @@
         "text": "Swings and seesaws are super fun!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_012ac156d2",
+    "segments": [
+      {
+        "text": "Wipe it or play on the seesaw & swings first",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_4b1e8f0251",
+    "segments": [
+      {
+        "text": "Slide anyway getting soaked",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_089e7181a2",
+    "segments": [
+      {
+        "text": "Cry at the gate",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -11705,6 +12895,36 @@
     ]
   },
   {
+    "id": "opt_454720e1d7",
+    "segments": [
+      {
+        "text": "Say calmly Oops, let us ask Mom/Dad to check!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_2fe04536e9",
+    "segments": [
+      {
+        "text": "Throw the bag",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_32f171df1a",
+    "segments": [
+      {
+        "text": "Refuse to eat anything",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_82_q",
     "segments": [
       {
@@ -11801,6 +13021,36 @@
         "text": "Lola",
         "voice": "fil-PH-BlessicaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_1023cb4649",
+    "segments": [
+      {
+        "text": "Use whisper voice or play in your room calmly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_9d8a5f0955",
+    "segments": [
+      {
+        "text": "Run shouting loudly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_94c25744f8",
+    "segments": [
+      {
+        "text": "Bang pots together",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -11945,6 +13195,36 @@
     ]
   },
   {
+    "id": "opt_2be85b343a",
+    "segments": [
+      {
+        "text": "Open umbrella or wait safely under a roof",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_6669f84570",
+    "segments": [
+      {
+        "text": "Run into the road",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_f4f2a3762c",
+    "segments": [
+      {
+        "text": "Throw your bag",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_87_q",
     "segments": [
       {
@@ -11991,6 +13271,36 @@
         "text": "Using Bubble Pop in waiting rooms keeps your brain relaxed!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.4
+      }
+    ]
+  },
+  {
+    "id": "opt_49c4de6a40",
+    "segments": [
+      {
+        "text": "Open Calm Corner Bubble Pop or read quietly",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_fb72bc0b43",
+    "segments": [
+      {
+        "text": "Pull Mom’s arm yelling",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_f0d0d8c62e",
+    "segments": [
+      {
+        "text": "Run out the door",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
       }
     ]
   },
@@ -12080,6 +13390,36 @@
     ]
   },
   {
+    "id": "opt_4495c01577",
+    "segments": [
+      {
+        "text": "Smile , both steps still get done calmly!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_d008bde673",
+    "segments": [
+      {
+        "text": "Refuse to wear pajamas",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "opt_831808dedd",
+    "segments": [
+      {
+        "text": "Throw toothbrush",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
     "id": "flex_en_90_q",
     "segments": [
       {
@@ -12144,6 +13484,66 @@
       },
       {
         "text": "You did a great job stopping and switching gears!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "flex_sig_go",
+    "segments": [
+      {
+        "text": "Green light!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Tap to go!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "flex_sig_red",
+    "segments": [
+      {
+        "text": "Red light!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Freeze your hands!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "flex_sig_switch",
+    "segments": [
+      {
+        "text": "Yellow switch!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Tap the Star!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      }
+    ]
+  },
+  {
+    "id": "flex_sig_wiggle",
+    "segments": [
+      {
+        "text": "Oops!",
+        "voice": "en-PH-RosaNeural",
+        "pauseAfter": 0.45
+      },
+      {
+        "text": "Slippery brakes , calm hands until green!",
         "voice": "en-PH-RosaNeural",
         "pauseAfter": 0.45
       }

@@ -135,9 +135,13 @@ class FlexBrainManager {
     const tlLine = (p.languageMode === 'bilingual' && day.tagalogHelper)
       ? `<div class="english-helper-pill">🇵🇭 ${day.tagalogHelper}</div>`
       : '';
+    const imgHtml = day.image
+      ? `<img src="${day.image}" class="flex-scene-img" alt="${day.title}">`
+      : '';
 
     body.innerHTML = `
-      <p class="quiz-prompt" style="margin-top:4px;">${day.prompt}</p>
+      ${imgHtml}
+      <p class="quiz-prompt" style="margin-top:6px;">${day.prompt}</p>
       ${tlLine}
       <div id="flex-planb-breath-box" style="margin:12px 0;">
         <button id="btn-flex-take-breath" class="btn-primary" style="width:100%; font-size:17px; padding:14px;">🌬️ Step 1: Take 1 Calm Breath First</button>
@@ -162,15 +166,23 @@ class FlexBrainManager {
         choicesEl.style.display = 'grid';
         choicesEl.innerHTML = '';
         let solved = false;
-        day.options.forEach((opt, idx) => {
+        const indexed = day.options.map((opt, idx) => ({ opt, isBest: idx === day.bestIndex }));
+        for (let i = indexed.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+        }
+        indexed.forEach(item => {
+          const row = document.createElement('div');
+          row.className = 'choice-row';
+
           const b = document.createElement('button');
           b.className = 'ausome-choice-btn';
-          b.textContent = opt;
+          b.textContent = item.opt;
           b.onclick = () => {
             if (solved) return;
             const fb = document.getElementById('flex-planb-feedback');
             fb.style.display = 'block';
-            if (idx === day.bestIndex) {
+            if (item.isBest) {
               solved = true;
               choicesEl.querySelectorAll('.ausome-choice-btn').forEach(btnEl => { btnEl.disabled = true; });
               b.classList.add('correct');
@@ -185,78 +197,183 @@ class FlexBrainManager {
               sounds.playVoiceClip('flex_planb_coach', day.gentleCoach);
             }
           };
-          choicesEl.appendChild(b);
+
+          const speakBtn = document.createElement('button');
+          speakBtn.className = 'choice-speak-btn';
+          speakBtn.textContent = '🔊';
+          speakBtn.title = 'Hear this choice';
+          speakBtn.onclick = (e) => {
+            e.stopPropagation();
+            sounds.playOptionClip(item.opt);
+          };
+
+          row.appendChild(b);
+          row.appendChild(speakBtn);
+          choicesEl.appendChild(row);
         });
       }, 1800);
     };
   }
 
   renderTraffic(day) {
-    this.trafficIndex = 0;
+    this.cancelTimers();
+    this.raceProgress = 0;
+    this.raceSignal = 'go';
+    this.raceStep = 0;
+    this.raceFinished = false;
     const body = document.getElementById('flex-stage-body');
+    const bgImg = day.image || 'assets/brain/brain_traffic_game.jpg';
+    const hasSwitch = day.phase >= 2;
+
     body.innerHTML = `
-      <p class="subtitle-text" style="margin-bottom:10px;">${day.prompt}</p>
-      <div id="flex-traffic-round" class="badge-pill" style="margin-bottom:10px;">Round 1 of ${day.rounds.length}</div>
-      <div id="flex-traffic-orb" class="traffic-orb">🚦</div>
-      <div id="flex-traffic-label" style="font-weight:800; font-size:18px; text-align:center; margin:10px 0;">Get ready...</div>
-      <button id="btn-flex-traffic-tap" class="btn-primary" style="width:100%; font-size:20px; padding:16px;">TAP HERE!</button>
-      <div id="flex-traffic-msg" class="note-muted" style="text-align:center; margin-top:8px; min-height:20px;"></div>
+      <p class="subtitle-text" style="margin-bottom:8px;">${day.prompt}</p>
+      <div class="traffic-arena">
+        <img src="${bgImg}" class="flex-scene-img" alt="${day.title}" style="height:120px;">
+        <div class="traffic-hud">
+          <div class="traffic-bulbs">
+            <span id="tbulb-red" class="t-bulb red">🔴</span>
+            <span id="tbulb-yellow" class="t-bulb yellow">🟡</span>
+            <span id="tbulb-green" class="t-bulb green lit">🟢</span>
+          </div>
+          <div id="flex-traffic-label" class="traffic-status-pill">🟢 GREEN! Tap GO to race!</div>
+          <div id="flex-traffic-pct" class="badge-pill">0%</div>
+        </div>
+        <div class="race-track">
+          <div id="flex-race-fill" class="race-fill" style="width:0%;"></div>
+          <div id="flex-race-runner" class="race-runner" style="left:4%;">${day.emoji}</div>
+          <div class="race-finish">🏁</div>
+        </div>
+      </div>
+      <div class="race-controls">
+        <button id="btn-flex-traffic-tap" class="btn-primary" style="flex:1; font-size:18px; padding:15px;">🟢 GO! TAP!</button>
+        <button id="btn-flex-traffic-switch" class="btn-secondary" style="flex:1; font-size:18px; padding:15px; display:${hasSwitch ? 'block' : 'none'};">⭐ SWITCH!</button>
+      </div>
+      <div id="flex-traffic-msg" class="note-muted" style="text-align:center; margin-top:8px; min-height:22px; font-weight:700;"></div>
     `;
+
     const p = profileManager.getCurrentProfile();
     if (p.sensory && p.sensory.autoRead !== false) {
       this.readCurrentActivity();
     }
-    this._runTrafficRound(day);
+    this._setupRaceControls(day);
+    this._advanceRaceSignal(day, 'go', true);
   }
 
-  _runTrafficRound(day) {
-    this.cancelTimers();
-    if (this.trafficIndex >= day.rounds.length) {
-      sounds.playVoiceClip('flex_traffic_ok', 'Awesome flexible brain! You did a great job stopping and switching gears!');
-      this.showCompleteBanner(day);
-      return;
-    }
-    const r = day.rounds[this.trafficIndex];
-    const roundEl = document.getElementById('flex-traffic-round');
-    const orb = document.getElementById('flex-traffic-orb');
-    const lbl = document.getElementById('flex-traffic-label');
-    const btn = document.getElementById('btn-flex-traffic-tap');
+  _updateRaceVisuals() {
+    const fill = document.getElementById('flex-race-fill');
+    const runner = document.getElementById('flex-race-runner');
+    const pctEl = document.getElementById('flex-traffic-pct');
+    const pct = Math.min(100, Math.max(0, Math.round(this.raceProgress)));
+    if (fill) fill.style.width = `${pct}%`;
+    if (runner) runner.style.left = `${4 + (pct * 0.84)}%`;
+    if (pctEl) pctEl.textContent = `${pct}%`;
+  }
+
+  _setupRaceControls(day) {
+    const goBtn = document.getElementById('btn-flex-traffic-tap');
+    const swBtn = document.getElementById('btn-flex-traffic-switch');
     const msg = document.getElementById('flex-traffic-msg');
-    if (!orb || !btn) return;
+    const runner = document.getElementById('flex-race-runner');
 
-    roundEl.textContent = `Round ${this.trafficIndex + 1} of ${day.rounds.length}`;
-    orb.className = `traffic-orb sig-${r.signal}`;
-    orb.textContent = r.emoji;
-    lbl.textContent = r.label;
-    msg.textContent = '';
-
-    let handled = false;
-    btn.disabled = false;
-    btn.textContent = r.signal === 'freeze' ? '✋ KEEP HANDS OFF!' : (r.signal === 'switch' ? '⭐ TAP TO SWITCH!' : '🟢 TAP TO GO!');
-    btn.onclick = () => {
-      if (handled) return;
-      if (r.signal === 'freeze') {
-        sounds.playGentleCue();
-        msg.textContent = '💛 Oops — Red Light means calm hands! Wait gently...';
-        return;
+    const finishIfReady = () => {
+      if (this.raceProgress >= 100 && !this.raceFinished) {
+        this.raceFinished = true;
+        this.cancelTimers();
+        if (goBtn) goBtn.disabled = true;
+        if (swBtn) swBtn.disabled = true;
+        if (msg) msg.textContent = '🏁 Finish line! Awesome flexible brain!';
+        sounds.playCorrect();
+        sounds.playVoiceClip('flex_traffic_ok', 'Awesome flexible brain! You did a great job stopping and switching gears!');
+        this.showCompleteBanner(day);
       }
-      handled = true;
-      sounds.playCorrect();
-      msg.textContent = '✅ Great control!';
-      this.cancelTimers();
-      this.trafficIndex++;
-      this.trafficTimer = setTimeout(() => this._runTrafficRound(day), 650);
     };
 
-    if (r.signal === 'freeze') {
+    if (goBtn) {
+      goBtn.onclick = () => {
+        if (this.raceFinished) return;
+        if (this.raceSignal === 'go') {
+          this.raceProgress = Math.min(100, this.raceProgress + 9);
+          sounds.playClick();
+          if (runner) {
+            runner.style.transform = 'translateY(-6px) scale(1.12)';
+            setTimeout(() => { if (runner) runner.style.transform = 'translateY(0) scale(1)'; }, 140);
+          }
+          if (msg) msg.textContent = '💨 Zoom! Keep tapping on Green!';
+          this._updateRaceVisuals();
+          finishIfReady();
+        } else if (this.raceSignal === 'freeze') {
+          sounds.playGentleCue();
+          sounds.playVoiceClip('flex_sig_wiggle', 'Oops! Slippery brakes — calm hands until green!');
+          if (msg) msg.textContent = '💛 Slippery brakes! Wait with calm hands on Red!';
+        } else {
+          sounds.playGentleCue();
+          if (msg) msg.textContent = '⭐ Yellow Switch! Tap the ⭐ SWITCH button instead!';
+        }
+      };
+    }
+
+    if (swBtn) {
+      swBtn.onclick = () => {
+        if (this.raceFinished) return;
+        if (this.raceSignal === 'switch') {
+          this.raceProgress = Math.min(100, this.raceProgress + 22);
+          sounds.playCorrect();
+          if (msg) msg.textContent = '⭐ Turbo Switch Boost! (+22%)';
+          this._updateRaceVisuals();
+          finishIfReady();
+        } else if (this.raceSignal === 'freeze') {
+          sounds.playGentleCue();
+          if (msg) msg.textContent = '💛 Red Light means calm hands!';
+        } else {
+          sounds.playGentleCue();
+          if (msg) msg.textContent = '🟢 Green Light — tap GO!';
+        }
+      };
+    }
+  }
+
+  _advanceRaceSignal(day, signal, silent = false) {
+    this.cancelTimers();
+    if (this.raceFinished) return;
+    this.raceSignal = signal;
+
+    const rBulb = document.getElementById('tbulb-red');
+    const yBulb = document.getElementById('tbulb-yellow');
+    const gBulb = document.getElementById('tbulb-green');
+    const lbl = document.getElementById('flex-traffic-label');
+    const msg = document.getElementById('flex-traffic-msg');
+    if (!lbl) return;
+
+    if (rBulb) rBulb.classList.toggle('lit', signal === 'freeze');
+    if (yBulb) yBulb.classList.toggle('lit', signal === 'switch');
+    if (gBulb) gBulb.classList.toggle('lit', signal === 'go');
+
+    if (signal === 'go') {
+      lbl.textContent = '🟢 GREEN! Tap GO to race!';
+      if (!silent) sounds.playVoiceClip('flex_sig_go', 'Green light! Tap to go!');
+      this.trafficTimer = setTimeout(() => this._advanceRaceSignal(day, 'freeze'), 2800);
+    } else if (signal === 'freeze') {
+      lbl.textContent = '🔴 RED! Freeze hands!';
+      if (!silent) sounds.playVoiceClip('flex_sig_red', 'Red light! Freeze your hands!');
+      const nextSig = day.phase >= 2 ? 'switch' : 'go';
       this.trafficTimer = setTimeout(() => {
-        if (handled) return;
-        handled = true;
-        sounds.playCorrect();
-        msg.textContent = '✅ Awesome calm freeze!';
-        this.trafficIndex++;
-        this.trafficTimer = setTimeout(() => this._runTrafficRound(day), 650);
-      }, 2200);
+        if (this.raceFinished) return;
+        this.raceProgress = Math.min(100, this.raceProgress + 10);
+        this._updateRaceVisuals();
+        if (msg) msg.textContent = '✨ Calm Freeze Bonus! (+10%)';
+        if (this.raceProgress >= 100) {
+          this.raceFinished = true;
+          sounds.playCorrect();
+          sounds.playVoiceClip('flex_traffic_ok', 'Awesome flexible brain! You did a great job stopping and switching gears!');
+          this.showCompleteBanner(day);
+          return;
+        }
+        this._advanceRaceSignal(day, nextSig);
+      }, 2100);
+    } else {
+      lbl.textContent = '🟡 SWITCH! Tap ⭐ SWITCH!';
+      if (!silent) sounds.playVoiceClip('flex_sig_switch', 'Yellow switch! Tap the Star!');
+      this.trafficTimer = setTimeout(() => this._advanceRaceSignal(day, 'go'), 2500);
     }
   }
 
@@ -267,9 +384,11 @@ class FlexBrainManager {
     const tlLine = (p.languageMode === 'bilingual' && day.affirmationTl)
       ? `<div style="margin-top:4px; color:#0f766e; font-weight:700;">🇵🇭 ${day.affirmationTl}</div>`
       : '';
+    const skyImg = day.image || 'assets/brain/brain_breath_sky.jpg';
 
     body.innerHTML = `
-      <p class="subtitle-text">${day.prompt}</p>
+      <img src="${skyImg}" class="flex-scene-img" alt="${day.title}" style="height:120px;">
+      <p class="subtitle-text" style="margin-top:6px;">${day.prompt}</p>
       <div class="breath-stage">
         <div id="flex-breath-cloud" style="font-size:64px; transition: transform 0.5s ease;">☁️</div>
         <div id="flex-breath-counter" style="font-weight:800; margin:8px 0;">0 / ${day.breathsNeeded} Calm Breaths</div>
